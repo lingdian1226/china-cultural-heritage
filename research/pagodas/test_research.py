@@ -84,6 +84,28 @@ class ResearchTest(unittest.TestCase):
         self.assertIn('1211',rows['T0049']['断代意见'])
         self.assertEqual(rows['T0050']['采用范围'],'仅取时代或区间')
 
+    def test_round_five(self):
+        rows={r['塔ID']:r for r in table('古塔考证')}
+        new=[f'T{i:04d}' for i in range(51,68)]
+        self.assertTrue(set(new).issubset(rows))
+        for k in new:
+            self.assertTrue(rows[k]['省份'])
+            self.assertGreaterEqual(len(rows[k]['历史与判断依据']),120,k)
+        for k in new[:2]:
+            self.assertEqual(rows[k]['归并原库ID'],'5-0406-3-212')
+            self.assertEqual(rows[k]['纳入严格统计'],'否')
+            self.assertEqual(rows[k]['纳入批次'],'待核')
+        for k in new[2:]:
+            self.assertEqual(rows[k]['纳入批次'],'第二批' if k<'T0056' else '第三批')
+            self.assertIn('vgb2' if k<'T0056' else 'vgb3',rows[k]['国保来源键'].split())
+        self.assertEqual(rows['T0062']['对应原库ID'],rows['T0063']['对应原库ID'])
+        self.assertNotEqual(rows['T0062']['塔名'],rows['T0063']['塔名'])
+        self.assertEqual(rows['T0066']['采用范围'],'分期采用')
+        self.assertEqual(sum(r['对应原库ID']=='3-0148-3-096' for r in rows.values()),1)
+        self.assertIn('8-0000-3-003',{r['原库ID'] for r in table('下一批')})
+        self.assertEqual(rows['T0042']['纳入批次'],'第六批')
+        self.assertIn('vgb2',rows['T0042']['国保来源键'])
+
     def test_province_summary(self):
         totals=table('分省统计')
         rows=table('古塔考证')
