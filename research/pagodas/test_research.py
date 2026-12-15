@@ -54,7 +54,7 @@ class ResearchTest(unittest.TestCase):
             self.assertTrue(all(keyed[e['塔ID']]['省份']==e['省份'] for e in proof))
         self.assertEqual(keyed['T0012']['国保关系'],'单项列名')
         self.assertEqual(keyed['T0013']['国保关系'],'另见市级记录')
-        self.assertEqual(keyed['T0014']['国保关系'],'保护范围涵盖')
+        self.assertEqual(keyed['T0014']['国保关系'],'保护工程点名')
         self.assertEqual(keyed['T0016']['纳入批次'],'第六批')
         self.assertEqual(keyed['T0027']['纳入批次'],'第八批')
         self.assertEqual(keyed['T0027']['省份'],'北京市')
@@ -63,6 +63,26 @@ class ResearchTest(unittest.TestCase):
         pending={t['塔ID'] for t in table('国保待核')}
         self.assertEqual(pending,{i for i,r in keyed.items() if r['纳入严格统计']=='否'})
         self.assertTrue({'T0013','T0014','T0040'}<=pending)
+
+    def test_round_four(self):
+        rows={r['塔ID']:r for r in table('古塔考证')}
+        for k in range(41,51):
+            self.assertIn(f'T{k:04d}',rows)
+        self.assertNotEqual(rows['T0001']['省份'],rows['T0041']['省份'])
+        self.assertEqual(rows['T0041']['省份'],'青海省')
+        self.assertEqual(rows['T0042']['省份'],'四川省')
+        self.assertEqual((rows['T0042']['母项批次'],rows['T0042']['纳入批次'],rows['T0042']['合并序号']),('第二批','第六批','41'))
+        self.assertEqual(rows['T0043']['采用范围'],'时代未决')
+        for q in ('T0044','T0045','T0046'):
+            self.assertEqual(rows[q]['归并原库ID'],'7-1004-3-302')
+            self.assertEqual(rows[q]['纳入批次'],'第七批' if q=='T0044' else '第八批')
+            self.assertEqual(rows[q]['合并序号'],'' if q=='T0044' else '17')
+        for q in ['T0014','T0015','T0047','T0048','T0049','T0050']:
+            self.assertEqual(rows[q]['归并原库ID'],'2-0020-3-005')
+            self.assertEqual(rows[q]['纳入严格统计'],'否')
+            self.assertEqual(rows[q]['国保关系'],'保护工程点名' if q in ('T0014','T0015') else '保护范围涵盖')
+        self.assertIn('1211',rows['T0049']['断代意见'])
+        self.assertEqual(rows['T0050']['采用范围'],'仅取时代或区间')
 
     def test_province_summary(self):
         totals=table('分省统计')

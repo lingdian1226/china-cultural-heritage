@@ -12,9 +12,10 @@ def check(ok, message):
 strict={'单项列名','组项组成','明确合并'}
 pending_types={'另见市级记录','保护范围涵盖','保护工程点名','组内单体待核','证据不足'}
 # 已核读的批次名录或主管部门国保条目。来源键按批次登记，避免把历史材料当作公布证据。
-register={1:{'ba0'},2:{'nfc1','l2'},3:{'zz0','ja0','nff0'},5:{'be1'},6:{'i0'},7:{'h2'},8:{'bh1'}}
+register={1:{'ba0'},2:{'nfc1','l2','r4lsp'},3:{'zz0','ja0','nff0'},5:{'be1'},6:{'i0'},7:{'h2'},8:{'bh1'}}
 # 以塔 ID 区分同一母项下分批纳入的不同单体。
-mergers={'T0016':(6,36,'i0'),'T0027':(8,16,'bh1')}
+mergers={'T0016':(6,36,'i0'),'T0027':(8,16,'bh1'),
+         'T0042':(6,41,'i0'),'T0045':(8,17,'bh1'),'T0046':(8,17,'bh1')}
 def batch_label(b):
     return '第'+'一二三四五六七八九'[b-1]+'批' if b else '待核'
 def validate_national(rows,records,us,ids,src,verified):
@@ -163,6 +164,8 @@ def build(write=True,number=5):
         if i in load_partial:note=load_partial[i]
         active=cat not in ['暂排','扩检','边界']
         hits=dict(x['hits'])
+        if i=='1-0111-3-064':hits['ba0']='PDF第12页第111项'
+        if i=='7-1004-3-302':hits['h2']='PDF第58页第1004项，人工复核'
         if i[:6] in ('3-0105','2-0013'):hits['i0']=note
         if i[:6]=='6-0303':hits['ms3']=note
         if i[:6]=='2-0020':hits['l2']='清单开元寺行'
@@ -195,6 +198,7 @@ def build(write=True,number=5):
     csvout(root/'国保出处.csv',ph,nproof)
     (root/'古塔考证.json').write_text(json.dumps(detail,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     intro=['# 国保古塔逐塔考证','',f'本版记录 {len(by_province)} 个省级地区的 {len(records)} 座塔。按[国保证据标准](使用说明.md)纳入 {total} 座，[待核](国保待核.csv) {len(pending)} 座。历史引用 {len(proof)} 条，国保引用 {len(nproof)} 条。两类可共用来源。详见[分省统计](分省统计.csv)。','',
+    '“组内单体待核”表示寺院或塔群已列为国保，但尚缺资料确认这座塔是否属于其中登记保护的建筑。待核塔保留历史档案，暂不计入国保塔数。','',
     '“原列”是仓库对国保项目的时代标注。正文区分建寺、前塔、重建及现存构件。所据为公开文献、报道与图像记录，未实地检测，未经过同行评议。PDF 页码按文件顺序，刊页按印刷页码。','',
     '可先看四门塔的造像和构件断代，再看定州料敌塔的两种竣工说，或按塔名查找。','']
     (root/'逐塔考证.md').write_text('\n'.join(intro+docs),encoding='utf-8')
