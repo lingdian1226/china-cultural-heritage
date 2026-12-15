@@ -1,0 +1,3916 @@
+[
+  {
+    "id": "T0001",
+    "unit": "1-0062",
+    "name": "四门塔",
+    "site": "济南神通寺遗址",
+    "era": "隋大业七年（611）",
+    "method": "构件题记",
+    "argument": "早期名录把四门塔列为东魏。旧说据塔内造像的武定二年（544）题记，能直接断代的是佛像。维修时在塔顶拱板石发现大业七年造的刻字，且塔顶石函内有隋代遗物。拱板属于塔体，比可迁动的造像更贴近建塔事件，因而采用隋代断年。",
+    "limit": "拱板纪年不能证明每块石料都同年。方志把发现系于1972年，报刊叙及1973年察看，发现和察看应分开。未核原刻拓片。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第62项，原列东魏"
+      },
+      {
+        "title": "山东省情资料库 · 文物库《四门塔》",
+        "url": "https://shandong-chorography.org/database/a/section/70/article/298/",
+        "checked": "2026-12-15",
+        "key": "sd0",
+        "locator": "首段，造像纪年与拱板石刻、石函"
+      },
+      {
+        "title": "《历城县志》第二节古建筑 · 山东省情资料库",
+        "url": "https://shandong-chorography.org/database/c15/section/1/article/379/",
+        "checked": "2026-12-15",
+        "key": "sd5",
+        "locator": "四门塔条，断代与结构"
+      },
+      {
+        "title": "齐鲁晚报2022年8月18日 A14 · 陈从周访古回顾",
+        "url": "https://sjb.qlwb.com.cn/qlwb/PDF/20220818/A14.pdf",
+        "checked": "2026-12-15",
+        "key": "sd1",
+        "locator": "A14陈从周赴济南一段，石板见闻"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "山东省",
+    "unit_id": "1-0062-3-015",
+    "national": {
+      "id": "T0001",
+      "unit": "1-0062-3-015",
+      "parent": "1-0062-3-015",
+      "province": "山东省",
+      "project": "四门塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告直接列四门塔，地址为山东历城。东魏、隋的断代分歧不影响该项身份。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第62项四门塔"
+        },
+        {
+          "title": "《历城县志》第二节古建筑 · 山东省情资料库",
+          "url": "https://shandong-chorography.org/database/c15/section/1/article/379/",
+          "checked": "2026-12-15",
+          "key": "sd5",
+          "locator": "四门塔条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "四门塔",
+    "original_era": "东魏",
+    "parent_id": "1-0062-3-015"
+  },
+  {
+    "id": "T0002",
+    "unit": "1-0061",
+    "name": "嵩岳寺塔",
+    "site": "登封嵩岳寺",
+    "era": "北魏，具体年存疑",
+    "method": "断代异说",
+    "argument": "郑州市文物局将十二边形、十五层密檐砖塔定为北魏，称509年始建。另一地方资料称523年初建、唐代修顶。两者对所在地、平面和时代一致，河南日报现场照片说明也采用北魏正光年间说。故仅采用北魏。",
+    "limit": "没有证据可将509和523分别解释为开工和完工。需核河南省文物建筑保护研究院《嵩岳寺塔》研究篇及考古层位。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "郑州市文物局《嵩岳寺塔》",
+        "url": "https://wwj.zhengzhou.gov.cn/country/3174965.jhtml",
+        "checked": "2026-12-15",
+        "key": "z0",
+        "locator": "简介首段，509年及形制"
+      },
+      {
+        "title": "豫台视窗《嵩岳寺塔》",
+        "url": "https://ytsc.rootinhenan.gov.cn/sitesources/ytsc/page_pc/hnly/zywh/article5892c3b8fa8148578e730259f7329c39.html",
+        "checked": "2026-12-15",
+        "key": "zb2",
+        "locator": "正文首段，523年及塔顶"
+      },
+      {
+        "title": "河南日报《了不起的古建筑丨古塔寻春》郑州市政府转载",
+        "url": "https://www.zhengzhou.gov.cn/news7/9198142.jhtml",
+        "checked": "2026-12-15",
+        "key": "z2",
+        "locator": "嵩岳寺塔照片说明"
+      },
+      {
+        "title": "新华社《〈嵩岳寺塔〉出版 揭开尘封1500年的建塔始末》",
+        "url": "https://www.xinhuanet.com/2021-01/21/c_1127008078.htm",
+        "checked": "2026-12-15",
+        "key": "za3",
+        "locator": "专著内容及国保认定，未据此推年"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "1-0061-3-014",
+    "national": {
+      "id": "T0002",
+      "unit": "1-0061-3-014",
+      "parent": "1-0061-3-014",
+      "province": "河南省",
+      "project": "嵩岳寺塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告列河南登封嵩岳寺塔，地方文物局记第一批。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第61项嵩岳寺塔"
+        },
+        {
+          "title": "郑州市文物局《嵩岳寺塔》",
+          "url": "https://wwj.zhengzhou.gov.cn/country/3174965.jhtml",
+          "checked": "2026-12-15",
+          "key": "z0",
+          "locator": "嵩岳寺塔条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "嵩岳寺塔",
+    "original_era": "北魏",
+    "parent_id": "1-0061-3-014"
+  },
+  {
+    "id": "T0003",
+    "unit": "1-0063",
+    "name": "大雁塔",
+    "site": "西安大慈恩寺",
+    "era": "唐代主体，明代等补砌",
+    "method": "维修与检测",
+    "argument": "省志把648年建寺、652年为安置经卷建塔和武周长安年间修塔分列。1991年修缮时观察到内外层，志书记外层有明嘉靖重砌。近期探测也辨出唐砖与明代及以后补砌砖体，支持现塔由多期工程形成。",
+    "limit": "省志表2-4列701至704年为建成年代，正文将这段时间系于重修。652年只记为始建年，探测结果用于核对分层。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "陕西省地方志编纂委员会《陕西省志·建设志》",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923623109161543.pdf",
+        "checked": "2026-12-15",
+        "key": "xs0",
+        "locator": "PDF第153至155页慈恩寺塔、1991年维修及第165页表2-4"
+      },
+      {
+        "title": "科技日报《大雁塔“体检报告”中的硬核科技》北京党员教育转载",
+        "url": "https://www.bjcc.gov.cn/article/600651724.html",
+        "checked": "2026-12-15",
+        "key": "xb1",
+        "locator": "夯土核心和唐、明砖体探测段"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第63项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "陕西省",
+    "unit_id": "1-0063-3-016",
+    "national": {
+      "id": "T0003",
+      "unit": "1-0063-3-016",
+      "parent": "1-0063-3-016",
+      "province": "陕西省",
+      "project": "大雁塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "第一批名单列陕西西安大雁塔。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第63项大雁塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "大雁塔",
+    "original_era": "唐",
+    "parent_id": "1-0063-3-016"
+  },
+  {
+    "id": "T0004",
+    "unit": "1-0064",
+    "name": "小雁塔",
+    "site": "西安荐福寺",
+    "era": "唐景龙年间",
+    "method": "地方志与现状",
+    "argument": "省志所记684年是建寺，707年才建荐福寺塔。新华社将塔的始建范围写为707至710年，两者可相容。省志记录明代地震致塔身开裂、塔顶损失及1963年补缝加固。新华社记原十五级、今存十三级。",
+    "limit": "按景龙年间表述，707年为省志具体说法。省志表2-4原页明确列原十五层、现存十三层，年代列707至709年。正文记707年起建，取共同支持的景龙年间，不指定竣工日。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "陕西省地方志编纂委员会《陕西省志·建设志》",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923623109161543.pdf",
+        "checked": "2026-12-15",
+        "key": "xs0",
+        "locator": "PDF第155至156页正文及第165页表格"
+      },
+      {
+        "title": "新华社《古都西安的文化地标——小雁塔》图片报道",
+        "url": "https://www.news.cn/culture/20230510/92522492080445b3bfc6a4c019de60d8/c.html",
+        "checked": "2026-12-15",
+        "key": "xm0",
+        "locator": "首幅图说明，年代与级数"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第64项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "陕西省",
+    "unit_id": "1-0064-3-017",
+    "national": {
+      "id": "T0004",
+      "unit": "1-0064-3-017",
+      "parent": "1-0064-3-017",
+      "province": "陕西省",
+      "project": "小雁塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "第一批名单列陕西西安小雁塔，与大雁塔分别列项。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第64项小雁塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "小雁塔",
+    "original_era": "唐",
+    "parent_id": "1-0064-3-017"
+  },
+  {
+    "id": "T0005",
+    "unit": "1-0068",
+    "name": "云岩寺塔（虎丘塔）",
+    "site": "苏州虎丘",
+    "era": "五代末至北宋初",
+    "method": "题记线索",
+    "argument": "苏州市园林局记959年开建，961年完成。另有维修出土物记述，经箱题记记辛酉建隆二年入塔，与961年塔内可安置经箱相合。国保旧表的五代仅概括工程起点，跨朝代施工可以解释两说。",
+    "limit": "经箱入藏年不能单独证明封顶日。经箱题记仅见二手转录，应核出土记录及原箱照片。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "苏州市园林局《云岩寺塔》",
+        "url": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201604/f3f52d3ee502486b8a4873c36b0d24e0.shtml",
+        "checked": "2026-12-15",
+        "key": "su0",
+        "locator": "简析，建造起讫"
+      },
+      {
+        "title": "西北书画艺术网《虎丘塔出土文物》转述，原清理简报待核",
+        "url": "https://www.yshqianming.com.cn/taoci/2022120441346.html",
+        "checked": "2026-12-15",
+        "key": "sg1",
+        "locator": "1956年石函与经箱段，仅作线索"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第68项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "江苏省",
+    "unit_id": "1-0068-3-021",
+    "national": {
+      "id": "T0005",
+      "unit": "1-0068-3-021",
+      "parent": "1-0068-3-021",
+      "province": "江苏省",
+      "project": "苏州云岩寺塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告明确列塔名，备注同时涵盖云岩寺其他建筑。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第68项苏州云岩寺塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "苏州云岩寺塔",
+    "original_era": "五代",
+    "parent_id": "1-0068-3-021"
+  },
+  {
+    "id": "T0006",
+    "unit": "1-0069",
+    "name": "祐国寺塔（开封铁塔）",
+    "site": "开封铁塔公园",
+    "era": "北宋皇祐元年（1049）起建今塔",
+    "method": "文献与构造",
+    "argument": "周晨梳理开宝寺木塔在1044年遭雷火焚毁、1049年下诏重建的经过。区政府资料将祐国寺塔系于1049年，并说明八角十三层和外壁褐色琉璃砖。历史上前后两塔用材不同，铁塔一名源于外观。",
+    "limit": "1049年是重建起点。前身木塔的始建年涉及年号换算问题，暂不采用。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "周晨《开封铁塔的价值分析与保护策略研究》河南城建学院学报 2023年第5期",
+        "url": "https://m.fx361.com/news/2023/1110/23028032.html",
+        "checked": "2026-12-15",
+        "key": "ea1",
+        "locator": "沿革段，木塔焚毁与皇祐诏令"
+      },
+      {
+        "title": "开封顺河回族区政府《开封铁塔》",
+        "url": "https://www.shunhequ.gov.cn/kfsshhzqwz/c00173/pc/content/content_1876531828957724672.html",
+        "checked": "2026-12-15",
+        "key": "e0",
+        "locator": "首两段，祐国寺塔及砖构"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第69项，铁塔别名"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "1-0069-3-022",
+    "national": {
+      "id": "T0006",
+      "unit": "1-0069-3-022",
+      "parent": "1-0069-3-022",
+      "province": "河南省",
+      "project": "祐国寺塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告同时标明铁塔别称，在河南开封。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第69项祐国寺塔"
+        },
+        {
+          "title": "开封顺河回族区政府《开封铁塔》",
+          "url": "https://www.shunhequ.gov.cn/kfsshhzqwz/c00173/pc/content/content_1876531828957724672.html",
+          "checked": "2026-12-15",
+          "key": "e0",
+          "locator": "祐国寺塔（开封铁塔）条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "祐国寺塔",
+    "original_era": "北宋",
+    "parent_id": "1-0069-3-022"
+  },
+  {
+    "id": "T0007",
+    "unit": "1-0070",
+    "name": "定州开元寺塔（料敌塔）",
+    "site": "河北定州",
+    "era": "北宋，竣工年待核",
+    "method": "金石文献异说",
+    "argument": "省文物局和旧志均以1001年为奉诏建塔之年，通行说以1055年为竣工年。民国《定县志》金石篇重读宋进等修塔材料，提出乾兴元年（1022）已建成、至和时或为增修的解释。两说均支持北宋。",
+    "limit": "后出县志是对题刻的解释。未核宋进等题记原拓，暂不把1022年或1055年作为唯一完工年。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+        "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+        "checked": "2026-12-15",
+        "key": "zz0",
+        "locator": "定县开元寺塔条，诏建和始成"
+      },
+      {
+        "title": "民国《定县志》卷十九金石篇 · 识典古籍文本",
+        "url": "https://www.shidianguji.com/book/LGS10115434/chapter/1m2aedurf0jyy",
+        "checked": "2026-12-15",
+        "key": "ddd1",
+        "locator": "卷十九金石篇宋进等修塔记按语"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第70项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河北省",
+    "unit_id": "1-0070-3-023",
+    "national": {
+      "id": "T0007",
+      "unit": "1-0070-3-023",
+      "parent": "1-0070-3-023",
+      "province": "河北省",
+      "project": "定县开元寺塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "旧地名定县，料敌塔同列括注，河北省文物局现址定州市。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第70项定县开元寺塔"
+        },
+        {
+          "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+          "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+          "checked": "2026-12-15",
+          "key": "zz0",
+          "locator": "定州开元寺塔（料敌塔）条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "定县开元寺塔",
+    "original_era": "北宋",
+    "parent_id": "1-0070-3-023"
+  },
+  {
+    "id": "T0008",
+    "unit": "1-0071",
+    "name": "佛宫寺释迦塔（应县木塔）",
+    "site": "山西应县",
+    "era": "辽清宁二年（1056），金以后屡修",
+    "method": "建筑史研究",
+    "argument": "建筑史论文把1056年列为通行始建年代，另列1191至1195年增修及元、明、清修整。文旅部用重建一词描述1056年。旧照片研究还指出近代拆改，因此辽代断代指主体营造传统，不能把金代增修完成当成首次建造。",
+    "limit": "1056年以前是否另有前塔，资料措辞有别。未核碳十四原始测定数据，不能宣称测年精确到1056年。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "李泽辉等《应县木塔平面丈尺假说》建筑史学刊 2021年第2期",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2021.02009.pdf",
+        "checked": "2026-12-15",
+        "key": "ya0",
+        "locator": "刊页57正文及注A，增修序列与测年说明"
+      },
+      {
+        "title": "文化和旅游部《朔州塞上风光田园之旅》",
+        "url": "https://zhuanti.mct.gov.cn/xcszbwg2022/shanxi1/detail/1942.html",
+        "checked": "2026-12-15",
+        "key": "y4",
+        "locator": "应县木塔条，重建措辞"
+      },
+      {
+        "title": "大同市政府转载《实施应县木塔营造及技艺研究项目》",
+        "url": "https://www.dt.gov.cn/dtszf/sxyw/202603/8661beb0756a4d27b5ae04b554cb5a13.shtml",
+        "checked": "2026-12-15",
+        "key": "y1",
+        "locator": "木塔建于辽清宁二年段，金代增修"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第71项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "山西省",
+    "unit_id": "1-0071-3-024",
+    "national": {
+      "id": "T0008",
+      "unit": "1-0071-3-024",
+      "parent": "1-0071-3-024",
+      "province": "山西省",
+      "project": "佛宫寺释迦塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告括注应县木塔，与释迦塔为同一项。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第71项佛宫寺释迦塔"
+        },
+        {
+          "title": "大同市政府转载《实施应县木塔营造及技艺研究项目》",
+          "url": "https://www.dt.gov.cn/dtszf/sxyw/202603/8661beb0756a4d27b5ae04b554cb5a13.shtml",
+          "checked": "2026-12-15",
+          "key": "y1",
+          "locator": "佛宫寺释迦塔（应县木塔）条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "佛宫寺释迦塔",
+    "original_era": "辽",
+    "parent_id": "1-0071-3-024"
+  },
+  {
+    "id": "T0009",
+    "unit": "1-0072",
+    "name": "六和塔",
+    "site": "杭州月轮山",
+    "era": "南宋砖身，清代外廊",
+    "method": "旧照与修缮",
+    "argument": "970年始建的前塔在1121年毁于兵火。档案馆和古塔保护平台都将现存砖身的落成系于1163年。档案馆所述重建外廊前照片可见七层砖身，能解释现今内七层、外十三层的差异。木檐廊为1899年重建。",
+    "limit": "南宋开工有1156和1152两说，需核宋碑，暂不取舍。照片只能佐证外廊变化。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "杭州市档案馆《我局（馆）首次发现百年前六和塔砖结构照片》",
+        "url": "https://www.hzarchives.org.cn/info/1551",
+        "checked": "2026-12-15",
+        "key": "th0",
+        "locator": "第2至末段，砖身、外廊与旧照"
+      },
+      {
+        "title": "浙江省古塔保护信息采集及应用平台 · 六和塔",
+        "url": "https://museum24h.com/guta/demo/basic_info.html?gt_mainDomain.id=9517c020487611e4bd987427ea197559",
+        "checked": "2026-12-15",
+        "key": "th3",
+        "locator": "简要说明，1152年说及重修碑"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第72项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "浙江省",
+    "unit_id": "1-0072-3-025",
+    "national": {
+      "id": "T0009",
+      "unit": "1-0072-3-025",
+      "parent": "1-0072-3-025",
+      "province": "浙江省",
+      "project": "六和塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告直接列浙江杭州六和塔。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第72项六和塔"
+        },
+        {
+          "title": "浙江省古塔保护信息采集及应用平台 · 六和塔",
+          "url": "https://museum24h.com/guta/demo/basic_info.html?gt_mainDomain.id=9517c020487611e4bd987427ea197559",
+          "checked": "2026-12-15",
+          "key": "th3",
+          "locator": "六和塔条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "六和塔",
+    "original_era": "南宋",
+    "parent_id": "1-0072-3-025"
+  },
+  {
+    "id": "T0010",
+    "unit": "1-0073",
+    "name": "广惠寺华塔",
+    "site": "河北正定",
+    "era": "金代遗存，推定",
+    "method": "形制判断",
+    "argument": "河北省文物局将唐贞元年间起建列为传说，据现存形制和文献倾向金代。访古记录可对照主塔四隅附塔、上层圆锥状密集塑饰等识别特征。旧名录同列金，保留这一判断的推定性质。",
+    "limit": "访古文章可能沿用文保资料，不构成第二次独立断代。须查测绘报告与纪年材料，附塔不另计。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+        "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+        "checked": "2026-12-15",
+        "key": "zz0",
+        "locator": "广惠寺华塔条，传说与形制判断"
+      },
+      {
+        "title": "经济观察报《正定：古城里的佛家奇构》",
+        "url": "https://jg-static.eeo.com.cn/article/info?channelUuid=1ee6038e438f47d38ea457155b9d1ae9&id=044f699e40e245e3949a7b23dad383fb",
+        "checked": "2026-12-15",
+        "key": "gh0",
+        "locator": "华塔段，主附塔布局"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第73项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河北省",
+    "unit_id": "1-0073-3-026",
+    "national": {
+      "id": "T0010",
+      "unit": "1-0073-3-026",
+      "parent": "1-0073-3-026",
+      "province": "河北省",
+      "project": "广惠寺华塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告直接列河北正定广惠寺华塔。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第73项广惠寺华塔"
+        },
+        {
+          "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+          "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+          "checked": "2026-12-15",
+          "key": "zz0",
+          "locator": "广惠寺华塔条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "广惠寺华塔",
+    "original_era": "金",
+    "parent_id": "1-0073-3-026"
+  },
+  {
+    "id": "T0011",
+    "unit": "1-0074",
+    "name": "妙应寺白塔",
+    "site": "北京阜成门内",
+    "era": "元至元八年至十六年（1271—1279）",
+    "method": "史料与修缮",
+    "argument": "黄春和考察辽代旧塔史迹，引述开旧塔的文献。市文物局记1271年敕建、1279年成塔，随后围塔建寺。元末寺毁而塔存，明代重建寺院并改名。1979年修塔发现清代经卷，说明塔内曾有后期供藏。",
+    "limit": "辽代前塔、元塔、明代寺名和清代藏经分期记录。没有把后藏经卷用作主体营造年代。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "黄春和《辽代白塔寺史迹考》北京市文物局藏刊",
+        "url": "https://wwj.beijing.gov.cn/bjww/resource/cms/article/bjww_362762/10864871/2020091610081023913.pdf",
+        "checked": "2026-12-15",
+        "key": "ju0",
+        "locator": "PDF第52页开篇，旧塔及元代工程"
+      },
+      {
+        "title": "北京市文物局《白塔寺的故事》",
+        "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1730488/1730490/1730493/1730495/1730953/index.html",
+        "checked": "2026-12-15",
+        "key": "ju1",
+        "locator": "1271年与1457年两段"
+      },
+      {
+        "title": "北京市文物局《吴梦麟：追忆1979年白塔寺修缮》",
+        "url": "https://wwj.beijing.gov.cn/bjww/362760/362765/509143/index.html",
+        "checked": "2026-12-15",
+        "key": "hhb1",
+        "locator": "1979年11月修缮回忆，华盖藏经"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第74项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "1-0074-3-027",
+    "national": {
+      "id": "T0011",
+      "unit": "1-0074-3-027",
+      "parent": "1-0074-3-027",
+      "province": "北京市",
+      "project": "妙应寺白塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告直接列北京妙应寺白塔。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第74项妙应寺白塔"
+        },
+        {
+          "title": "北京市文物局《白塔寺的故事》",
+          "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1730488/1730490/1730493/1730495/1730953/index.html",
+          "checked": "2026-12-15",
+          "key": "ju1",
+          "locator": "妙应寺白塔条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "妙应寺白塔",
+    "original_era": "元",
+    "parent_id": "1-0074-3-027"
+  },
+  {
+    "id": "T0012",
+    "unit": "1-0075",
+    "name": "真觉寺金刚宝座塔",
+    "site": "北京海淀五塔寺",
+    "era": "明成化年间，1473年见诏建记载",
+    "method": "方志引文与实物",
+    "argument": "海淀区资料引《帝京景物略》，把永乐建寺与成化九年依式造塔分开。台顶列五塔的形制与石刻艺术博物馆所述存物吻合，清代寺院改名、大修发生在建塔之后。按建筑整体计一座。",
+    "limit": "1473据区政府所用建成说，古籍引文直接说明诏建。需查题刻区分下诏和完工，台上五塔作为构件。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "海淀区政府《真觉寺金刚宝座（五塔寺塔）》",
+        "url": "https://www.bjhd.gov.cn/ztzx/2022/hdwl/hdwhcc/wfyc/202212/t20221202_4577272.shtml",
+        "checked": "2026-12-15",
+        "key": "uj0",
+        "locator": "成化九年及帝京景物略引文"
+      },
+      {
+        "title": "海淀区政府《北京石刻艺术博物馆》",
+        "url": "https://zyk.bjhd.gov.cn/kjhd/whhd/bwg/201810/t20181023_3913573_hd.shtml",
+        "checked": "2026-12-15",
+        "key": "uj1",
+        "locator": "高台五塔与现存建筑"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第75项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "1-0075-3-028",
+    "national": {
+      "id": "T0012",
+      "unit": "1-0075-3-028",
+      "parent": "1-0075-3-028",
+      "province": "北京市",
+      "project": "真觉寺金刚宝座",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告在真觉寺金刚宝座后括注五塔寺塔，按一项整体处理。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第75项真觉寺金刚宝座"
+        },
+        {
+          "title": "海淀区政府《真觉寺金刚宝座（五塔寺塔）》",
+          "url": "https://www.bjhd.gov.cn/ztzx/2022/hdwl/hdwhcc/wfyc/202212/t20221202_4577272.shtml",
+          "checked": "2026-12-15",
+          "key": "uj0",
+          "locator": "真觉寺金刚宝座塔条，核名称或地点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "真觉寺金刚宝座",
+    "original_era": "明",
+    "parent_id": "1-0075-3-028"
+  },
+  {
+    "id": "T0013",
+    "unit": "1-0092",
+    "name": "齐云塔",
+    "site": "洛阳白马寺东",
+    "era": "金大定十五年（1175）重修",
+    "method": "碑记转录",
+    "argument": "文化部资料将齐云塔列于白马寺建筑之中。杨富学、王书庆引金代重修碑，记九层木塔焚毁后在旧基上建十三层砖塔。论文将这次重修系于1175年，与地方报道对现存金代砖塔的识别一致。",
+    "limit": "白马寺早期建寺或起塔传说不能为现存塔身断年。碑文据论文转引，未见原碑拓本。寺内归属有据，法定范围仍宜核保护档案。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "杨富学、王书庆《敦煌文献P.2977所见早期舍利塔考》敦煌学辑刊 2010年第1期",
+        "url": "https://ygx.sxu.edu.cn/db/%E6%9C%9F%E5%88%8A/dhxjk/dhxj2010/1001pdf/100107.pdf",
+        "checked": "2026-12-15",
+        "key": "lu0",
+        "locator": "刊页78至79，重修河南府左街东白马寺释迦舍利塔记"
+      },
+      {
+        "title": "文化部《白马寺》",
+        "url": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235404.html",
+        "checked": "2026-12-15",
+        "key": "db2",
+        "locator": "主体建筑及主要建筑两段"
+      },
+      {
+        "title": "河南日报《了不起的古建筑丨古塔寻春》郑州市政府转载",
+        "url": "https://www.zhengzhou.gov.cn/news7/9198142.jhtml",
+        "checked": "2026-12-15",
+        "key": "z2",
+        "locator": "齐云塔照片说明"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "1-0092-3-045",
+    "national": {
+      "id": "T0013",
+      "unit": "1-0092-3-045",
+      "parent": "1-0092-3-045",
+      "province": "河南省",
+      "project": "白马寺",
+      "relation": "另见市级记录",
+      "parent_batch": 1,
+      "batch": null,
+      "merge_item": null,
+      "note": "第一批第92项列白马寺，备注指东汉白马寺旧址。文化部介绍列齐云塔为寺内建筑，但白马寺镇2025年清单把白马寺与市级齐云塔分列。单塔暂不计入国保。",
+      "next": "查洛阳市公布齐云塔的文件、现行白马寺文物构成清册及历次并入公告。",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第11页，第92项白马寺"
+        },
+        {
+          "title": "文化部《白马寺》",
+          "url": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235404.html",
+          "checked": "2026-12-15",
+          "key": "db2",
+          "locator": "白马寺主要建筑段，仅证寺塔关系"
+        },
+        {
+          "title": "洛阳市瀍河回族区白马寺镇《履行职责事项清单》2025年7月",
+          "url": "https://www.chanhe.gov.cn/upload/default/20250714/d2033e206e5d22cb9724e6325b62e08a.pdf",
+          "checked": "2026-12-15",
+          "key": "oiv0",
+          "locator": "PDF第2页说明首段，白马寺与齐云塔分列"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "白马寺",
+    "original_era": "金至清",
+    "parent_id": "1-0092-3-045"
+  },
+  {
+    "id": "T0014",
+    "unit": "2-0020",
+    "name": "镇国塔（东塔）",
+    "site": "泉州开元寺",
+    "era": "南宋，1238—1250年说",
+    "method": "明清方志对读",
+    "argument": "明《泉州府志》记唐咸通六年木塔，宋绍兴改砖，嘉熙二年改石，淳祐十年完成。清志所见文本作嘉熙一年。鲤城区资料及泉州晚报支持1238年开工，暂从明志。现存的是五层石塔，唐代记载属于前身。",
+    "limit": "清志异文待核版影。高度有48.24和48.27米两值，测量基准未明，不取平均。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "鲤城区政府 · 鲤城区各级文物保护单位清单",
+        "url": "https://www.qzlc.gov.cn/xxgk/ggwhty/gkwhcg/202312/t20231208_2978694.htm",
+        "checked": "2026-12-15",
+        "key": "l2",
+        "locator": "国保清单开元寺行"
+      },
+      {
+        "title": "明阳思谦修《泉州府志》卷二十四 · 识典古籍点校文本",
+        "url": "https://www.shidianguji.com/book/NGJ89241200000147187156/chapter/1lqjd076urvvo",
+        "checked": "2026-12-15",
+        "key": "pa0",
+        "locator": "卷二十四开元寺东塔条"
+      },
+      {
+        "title": "清怀荫布纂修《泉州府志》卷十六 · 识典古籍文本",
+        "url": "https://www.shidianguji.com/book/NLG312001074937/chapter/1lidwherlzmz3",
+        "checked": "2026-12-15",
+        "key": "pa2",
+        "locator": "卷十六开元寺东塔条"
+      },
+      {
+        "title": "鲤城区政府《东西塔》",
+        "url": "https://www.qzlc.gov.cn/zjlc/lcfq/ji/200804/t20080405_1279112.htm",
+        "checked": "2026-12-15",
+        "key": "p1",
+        "locator": "第二段，开工及高度"
+      },
+      {
+        "title": "泉州晚报《开元寺：从海洋贸易中崛起的多元文化家园》泉州市政府转载",
+        "url": "https://www.quanzhou.gov.cn/lyb/lyxw/202104/t20210421_2547183.htm",
+        "checked": "2026-12-15",
+        "key": "q0",
+        "locator": "东为镇国塔段，现塔与高度"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "福建省",
+    "unit_id": "2-0020-3-005",
+    "national": {
+      "id": "T0014",
+      "unit": "2-0020-3-005",
+      "parent": "2-0020-3-005",
+      "province": "福建省",
+      "project": "开元寺",
+      "relation": "保护工程点名",
+      "parent_batch": 2,
+      "batch": null,
+      "merge_item": null,
+      "note": "第二批国保列泉州开元寺。区政府定线资料涵盖寺内建筑，市政府遗产介绍把镇国塔列为重点遗存，2016年公布的勾缝修缮工程名称也明确列出该塔。工程报道可证归属线索，仍缺国保登记的本体清单。",
+      "next": "查开元寺文物构成清单及勾缝修缮正式批复，核保护对象编号。",
+      "evidence": [
+        {
+          "title": "泉州市政府《泉州市全国重点文物保护单位清单》",
+          "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/wwbhdwml/202311/U020231201333516976132.pdf",
+          "checked": "2026-12-15",
+          "key": "nfc1",
+          "locator": "第1页第3项，泉州开元寺"
+        },
+        {
+          "title": "鲤城区政府《鲤城区文物保护单位定线清单》2025年4月",
+          "url": "https://www.qzlc.gov.cn/zwgk/qzbm/wtly/ggl/202504/t20250429_3164783.htm",
+          "checked": "2026-12-15",
+          "key": "nfc0",
+          "locator": "国保栏第2项，闽政〔1996〕35号保护范围"
+        },
+        {
+          "title": "泉州晚报《开元寺：从海洋贸易中崛起的多元文化家园》泉州市政府转载",
+          "url": "https://www.quanzhou.gov.cn/lyb/lyxw/202104/t20210421_2547183.htm",
+          "checked": "2026-12-15",
+          "key": "q0",
+          "locator": "东为镇国塔段"
+        },
+        {
+          "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+          "checked": "2026-12-15",
+          "key": "r4qz0",
+          "locator": "位置、重点遗存段，东西石塔及名称"
+        },
+        {
+          "title": "泉州市政府《开元寺文保工作获国家文物局肯定 东西塔勾缝修缮月底实施》",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201610/t20161013_382613.htm",
+          "checked": "2026-12-15",
+          "key": "r4qzfix",
+          "locator": "工程全名同时列镇国塔与仁寿塔，报道为拟实施阶段"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "开元寺",
+    "original_era": "宋至清",
+    "parent_id": "2-0020-3-005"
+  },
+  {
+    "id": "T0015",
+    "unit": "2-0020",
+    "name": "仁寿塔（西塔）",
+    "site": "泉州开元寺",
+    "era": "南宋，1228—1237年说",
+    "method": "方志与建筑史",
+    "argument": "明志把西塔早期木构系于五代后梁贞明二年，夹叙传说。区政府记1228年改建石塔、工期十年，泉州晚报给出1228至1237年。厦大文章亦将花岗岩塔的营造置于南宋。以西塔方位和材料区分东塔及木塔前身。",
+    "limit": "明志的神异叙事不作事实依据。区政府载44.06米，泉州晚报和厦大载45.06米，待核测绘。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "鲤城区政府 · 鲤城区各级文物保护单位清单",
+        "url": "https://www.qzlc.gov.cn/xxgk/ggwhty/gkwhcg/202312/t20231208_2978694.htm",
+        "checked": "2026-12-15",
+        "key": "l2",
+        "locator": "国保清单开元寺行"
+      },
+      {
+        "title": "明阳思谦修《泉州府志》卷二十四 · 识典古籍点校文本",
+        "url": "https://www.shidianguji.com/book/NGJ89241200000147187156/chapter/1lqjd076urvvo",
+        "checked": "2026-12-15",
+        "key": "pa0",
+        "locator": "卷二十四西塔号仁寿段"
+      },
+      {
+        "title": "鲤城区政府《东西塔》",
+        "url": "https://www.qzlc.gov.cn/zjlc/lcfq/ji/200804/t20080405_1279112.htm",
+        "checked": "2026-12-15",
+        "key": "p1",
+        "locator": "东西两塔改建、塔高段"
+      },
+      {
+        "title": "泉州晚报《开元寺：从海洋贸易中崛起的多元文化家园》泉州市政府转载",
+        "url": "https://www.quanzhou.gov.cn/lyb/lyxw/202104/t20210421_2547183.htm",
+        "checked": "2026-12-15",
+        "key": "q0",
+        "locator": "西为仁寿塔段"
+      },
+      {
+        "title": "厦门大学建筑与土木工程学院《泉州东西塔》",
+        "url": "https://archt.xmu.edu.cn/info/1161/19184.htm",
+        "checked": "2026-12-15",
+        "key": "p3",
+        "locator": "双塔材料和塔高段"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "福建省",
+    "unit_id": "2-0020-3-005",
+    "national": {
+      "id": "T0015",
+      "unit": "2-0020-3-005",
+      "parent": "2-0020-3-005",
+      "province": "福建省",
+      "project": "开元寺",
+      "relation": "保护工程点名",
+      "parent_batch": 2,
+      "batch": null,
+      "merge_item": null,
+      "note": "第二批国保列泉州开元寺。区政府定线资料涵盖寺内建筑，市政府遗产介绍把仁寿塔列为重点遗存，2016年公布的勾缝修缮工程名称也明确列出该塔。工程报道可证归属线索，仍缺国保登记的本体清单。",
+      "next": "查开元寺文物构成清单及勾缝修缮正式批复，核保护对象编号。",
+      "evidence": [
+        {
+          "title": "泉州市政府《泉州市全国重点文物保护单位清单》",
+          "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/wwbhdwml/202311/U020231201333516976132.pdf",
+          "checked": "2026-12-15",
+          "key": "nfc1",
+          "locator": "第1页第3项，泉州开元寺"
+        },
+        {
+          "title": "鲤城区政府《鲤城区文物保护单位定线清单》2025年4月",
+          "url": "https://www.qzlc.gov.cn/zwgk/qzbm/wtly/ggl/202504/t20250429_3164783.htm",
+          "checked": "2026-12-15",
+          "key": "nfc0",
+          "locator": "国保栏第2项，闽政〔1996〕35号保护范围"
+        },
+        {
+          "title": "泉州晚报《开元寺：从海洋贸易中崛起的多元文化家园》泉州市政府转载",
+          "url": "https://www.quanzhou.gov.cn/lyb/lyxw/202104/t20210421_2547183.htm",
+          "checked": "2026-12-15",
+          "key": "q0",
+          "locator": "西为仁寿塔段"
+        },
+        {
+          "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+          "checked": "2026-12-15",
+          "key": "r4qz0",
+          "locator": "位置、重点遗存段，东西石塔及名称"
+        },
+        {
+          "title": "泉州市政府《开元寺文保工作获国家文物局肯定 东西塔勾缝修缮月底实施》",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201610/t20161013_382613.htm",
+          "checked": "2026-12-15",
+          "key": "r4qzfix",
+          "locator": "工程全名同时列镇国塔与仁寿塔，报道为拟实施阶段"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "开元寺",
+    "original_era": "宋至清",
+    "parent_id": "2-0020-3-005"
+  },
+  {
+    "id": "T0016",
+    "unit": "3-0105",
+    "name": "开元寺须弥塔",
+    "site": "河北正定",
+    "era": "唐代始建，明清修葺",
+    "method": "名录合并与维修",
+    "argument": "原库第三批只列开元寺钟楼。第六批合并表明确加入须弥塔，更名开元寺。河北省文物局将创建系于636年并记1805年修缮。修顶时发现以明清用品为主的供藏，能说明后期活动。",
+    "limit": "塔内早钱不能把建筑推至汉代。康熙、嘉庆两次修缮的范围和现存唐构比例尚不清楚。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "文化部 · 第六批全国重点文物保护单位名单及合并项目",
+        "url": "https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694678.htm",
+        "checked": "2026-12-15",
+        "key": "i0",
+        "locator": "合并项目第36项"
+      },
+      {
+        "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+        "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+        "checked": "2026-12-15",
+        "key": "zz0",
+        "locator": "开元寺须弥塔及合并说明"
+      },
+      {
+        "title": "文化部转载光明日报《河北正定古塔发现两千余件文物》",
+        "url": "https://www.mct.gov.cn/whzx/whyw/201112/t20111201_706957.htm",
+        "checked": "2026-12-15",
+        "key": "zz1",
+        "locator": "维修发现、康熙重修与文物年代"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河北省",
+    "unit_id": "3-0105-3-053",
+    "national": {
+      "id": "T0016",
+      "unit": "3-0105-3-053",
+      "parent": "3-0105-3-053",
+      "province": "河北省",
+      "project": "开元寺（正定）",
+      "relation": "明确合并",
+      "parent_batch": 3,
+      "batch": 6,
+      "merge_item": 36,
+      "note": "原第三批项目为开元寺钟楼，第六批将须弥塔与钟楼合并，名称改为开元寺。单塔纳入按第六批记。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "文化部 · 第六批全国重点文物保护单位名单及合并项目",
+          "url": "https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694678.htm",
+          "checked": "2026-12-15",
+          "key": "i0",
+          "locator": "合并项目第36项，河北正定开元寺须弥塔"
+        },
+        {
+          "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+          "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+          "checked": "2026-12-15",
+          "key": "zz0",
+          "locator": "开元寺钟楼条、须弥塔合并说明"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "开元寺钟楼",
+    "original_era": "唐至清",
+    "parent_id": "3-0105-3-053"
+  },
+  {
+    "id": "T0017",
+    "unit": "3-0137",
+    "name": "净藏禅师塔",
+    "site": "登封会善寺",
+    "era": "唐天宝五年（746）",
+    "method": "实物描述与维修",
+    "argument": "文物局记录这座僧人墓塔北面有述净藏生平的塔铭，八角仿木砖身、石刹。登封工程初验也指明单层亭阁式墓塔及746年，且有2017年起修缮塔身、券门和塔刹等记录，足以与附近其他寺塔区别。",
+    "limit": "746年据两份文保记录。未读铭文全文，不将年代说成亲见刻款，资料可能同源。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "郑州市文物局《净藏禅师塔》",
+        "url": "https://wwj.zhengzhou.gov.cn/country/3174986.jhtml",
+        "checked": "2026-12-15",
+        "key": "ja0",
+        "locator": "塔铭位置及形制段"
+      },
+      {
+        "title": "登封市政府《永泰寺塔和净藏禅师塔维修保护工程通过初验》",
+        "url": "https://public.dengfeng.gov.cn/D280805X/1990789.jhtml",
+        "checked": "2026-12-15",
+        "key": "fa1",
+        "locator": "净藏禅师塔工程段，第三批及修缮范围"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "3-0137-3-085",
+    "national": {
+      "id": "T0017",
+      "unit": "3-0137-3-085",
+      "parent": "3-0137-3-085",
+      "province": "河南省",
+      "project": "净藏禅师塔",
+      "relation": "单项列名",
+      "parent_batch": 3,
+      "batch": 3,
+      "merge_item": null,
+      "note": "郑州市文物局直接列为第三批，登封市维修公告同时核实1988年公布。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "郑州市文物局《净藏禅师塔》",
+          "url": "https://wwj.zhengzhou.gov.cn/country/3174986.jhtml",
+          "checked": "2026-12-15",
+          "key": "ja0",
+          "locator": "净藏禅师塔条，第三批"
+        },
+        {
+          "title": "登封市政府《永泰寺塔和净藏禅师塔维修保护工程通过初验》",
+          "url": "https://public.dengfeng.gov.cn/D280805X/1990789.jhtml",
+          "checked": "2026-12-15",
+          "key": "fa1",
+          "locator": "净藏禅师塔工程段"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "净藏禅师塔",
+    "original_era": "唐",
+    "parent_id": "3-0137-3-085"
+  },
+  {
+    "id": "T0018",
+    "unit": "3-0139",
+    "name": "凌霄塔",
+    "site": "河北正定天宁寺",
+    "era": "唐基，宋金塔身，后世修葺",
+    "method": "地宫铭文与形制",
+    "argument": "河北省文物局综合地宫石函铭和建筑风格，将塔基归唐、一至三层归宋式、四至六层判为金代。访古文也认为宋金先后施工，但把第四层算在宋段。原库唐至宋不足以覆盖上部年代。",
+    "limit": "第四层归属有分歧，七至九层不按下部推年。需复核分层测绘和石函全文。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+        "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+        "checked": "2026-12-15",
+        "key": "zz0",
+        "locator": "凌霄塔条，石函和各层判断"
+      },
+      {
+        "title": "经济观察报《正定：古城里的佛家奇构》",
+        "url": "https://jg-static.eeo.com.cn/article/info?channelUuid=1ee6038e438f47d38ea457155b9d1ae9&id=044f699e40e245e3949a7b23dad383fb",
+        "checked": "2026-12-15",
+        "key": "gh0",
+        "locator": "凌霄塔又称木塔段，第四层归属"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河北省",
+    "unit_id": "3-0139-3-087",
+    "national": {
+      "id": "T0018",
+      "unit": "3-0139-3-087",
+      "parent": "3-0139-3-087",
+      "province": "河北省",
+      "project": "凌霄塔",
+      "relation": "单项列名",
+      "parent_batch": 3,
+      "batch": 3,
+      "merge_item": null,
+      "note": "河北省文物局将正定天宁寺凌霄塔按独立项目列出，原库时代与省表不一致，身份按名称、地点和编号核对。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+          "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+          "checked": "2026-12-15",
+          "key": "zz0",
+          "locator": "凌霄塔条，3-0139-3-087，1988年1月13日"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "凌霄塔",
+    "original_era": "唐至宋",
+    "parent_id": "3-0139-3-087"
+  },
+  {
+    "id": "T0019",
+    "unit": "3-0150",
+    "name": "天宁寺塔",
+    "site": "北京广安门外",
+    "era": "辽天庆九至十年（1119—1120）",
+    "method": "建塔碑释文",
+    "argument": "王世仁记1991至1992年大修在刹座内取出建塔碑，碑所记旧称是天王寺舍利塔，起建在天庆九年，工期十个月。论文据此定为1119至1120年，与早期形制断代相合。",
+    "limit": "吴梦麟回忆中有天庆四年刻石之说，未明是否同石。建塔碑有出土部位和释文，优先采用，仍待原石影像核字。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "王世仁《北京天宁寺塔三题》北京市文物局藏刊",
+        "url": "https://wwj.beijing.gov.cn/bjww/resource/cms/article/bjww_362762/10872047/2020101016401499298.pdf",
+        "checked": "2026-12-15",
+        "key": "bn0",
+        "locator": "刊页5塔史与寺史，建塔碑主文"
+      },
+      {
+        "title": "北京市文物局《吴梦麟：追忆1979年白塔寺修缮》",
+        "url": "https://wwj.beijing.gov.cn/bjww/362760/362765/509143/index.html",
+        "checked": "2026-12-15",
+        "key": "hhb1",
+        "locator": "唐山地震后天宁寺塔调查回忆"
+      },
+      {
+        "title": "北京市政府《天宁寺塔》",
+        "url": "https://www.beijing.gov.cn/renwen/rwzyd/qxdw/gdshyqyxc/tnst/202309/t20230920_3263131.html",
+        "checked": "2026-12-15",
+        "key": "bn5",
+        "locator": "正文，形制与国保公布年"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "3-0150-3-098",
+    "national": {
+      "id": "T0019",
+      "unit": "3-0150-3-098",
+      "parent": "3-0150-3-098",
+      "province": "北京市",
+      "project": "天宁寺塔",
+      "relation": "单项列名",
+      "parent_batch": 3,
+      "batch": 3,
+      "merge_item": null,
+      "note": "北京市文物局第三批条目，地址西城区（原宣武区）。与其他省市同名塔分开。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "北京市文物局 · 第三批全国重点文物保护单位《天宁寺塔》",
+          "url": "https://wwj.beijing.gov.cn/bjww/362771/362779/dspqgzdwwbhdw/523298/index.html",
+          "checked": "2026-12-15",
+          "key": "nff0",
+          "locator": "批次、所在地区栏"
+        },
+        {
+          "title": "北京市政府《天宁寺塔》",
+          "url": "https://www.beijing.gov.cn/renwen/rwzyd/qxdw/gdshyqyxc/tnst/202309/t20230920_3263131.html",
+          "checked": "2026-12-15",
+          "key": "bn5",
+          "locator": "正文末，1988年公布"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "天宁寺塔",
+    "original_era": "辽",
+    "parent_id": "3-0150-3-098"
+  },
+  {
+    "id": "T0020",
+    "unit": "5-0208",
+    "name": "临济寺澄灵塔",
+    "site": "河北正定",
+    "era": "唐代创建，金代大修后形制",
+    "method": "维修分期",
+    "argument": "省文物局记录867年建塔以藏义玄禅师衣钵，1185年大修。1966年塔刹震毁，1985年重装。访古材料所记八角九级密檐及衣钵塔别称有助于确认对象。名录的金代与唐代创建分属两个事件。",
+    "limit": "现状保留金代大修后的外观，逐件砖石的年代不能据外观认定。年代主要依据省文物局。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+        "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+        "checked": "2026-12-15",
+        "key": "zz0",
+        "locator": "临济寺澄灵塔条，历次修缮"
+      },
+      {
+        "title": "经济观察报《正定：古城里的佛家奇构》",
+        "url": "https://jg-static.eeo.com.cn/article/info?channelUuid=1ee6038e438f47d38ea457155b9d1ae9&id=044f699e40e245e3949a7b23dad383fb",
+        "checked": "2026-12-15",
+        "key": "gh0",
+        "locator": "青塔别名及细部砖雕段，辅助辨认"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河北省",
+    "unit_id": "5-0208-3-014",
+    "national": {
+      "id": "T0020",
+      "unit": "5-0208-3-014",
+      "parent": "5-0208-3-014",
+      "province": "河北省",
+      "project": "临济寺澄灵塔",
+      "relation": "单项列名",
+      "parent_batch": 5,
+      "batch": 5,
+      "merge_item": null,
+      "note": "第五批表列河北正定临济寺澄灵塔，省文物局提供对应编号。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+          "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+          "checked": "2026-12-15",
+          "key": "be1",
+          "locator": "河南政报 PDF 第17页，第208项临济寺澄灵塔"
+        },
+        {
+          "title": "河北省文物局《河北省第一至六批全国重点文物保护单位简介》",
+          "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+          "checked": "2026-12-15",
+          "key": "zz0",
+          "locator": "临济寺澄灵塔条，5-0208-3-014"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "临济寺澄灵塔",
+    "original_era": "金",
+    "parent_id": "5-0208-3-014"
+  },
+  {
+    "id": "T0021",
+    "unit": "5-0338",
+    "name": "宝轮寺塔",
+    "site": "河南三门峡陕州故城",
+    "era": "金大定十六至十七年（1176—1177）",
+    "method": "塔铭转录",
+    "argument": "张超丽现场记录二层南壁嵌石，中央题三圣舍利宝塔，右上刻大定十六年四月起塔、十七年五月完工。河南档案资料也将重建系于1177年。铭文记了工程起讫，对现存砖塔的断代比早期寺史更直接。",
+    "limit": "河南日报称隋始建，档案网称唐僧建塔，前塔起源未决。仅核论文释文，未核拓本。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "张超丽《宝轮寺塔建筑特色及保护》炎黄地理 2021年第11期",
+        "url": "https://m.fx361.com/news/2021/1221/9408037.html",
+        "checked": "2026-12-15",
+        "key": "ca0",
+        "locator": "现场考察段图1，铭文与部位"
+      },
+      {
+        "title": "河南档案信息网《河南三门峡 四大回音建筑之一蛤蟆塔》",
+        "url": "https://www.hada.gov.cn/2022/06-29/154859.html",
+        "checked": "2026-12-15",
+        "key": "c1",
+        "locator": "前两段，塔名及重建"
+      },
+      {
+        "title": "河南日报《了不起的古建筑丨古塔寻春》郑州市政府转载",
+        "url": "https://www.zhengzhou.gov.cn/news7/9198142.jhtml",
+        "checked": "2026-12-15",
+        "key": "z2",
+        "locator": "宝轮寺塔图注，隋代说"
+      },
+      {
+        "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+        "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+        "checked": "2026-12-15",
+        "key": "be1",
+        "locator": "PDF第18页第338项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "5-0338-3-144",
+    "national": {
+      "id": "T0021",
+      "unit": "5-0338-3-144",
+      "parent": "5-0338-3-144",
+      "province": "河南省",
+      "project": "宝轮寺塔",
+      "relation": "单项列名",
+      "parent_batch": 5,
+      "batch": 5,
+      "merge_item": null,
+      "note": "第五批名单列河南三门峡宝轮寺塔，河南档案资料亦说明其公布批次。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+          "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+          "checked": "2026-12-15",
+          "key": "be1",
+          "locator": "河南政报 PDF 第18页，第338项宝轮寺塔"
+        },
+        {
+          "title": "河南档案信息网《河南三门峡 四大回音建筑之一蛤蟆塔》",
+          "url": "https://www.hada.gov.cn/2022/06-29/154859.html",
+          "checked": "2026-12-15",
+          "key": "c1",
+          "locator": "三圣舍利宝塔及2001年公布段"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "宝轮寺塔",
+    "original_era": "金",
+    "parent_id": "5-0338-3-144"
+  },
+  {
+    "id": "T0022",
+    "unit": "5-0355",
+    "name": "永泰寺唐塔",
+    "site": "河南登封永泰寺",
+    "era": "唐代",
+    "method": "现场维修记录",
+    "argument": "国保原表只写唐。郑州市文物局指出寺周有三塔，方形十一级密檐砖塔才是其中的唐塔。登封市维修初验逐座列出唐、金、明三塔，并记2018年开工。两份记录按形制和修缮对象对应。",
+    "limit": "文物局更具体称初唐，维修资料仅记唐代。没有直接纪年材料，暂止于唐。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "郑州市文物局《永泰寺塔》",
+        "url": "https://wwj.zhengzhou.gov.cn/country/3175027.jhtml",
+        "checked": "2026-12-15",
+        "key": "f0",
+        "locator": "简介中方形十一级塔"
+      },
+      {
+        "title": "登封市政府《永泰寺塔和净藏禅师塔维修保护工程通过初验》",
+        "url": "https://public.dengfeng.gov.cn/D280805X/1990789.jhtml",
+        "checked": "2026-12-15",
+        "key": "fa1",
+        "locator": "永泰寺塔三塔构成及初验段"
+      },
+      {
+        "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+        "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+        "checked": "2026-12-15",
+        "key": "be1",
+        "locator": "PDF第18页第355项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "5-0355-3-161",
+    "national": {
+      "id": "T0022",
+      "unit": "5-0355-3-161",
+      "parent": "5-0355-3-161",
+      "province": "河南省",
+      "project": "永泰寺塔",
+      "relation": "组项组成",
+      "parent_batch": 5,
+      "batch": 5,
+      "merge_item": null,
+      "note": "登封市工程初验公告明确把唐代密檐式砖塔列在永泰寺塔三塔之中。共享一个国保项目，名单所载唐代不适用于全部塔身。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+          "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+          "checked": "2026-12-15",
+          "key": "be1",
+          "locator": "河南政报 PDF 第18页，第355项永泰寺塔"
+        },
+        {
+          "title": "登封市政府《永泰寺塔和净藏禅师塔维修保护工程通过初验》",
+          "url": "https://public.dengfeng.gov.cn/D280805X/1990789.jhtml",
+          "checked": "2026-12-15",
+          "key": "fa1",
+          "locator": "初验公告永泰寺塔段，三塔构成及第五批"
+        },
+        {
+          "title": "郑州市文物局《永泰寺塔》",
+          "url": "https://wwj.zhengzhou.gov.cn/country/3175027.jhtml",
+          "checked": "2026-12-15",
+          "key": "f0",
+          "locator": "三座塔的名称、方位及形制"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "永泰寺塔",
+    "original_era": "唐",
+    "parent_id": "5-0355-3-161"
+  },
+  {
+    "id": "T0023",
+    "unit": "5-0355",
+    "name": "均庵主塔",
+    "site": "河南登封永泰寺",
+    "era": "金代",
+    "method": "塔铭线索与维修",
+    "argument": "文物局将方形三层砖塔识别为均庵主塔，提到塔后铭涉及金大安时期史事。工程初验单独列出金代均庵主塔，并记维修专家实地察看金塔。故将它从原表唐代条目中拆出。",
+    "limit": "铭文涉及大安时期并不证明建成于该年间。需查铭全文及修缮前照片。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "郑州市文物局《永泰寺塔》",
+        "url": "https://wwj.zhengzhou.gov.cn/country/3175027.jhtml",
+        "checked": "2026-12-15",
+        "key": "f0",
+        "locator": "金代均庵主塔及塔后铭段"
+      },
+      {
+        "title": "登封市政府《永泰寺塔和净藏禅师塔维修保护工程通过初验》",
+        "url": "https://public.dengfeng.gov.cn/D280805X/1990789.jhtml",
+        "checked": "2026-12-15",
+        "key": "fa1",
+        "locator": "金塔名及现场验收段"
+      },
+      {
+        "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+        "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+        "checked": "2026-12-15",
+        "key": "be1",
+        "locator": "PDF第18页第355项，母项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "5-0355-3-161",
+    "national": {
+      "id": "T0023",
+      "unit": "5-0355-3-161",
+      "parent": "5-0355-3-161",
+      "province": "河南省",
+      "project": "永泰寺塔",
+      "relation": "组项组成",
+      "parent_batch": 5,
+      "batch": 5,
+      "merge_item": null,
+      "note": "登封市工程初验公告明确把金代均庵主塔列在永泰寺塔三塔之中。共享一个国保项目，名单所载唐代不适用于全部塔身。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+          "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+          "checked": "2026-12-15",
+          "key": "be1",
+          "locator": "河南政报 PDF 第18页，第355项永泰寺塔"
+        },
+        {
+          "title": "登封市政府《永泰寺塔和净藏禅师塔维修保护工程通过初验》",
+          "url": "https://public.dengfeng.gov.cn/D280805X/1990789.jhtml",
+          "checked": "2026-12-15",
+          "key": "fa1",
+          "locator": "初验公告永泰寺塔段，三塔构成及第五批"
+        },
+        {
+          "title": "郑州市文物局《永泰寺塔》",
+          "url": "https://wwj.zhengzhou.gov.cn/country/3175027.jhtml",
+          "checked": "2026-12-15",
+          "key": "f0",
+          "locator": "三座塔的名称、方位及形制"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "永泰寺塔",
+    "original_era": "唐",
+    "parent_id": "5-0355-3-161"
+  },
+  {
+    "id": "T0024",
+    "unit": "5-0355",
+    "name": "肃然无为和尚塔",
+    "site": "河南登封永泰寺",
+    "era": "明代",
+    "method": "位置与维修记录",
+    "argument": "文物局把唐塔东侧的喇嘛式塔称为肃然和尚塔，并将其定为明代。初验公告在同组三塔中列出明代肃然无为和尚喇嘛式砖塔。地点、塔式和组内唯一的明塔互相对应，按一座处理。",
+    "limit": "僧人活动跨元明，不能据其生平直接推得建塔年。短名与全名的对应仍可用铭文复核。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "郑州市文物局《永泰寺塔》",
+        "url": "https://wwj.zhengzhou.gov.cn/country/3175027.jhtml",
+        "checked": "2026-12-15",
+        "key": "f0",
+        "locator": "唐塔东侧及肃然和尚段"
+      },
+      {
+        "title": "登封市政府《永泰寺塔和净藏禅师塔维修保护工程通过初验》",
+        "url": "https://public.dengfeng.gov.cn/D280805X/1990789.jhtml",
+        "checked": "2026-12-15",
+        "key": "fa1",
+        "locator": "三塔全名、明塔初验段"
+      },
+      {
+        "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+        "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+        "checked": "2026-12-15",
+        "key": "be1",
+        "locator": "PDF第18页第355项，母项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "5-0355-3-161",
+    "national": {
+      "id": "T0024",
+      "unit": "5-0355-3-161",
+      "parent": "5-0355-3-161",
+      "province": "河南省",
+      "project": "永泰寺塔",
+      "relation": "组项组成",
+      "parent_batch": 5,
+      "batch": 5,
+      "merge_item": null,
+      "note": "登封市工程初验公告明确把明代肃然无为和尚塔列在永泰寺塔三塔之中。共享一个国保项目，名单所载唐代不适用于全部塔身。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+          "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+          "checked": "2026-12-15",
+          "key": "be1",
+          "locator": "河南政报 PDF 第18页，第355项永泰寺塔"
+        },
+        {
+          "title": "登封市政府《永泰寺塔和净藏禅师塔维修保护工程通过初验》",
+          "url": "https://public.dengfeng.gov.cn/D280805X/1990789.jhtml",
+          "checked": "2026-12-15",
+          "key": "fa1",
+          "locator": "初验公告永泰寺塔段，三塔构成及第五批"
+        },
+        {
+          "title": "郑州市文物局《永泰寺塔》",
+          "url": "https://wwj.zhengzhou.gov.cn/country/3175027.jhtml",
+          "checked": "2026-12-15",
+          "key": "f0",
+          "locator": "三座塔的名称、方位及形制"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "永泰寺塔",
+    "original_era": "唐",
+    "parent_id": "5-0355-3-161"
+  },
+  {
+    "id": "T0025",
+    "unit": "5-0356",
+    "name": "法王寺密檐唐塔",
+    "site": "河南登封法王寺",
+    "era": "唐代",
+    "method": "形制与现场影像",
+    "argument": "文物局记录寺内有多座塔，其中一座方形十五级密檐砖塔位于寺后高台。河南日报照片说明指向塔群中最高的密檐砖塔，称为盛唐建筑。以位置和形制锁定这一座，未把其他单层塔算入。",
+    "limit": "先采用唐代。寺内其他小塔有唐与五代至宋金等不同描述，仍需逐塔定位，本组尚未完成。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "郑州市文物局《法王寺塔》",
+        "url": "https://wwj.zhengzhou.gov.cn/country/3175000.jhtml",
+        "checked": "2026-12-15",
+        "key": "a0",
+        "locator": "密檐式唐塔与其他小塔段"
+      },
+      {
+        "title": "河南日报《了不起的古建筑丨古塔寻春》郑州市政府转载",
+        "url": "https://www.zhengzhou.gov.cn/news7/9198142.jhtml",
+        "checked": "2026-12-15",
+        "key": "z2",
+        "locator": "法王寺塔图注"
+      },
+      {
+        "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+        "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+        "checked": "2026-12-15",
+        "key": "be1",
+        "locator": "PDF第18页第356项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "河南省",
+    "unit_id": "5-0356-3-162",
+    "national": {
+      "id": "T0025",
+      "unit": "5-0356-3-162",
+      "parent": "5-0356-3-162",
+      "province": "河南省",
+      "project": "法王寺塔",
+      "relation": "组项组成",
+      "parent_batch": 5,
+      "batch": 5,
+      "merge_item": null,
+      "note": "郑州市文物局在第五批法王寺塔条中明确描述唯一的十五级密檐唐塔，本条记录限定为该塔。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "河南政报2001年第10期 · 第五批全国重点文物保护单位名单",
+          "url": "https://file.henan.gov.cn/4500000001/2020-04-29/1588153646348UsXEu53R.pdf",
+          "checked": "2026-12-15",
+          "key": "be1",
+          "locator": "河南政报 PDF 第18页，第356项法王寺塔"
+        },
+        {
+          "title": "郑州市文物局《法王寺塔》",
+          "url": "https://wwj.zhengzhou.gov.cn/country/3175000.jhtml",
+          "checked": "2026-12-15",
+          "key": "a0",
+          "locator": "第五批法王寺塔条，密檐式唐塔1座"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "法王寺塔",
+    "original_era": "唐",
+    "parent_id": "5-0356-3-162"
+  },
+  {
+    "id": "T0026",
+    "unit": "7-0706",
+    "name": "万松老人塔",
+    "site": "北京西城砖塔胡同",
+    "era": "元塔内芯，清代包砌，民国修整",
+    "method": "旧籍、石匾与包砌",
+    "argument": "西城区史志资料引《帝京景物略》记七级砖塔。市文物局记1753年加至九级，将旧塔包入，另录南面重修石匾及1927年重修。包砌关系可解释明代记录和今天外观层数的差异。",
+    "limit": "七级内塔与九级外观按同一构筑物记一座。重修石匾只能直接证明清代工程。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "北京市文物局《万松老人塔》",
+        "url": "https://wwj.beijing.gov.cn/bjww/362771/362779/dqpqgzdwwbhdw/523511/index.html",
+        "checked": "2026-12-15",
+        "key": "ms0",
+        "locator": "说明栏，原塔包砌、石匾及民国修整"
+      },
+      {
+        "title": "北京市政府《西城古塔：万松老人塔》",
+        "url": "https://www.beijing.gov.cn/renwen/sy/bq/qsbj/zxzp/202311/t20231120_3305194.html",
+        "checked": "2026-12-15",
+        "key": "ms4",
+        "locator": "史志办所引帝京景物略"
+      },
+      {
+        "title": "中国政府网 · 第七批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/guoqing/2014-07/21/dqpqgzdwwbhdwmd.pdf",
+        "checked": "2026-12-15",
+        "key": "h2",
+        "locator": "PDF第43页第706项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "7-0706-3-004",
+    "national": {
+      "id": "T0026",
+      "unit": "7-0706-3-004",
+      "parent": "7-0706-3-004",
+      "province": "北京市",
+      "project": "万松老人塔",
+      "relation": "单项列名",
+      "parent_batch": 7,
+      "batch": 7,
+      "merge_item": null,
+      "note": "第七批直接列万松老人塔，北京市文物局名录复核。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "中国政府网 · 第七批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/guoqing/2014-07/21/dqpqgzdwwbhdwmd.pdf",
+          "checked": "2026-12-15",
+          "key": "h2",
+          "locator": "第43页，7-0706-3-004"
+        },
+        {
+          "title": "北京市文物局《万松老人塔》",
+          "url": "https://wwj.beijing.gov.cn/bjww/362771/362779/dqpqgzdwwbhdw/523511/index.html",
+          "checked": "2026-12-15",
+          "key": "ms0",
+          "locator": "名称及批次栏"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "万松老人塔",
+    "original_era": "元、清",
+    "parent_id": "7-0706-3-004"
+  },
+  {
+    "id": "T0027",
+    "unit": "8-0000-3-001",
+    "name": "通州燃灯塔",
+    "site": "北京通州大运河畔",
+    "era": "清康熙年间重建塔身",
+    "method": "地震与重建异说",
+    "argument": "两份北京地方资料均记1679年地震致塔身倒塌，后于康熙年间再建，1976年震损后于1987年修顶。市民族宗教委另将塔基归辽。合并表以清代列入大运河，和现存塔身年代相合。",
+    "limit": "具体重建年有1696、1698两说，尚不能证明各指开工和竣工。早期传说、塔基和现塔不混用。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "北京市民族宗教委《通州燃灯塔》",
+        "url": "https://mzzjw.beijing.gov.cn/bjmz/bjdzj/zjzhjs/fj/fjwwls/201903/t20190328_16115.html",
+        "checked": "2026-12-15",
+        "key": "tt0",
+        "locator": "正文首段，辽基与1696年说"
+      },
+      {
+        "title": "北京市政府《古塔凌云》",
+        "url": "https://www.beijing.gov.cn/renwen/bjgk/tzgk/tzgj/202304/t20230418_3058722.html",
+        "checked": "2026-12-15",
+        "key": "tt1",
+        "locator": "正文，1698年说及修顶"
+      },
+      {
+        "title": "国家林草局所载国务院第八批名单及合并项目",
+        "url": "https://www.forestry.gov.cn/main/4815/20191016/173000319923859.html",
+        "checked": "2026-12-15",
+        "key": "bh1",
+        "locator": "合并项目第16项，并入大运河"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "8-0000-3-001",
+    "national": {
+      "id": "T0027",
+      "unit": "8-0000-3-001",
+      "parent": "6-0810-3-513",
+      "province": "北京市",
+      "project": "大运河",
+      "relation": "明确合并",
+      "parent_batch": 6,
+      "batch": 8,
+      "merge_item": 16,
+      "note": "第六批京杭大运河在第七批合并后改称大运河。通州燃灯塔在第八批明确并入。母项跨省，单塔位于北京市通州区。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国家林草局所载国务院第八批名单及合并项目",
+          "url": "https://www.forestry.gov.cn/main/4815/20191016/173000319923859.html",
+          "checked": "2026-12-15",
+          "key": "bh1",
+          "locator": "合并第16项，8-0000-3-001"
+        },
+        {
+          "title": "文化部 · 第六批全国重点文物保护单位名单及合并项目",
+          "url": "https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694678.htm",
+          "checked": "2026-12-15",
+          "key": "i0",
+          "locator": "第810项，京杭大运河原名"
+        },
+        {
+          "title": "北京市文物局《通州燃灯塔》保护范围",
+          "url": "https://wwj.beijing.gov.cn/bjww/362771/362782/743882079/743882110/index.html",
+          "checked": "2026-12-15",
+          "key": "oih1",
+          "locator": "通州燃灯塔，保护范围"
+        },
+        {
+          "title": "北京市文物局《大运河》国家级文物保护单位条目",
+          "url": "https://wwj.beijing.gov.cn/bjww/362771/362779/dqpqgzdwwbhdw/523586/index.html",
+          "checked": "2026-12-15",
+          "key": "canal7",
+          "locator": "说明栏，第七批合并改名及所涉八省市"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "通州燃灯塔",
+    "original_era": "清",
+    "parent_id": "6-0810-3-513"
+  },
+  {
+    "id": "T0028",
+    "unit": "1-0065",
+    "name": "千寻塔",
+    "site": "大理崇圣寺三塔中部",
+    "era": "南诏时期，确年未定",
+    "method": "维修记述与藏物",
+    "argument": "田怀清将方形十六级大塔系于南诏丰祐时期，记明代震裂、1925年塔顶损坏及1978年起维修。工程案例也记塔刹震落、塔顶清理出土物。文旅部所述主塔平面与层级可将它同两座小塔区分。",
+    "limit": "供藏可能后入，只能说明供奉活动。未见能直接断定开工年的铭文，暂不取单年。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "田怀清《大理崇圣寺三塔的维修与发现》大理文化，公开节选",
+        "url": "https://www.fx361.com/page/2019/0115/6292090.shtml",
+        "checked": "2026-12-15",
+        "key": "dbb1",
+        "locator": "公开首两段，建塔说与震损"
+      },
+      {
+        "title": "上海潮旅信息科技《云南省崇圣寺三塔》监测案例介绍",
+        "url": "https://chaolv.jianweigroup.com/site/1/case/chongshengsi.html",
+        "checked": "2026-12-15",
+        "key": "ddq0",
+        "locator": "塔刹与1978年清理段"
+      },
+      {
+        "title": "文化和旅游部 · 大理州崇圣寺三塔文化旅游区",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35077",
+        "checked": "2026-12-15",
+        "key": "dl1",
+        "locator": "主塔与两小塔结构"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第65项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "云南省",
+    "unit_id": "1-0065-3-018",
+    "national": {
+      "id": "T0028",
+      "unit": "1-0065-3-018",
+      "parent": "1-0065-3-018",
+      "province": "云南省",
+      "project": "崇圣寺三塔",
+      "relation": "组项组成",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "文化和旅游部说明三塔由一大两小组成，千寻塔是主塔。三座共用第一批第65项，断代争议另记。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第65项崇圣寺三塔"
+        },
+        {
+          "title": "文化和旅游部 · 大理州崇圣寺三塔文化旅游区",
+          "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35077",
+          "checked": "2026-12-15",
+          "key": "dl1",
+          "locator": "主塔及南北两小塔构成段"
+        },
+        {
+          "title": "严绍军、方云、唐朝晖《云南大理崇圣寺南北塔倾斜成因研究》岩土力学 2012年第11期",
+          "url": "https://m.fx361.com/news/2012/0920/12717184.html",
+          "checked": "2026-12-15",
+          "key": "ddq1",
+          "locator": "引言与图1，方位和三塔布局"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "崇圣寺三塔",
+    "original_era": "唐、五代",
+    "parent_id": "1-0065-3-018"
+  },
+  {
+    "id": "T0029",
+    "unit": "1-0065",
+    "name": "崇圣寺南小塔",
+    "site": "大理崇圣寺三塔南侧",
+    "era": "五代或宋，待定",
+    "method": "工程测绘与异说",
+    "argument": "南侧十层八角砖塔不同于方形千寻塔。岩土研究引用监测资料，南塔向北偏西倾斜，顶部偏离中心约1.44米。论文将两小塔定为宋代增建，维修参与者田怀清则称五代始建。",
+    "limit": "监测数据只用来识别南塔，不能断年。文旅部称宋代风格，不能独立排除五代，待核砌体与塔藏记录。",
+    "scope": "时代未决",
+    "evidence": [
+      {
+        "title": "严绍军、方云、唐朝晖《云南大理崇圣寺南北塔倾斜成因研究》岩土力学 2012年第11期",
+        "url": "https://m.fx361.com/news/2012/0920/12717184.html",
+        "checked": "2026-12-15",
+        "key": "ddq1",
+        "locator": "引言、图1与南塔监测值"
+      },
+      {
+        "title": "田怀清《大理崇圣寺三塔的维修与发现》大理文化，公开节选",
+        "url": "https://www.fx361.com/page/2019/0115/6292090.shtml",
+        "checked": "2026-12-15",
+        "key": "dbb1",
+        "locator": "首段，南北两塔五代说"
+      },
+      {
+        "title": "文化和旅游部 · 大理州崇圣寺三塔文化旅游区",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35077",
+        "checked": "2026-12-15",
+        "key": "dl1",
+        "locator": "南北塔形制"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第65项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "云南省",
+    "unit_id": "1-0065-3-018",
+    "national": {
+      "id": "T0029",
+      "unit": "1-0065-3-018",
+      "parent": "1-0065-3-018",
+      "province": "云南省",
+      "project": "崇圣寺三塔",
+      "relation": "组项组成",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "文化和旅游部说明三塔由一大两小组成，南小塔是南侧八角砖塔。三座共用第一批第65项，断代争议另记。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第65项崇圣寺三塔"
+        },
+        {
+          "title": "文化和旅游部 · 大理州崇圣寺三塔文化旅游区",
+          "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35077",
+          "checked": "2026-12-15",
+          "key": "dl1",
+          "locator": "主塔及南北两小塔构成段"
+        },
+        {
+          "title": "严绍军、方云、唐朝晖《云南大理崇圣寺南北塔倾斜成因研究》岩土力学 2012年第11期",
+          "url": "https://m.fx361.com/news/2012/0920/12717184.html",
+          "checked": "2026-12-15",
+          "key": "ddq1",
+          "locator": "引言与图1，方位和三塔布局"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "崇圣寺三塔",
+    "original_era": "唐、五代",
+    "parent_id": "1-0065-3-018"
+  },
+  {
+    "id": "T0030",
+    "unit": "1-0065",
+    "name": "崇圣寺北小塔",
+    "site": "大理崇圣寺三塔北侧",
+    "era": "五代或宋，待定",
+    "method": "工程测绘与异说",
+    "argument": "北侧八角十层砖塔在测绘记录中向西偏南倾斜，顶部偏离中心约1.03米，与南塔记录可区分。国保初表对整组列唐、五代，田怀清指北塔所在小塔组为五代，岩土研究则以宋代增建解释。",
+    "limit": "没有查到北塔独有的建造题记。与南塔形制一致不足以证明同年，工程监测亦非年代测定。",
+    "scope": "时代未决",
+    "evidence": [
+      {
+        "title": "严绍军、方云、唐朝晖《云南大理崇圣寺南北塔倾斜成因研究》岩土力学 2012年第11期",
+        "url": "https://m.fx361.com/news/2012/0920/12717184.html",
+        "checked": "2026-12-15",
+        "key": "ddq1",
+        "locator": "引言、图1与北塔监测值"
+      },
+      {
+        "title": "田怀清《大理崇圣寺三塔的维修与发现》大理文化，公开节选",
+        "url": "https://www.fx361.com/page/2019/0115/6292090.shtml",
+        "checked": "2026-12-15",
+        "key": "dbb1",
+        "locator": "首段，五代说"
+      },
+      {
+        "title": "文化和旅游部 · 大理州崇圣寺三塔文化旅游区",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35077",
+        "checked": "2026-12-15",
+        "key": "dl1",
+        "locator": "两小塔宋代风格"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第65项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "云南省",
+    "unit_id": "1-0065-3-018",
+    "national": {
+      "id": "T0030",
+      "unit": "1-0065-3-018",
+      "parent": "1-0065-3-018",
+      "province": "云南省",
+      "project": "崇圣寺三塔",
+      "relation": "组项组成",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "文化和旅游部说明三塔由一大两小组成，北小塔是北侧八角砖塔。三座共用第一批第65项，断代争议另记。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第65项崇圣寺三塔"
+        },
+        {
+          "title": "文化和旅游部 · 大理州崇圣寺三塔文化旅游区",
+          "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35077",
+          "checked": "2026-12-15",
+          "key": "dl1",
+          "locator": "主塔及南北两小塔构成段"
+        },
+        {
+          "title": "严绍军、方云、唐朝晖《云南大理崇圣寺南北塔倾斜成因研究》岩土力学 2012年第11期",
+          "url": "https://m.fx361.com/news/2012/0920/12717184.html",
+          "checked": "2026-12-15",
+          "key": "ddq1",
+          "locator": "引言与图1，方位和三塔布局"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "崇圣寺三塔",
+    "original_era": "唐、五代",
+    "parent_id": "1-0065-3-018"
+  },
+  {
+    "id": "T0031",
+    "unit": "1-0066",
+    "name": "景云二年塔",
+    "site": "北京房山云居寺北塔院西北角",
+    "era": "唐景云二年（711）",
+    "method": "塔身题刻",
+    "argument": "云居寺古塔介绍指明西北角方形小塔为景云二年塔。现场报道转录塔身残刻，记景云二年辛亥四月建造，并报道风化和轻微倾斜。位置、题刻和纪年共同限定到这一座。",
+    "limit": "李书华旧文两次写西南角，景云与开元十五年分属两塔。依据云居寺图文暂取西北角。题刻据报道，未见完整拓片。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "李书华《房山游记》，房山区政协《房山文史资料全编·甲集》上，印刷页462",
+        "url": "https://zx.bjfsh.gov.cn/zxsz/fswszlqb/fswszlqbjj/202510/P020251010737993579741.pdf#page=172",
+        "checked": "2026-12-15",
+        "key": "fff1",
+        "locator": "印刷页462，景云二年位置与今说有异"
+      },
+      {
+        "title": "北京市政府《云居寺唐塔群将启动修复》",
+        "url": "https://www.beijing.gov.cn/renwen/sy/whkb/202008/t20200827_1991909.html",
+        "checked": "2026-12-15",
+        "key": "yg1",
+        "locator": "景云二年塔题刻及采访段"
+      },
+      {
+        "title": "云居百科《云居寺唐塔与辽塔》北京号",
+        "url": "https://xinwen.bjd.com.cn/content/s68649865d5ded84697ed5ff5.html",
+        "checked": "2026-12-15",
+        "key": "yk4",
+        "locator": "塔身轮廓段，西北角小唐塔"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第66项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "1-0066-3-019",
+    "national": {
+      "id": "T0031",
+      "unit": "1-0066-3-019",
+      "parent": "1-0066-3-019",
+      "province": "北京市",
+      "project": "房山云居寺塔及石经",
+      "relation": "组内单体待核",
+      "parent_batch": 1,
+      "batch": null,
+      "merge_item": null,
+      "note": "房山区政府记述唐辽塔群，旧文与塔群资料可定位景云二年塔。现有复函点名太极元年塔，不能推及其他各角。",
+      "next": "补查石塔保护工程单体表和登记档案，按铭题、方位逐座对应。",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第66项房山云居寺塔及石经"
+        },
+        {
+          "title": "房山区政府《云居寺塔及石经》",
+          "url": "https://www.bjfsh.gov.cn/zjfs/lswh/wwbh/201903/t20190318_39954186.shtml?type=computer",
+          "checked": "2026-12-15",
+          "key": "oij0",
+          "locator": "云居寺塔及石经条，唐辽塔群与首批公布"
+        },
+        {
+          "title": "北京市文物局关于房山云居寺塔及石经石塔保护项目技术方案核准的复函",
+          "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/11000376/index.html",
+          "checked": "2026-12-15",
+          "key": "oif1",
+          "locator": "石塔保护复函第六点，仅明确点到太极元年塔"
+        },
+        {
+          "title": "李书华《房山游记》，房山区政协《房山文史资料全编·甲集》上，印刷页462",
+          "url": "https://zx.bjfsh.gov.cn/zxsz/fswszlqb/fswszlqbjj/202510/P020251010737993579741.pdf#page=172",
+          "checked": "2026-12-15",
+          "key": "fff1",
+          "locator": "印刷页462，角塔铭题，作位置辅助"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "房山云居寺塔及石经",
+    "original_era": "隋、唐、辽、金",
+    "parent_id": "1-0066-3-019"
+  },
+  {
+    "id": "T0032",
+    "unit": "1-0066",
+    "name": "云居寺北塔（罗汉塔）",
+    "site": "北京房山云居寺北塔院",
+    "era": "辽建，明修",
+    "method": "建筑分期与立项",
+    "argument": "北京市政府资料记北塔始建于辽、明代修葺，并说明下部楼阁、中部鼓、上部钟的复合形制。云居寺资料以八角须弥座、伎乐浮雕和四角小塔区分主塔。文物局复函明确将北塔归入云居寺塔及石经。",
+    "limit": "李书华曾推测中央塔早于或同时于四角唐塔，但其自述无中央塔纪年可凭，推断依赖未证的原始布局。暂从今说，立项不等于完工。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "李书华《房山游记》，房山区政协《房山文史资料全编·甲集》上，印刷页462",
+        "url": "https://zx.bjfsh.gov.cn/zxsz/fswszlqb/fswszlqbjj/202510/P020251010737993579741.pdf#page=172",
+        "checked": "2026-12-15",
+        "key": "fff1",
+        "locator": "印刷页462，李书华据四角位置推测唐代"
+      },
+      {
+        "title": "北京市政府《云居寺》",
+        "url": "https://www.beijing.gov.cn/renwen/bjgk/fsgk/fswl/202303/t20230302_2927709.html",
+        "checked": "2026-12-15",
+        "key": "yg3",
+        "locator": "罗汉塔别名及建筑分段"
+      },
+      {
+        "title": "云居百科《云居寺唐塔与辽塔》北京号",
+        "url": "https://xinwen.bjd.com.cn/content/s68649865d5ded84697ed5ff5.html",
+        "checked": "2026-12-15",
+        "key": "yk4",
+        "locator": "北塔须弥座和装饰段"
+      },
+      {
+        "title": "北京市文物局《云居寺塔及石经（北塔）抢险修缮工程立项的复函》",
+        "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/xxgkgzdt/1785600/index.html",
+        "checked": "2026-12-15",
+        "key": "yg4",
+        "locator": "复函正文及文物保函2011年第956号"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第66项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "1-0066-3-019",
+    "national": {
+      "id": "T0032",
+      "unit": "1-0066-3-019",
+      "parent": "1-0066-3-019",
+      "province": "北京市",
+      "project": "房山云居寺塔及石经",
+      "relation": "保护工程点名",
+      "parent_batch": 1,
+      "batch": null,
+      "merge_item": null,
+      "note": "北京市文物局在云居寺塔及石经项目下单独批准北塔抢险修缮立项。可证工程归属，不等于单列国保。",
+      "next": "补核正式文物构成清册，工程文件单列留证。",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第66项房山云居寺塔及石经"
+        },
+        {
+          "title": "北京市文物局《云居寺塔及石经（北塔）抢险修缮工程立项的复函》",
+          "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/xxgkgzdt/1785600/index.html",
+          "checked": "2026-12-15",
+          "key": "yg4",
+          "locator": "北塔抢险立项复函第一点"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "房山云居寺塔及石经",
+    "original_era": "隋、唐、辽、金",
+    "parent_id": "1-0066-3-019"
+  },
+  {
+    "id": "T0033",
+    "unit": "1-0067",
+    "name": "玄奘塔",
+    "site": "西安兴教寺三塔中央",
+    "era": "唐总章二年（669）建塔",
+    "method": "人物志与塔铭年代",
+    "argument": "《西安市志》分记玄奘于664年去世后初葬白鹿原、669年迁至少陵原并立塔。寺志条将中间五层砖塔认作玄奘葬骨塔，省志表也系于669年。宛盈研究指出现知塔铭于开成年间追立。",
+    "limit": "迁葬、建塔、立铭属于不同事件。铭文研究只读到提要，未据铭刻时间推定全部现存砖体的年代。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "西安市地方志编纂委员会《西安市志》第七卷",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xas_16198/201711/P020240923626792713048.pdf",
+        "checked": "2026-12-15",
+        "key": "xg0",
+        "locator": "PDF第147页兴教寺、第419页玄奘传"
+      },
+      {
+        "title": "陕西省地方志编纂委员会《陕西省志·建设志》",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923623109161543.pdf",
+        "checked": "2026-12-15",
+        "key": "xs0",
+        "locator": "PDF第165页玄奘塔行"
+      },
+      {
+        "title": "宛盈《玄奘、窥基二塔铭的建立与文本流传》中华文史论丛 2021年第4期，出版社提要",
+        "url": "https://www.trueart.com/news/498386.html",
+        "checked": "2026-12-15",
+        "key": "iq0",
+        "locator": "宛盈论文提要"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第67项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "陕西省",
+    "unit_id": "1-0067-3-020",
+    "national": {
+      "id": "T0033",
+      "unit": "1-0067-3-020",
+      "parent": "1-0067-3-020",
+      "province": "陕西省",
+      "project": "兴教寺塔",
+      "relation": "组项组成",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "《西安市长安区志》明确将玄奘、窥基、圆测三座墓塔作为全国重点保护文物。本条对应玄奘塔，共用第一批兴教寺塔项目。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第67项兴教寺塔"
+        },
+        {
+          "title": "《西安市长安区志（1990～2010）》兴教寺及文物保护单位表",
+          "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/sxdelpdf/dxas_16198/202007/P020240923597830211775.pdf",
+          "checked": "2026-12-15",
+          "key": "ngi0",
+          "locator": "PDF第421页（印刷页356）兴教寺及第995页兴教寺塔行"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "兴教寺塔",
+    "original_era": "唐",
+    "parent_id": "1-0067-3-020"
+  },
+  {
+    "id": "T0034",
+    "unit": "1-0067",
+    "name": "窥基塔",
+    "site": "西安兴教寺玄奘塔旁",
+    "era": "唐代，具体年未定",
+    "method": "方志与追铭",
+    "argument": "市志以三塔布局定位弟子墓塔，人物条记窥基生卒为632至682年，舍利塔在兴教寺。省志续表将该塔列为唐代三层方形楼阁式塔。有关塔铭研究把追立铭文放在开成年间。",
+    "limit": "682年是卒年。追铭年代也不能直接给塔身断年。本文未见塔基发掘资料和完整铭文。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "西安市地方志编纂委员会《西安市志》第七卷",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xas_16198/201711/P020240923626792713048.pdf",
+        "checked": "2026-12-15",
+        "key": "xg0",
+        "locator": "PDF第147页三塔、第422页窥基传"
+      },
+      {
+        "title": "陕西省地方志编纂委员会《陕西省志·建设志》",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923623109161543.pdf",
+        "checked": "2026-12-15",
+        "key": "xs0",
+        "locator": "PDF第166页续表窥基塔行"
+      },
+      {
+        "title": "宛盈《玄奘、窥基二塔铭的建立与文本流传》中华文史论丛 2021年第4期，出版社提要",
+        "url": "https://www.trueart.com/news/498386.html",
+        "checked": "2026-12-15",
+        "key": "iq0",
+        "locator": "开成年间追立塔铭提要"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第67项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "陕西省",
+    "unit_id": "1-0067-3-020",
+    "national": {
+      "id": "T0034",
+      "unit": "1-0067-3-020",
+      "parent": "1-0067-3-020",
+      "province": "陕西省",
+      "project": "兴教寺塔",
+      "relation": "组项组成",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "《西安市长安区志》明确将玄奘、窥基、圆测三座墓塔作为全国重点保护文物。本条对应窥基塔，共用第一批兴教寺塔项目。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第67项兴教寺塔"
+        },
+        {
+          "title": "《西安市长安区志（1990～2010）》兴教寺及文物保护单位表",
+          "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/sxdelpdf/dxas_16198/202007/P020240923597830211775.pdf",
+          "checked": "2026-12-15",
+          "key": "ngi0",
+          "locator": "PDF第421页（印刷页356）兴教寺及第995页兴教寺塔行"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "兴教寺塔",
+    "original_era": "唐",
+    "parent_id": "1-0067-3-020"
+  },
+  {
+    "id": "T0035",
+    "unit": "1-0067",
+    "name": "圆测塔",
+    "site": "西安兴教寺玄奘塔旁",
+    "era": "北宋迁骨说与唐塔记载待辨",
+    "method": "舍利迁移与异说",
+    "argument": "省志表把圆测塔列为唐代三层塔。隆莲据宋复塔铭序等资料记圆测696年卒于洛阳，部分遗骨先葬丰德寺，1115年再分至兴教寺玄奘塔旁，与窥基塔相对。这使直接沿用整组唐代断年存疑。",
+    "limit": "1115年只作迁骨线索，不能据此断言整塔始建于宋。需核宋复铭原石及修缮记录，暂不定现存砖体年代。",
+    "scope": "时代未决",
+    "evidence": [
+      {
+        "title": "陕西省地方志编纂委员会《陕西省志·建设志》",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923623109161543.pdf",
+        "checked": "2026-12-15",
+        "key": "xs0",
+        "locator": "PDF第165页圆测塔行"
+      },
+      {
+        "title": "隆莲《中国佛教人物·圆测》网络转录",
+        "url": "https://www.quanxue.cn/ct_fojia/zgfojiarw/zgfojiarw41.html",
+        "checked": "2026-12-15",
+        "key": "xl0",
+        "locator": "生平段末政和五年迁骨及宋复塔铭序"
+      },
+      {
+        "title": "西安市地方志编纂委员会《西安市志》第七卷",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xas_16198/201711/P020240923626792713048.pdf",
+        "checked": "2026-12-15",
+        "key": "xg0",
+        "locator": "PDF第147页两侧小塔"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第67项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "陕西省",
+    "unit_id": "1-0067-3-020",
+    "national": {
+      "id": "T0035",
+      "unit": "1-0067-3-020",
+      "parent": "1-0067-3-020",
+      "province": "陕西省",
+      "project": "兴教寺塔",
+      "relation": "组项组成",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "《西安市长安区志》明确将玄奘、窥基、圆测三座墓塔作为全国重点保护文物。本条对应圆测塔，共用第一批兴教寺塔项目。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第67项兴教寺塔"
+        },
+        {
+          "title": "《西安市长安区志（1990～2010）》兴教寺及文物保护单位表",
+          "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/sxdelpdf/dxas_16198/202007/P020240923597830211775.pdf",
+          "checked": "2026-12-15",
+          "key": "ngi0",
+          "locator": "PDF第421页（印刷页356）兴教寺及第995页兴教寺塔行"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "兴教寺塔",
+    "original_era": "唐",
+    "parent_id": "1-0067-3-020"
+  },
+  {
+    "id": "T0036",
+    "unit": "1-0076",
+    "name": "海宝塔",
+    "site": "宁夏银川城北",
+    "era": "清乾隆四十三年（1778）重建",
+    "method": "地方志与震灾记录",
+    "argument": "《宁夏府志》称初建时间无考，分记康熙年间震损与募修、乾隆三年地震后塔废、四十三年捐资重建。地方文史资料也记1778年重建，和第一批名录所列清代一致。",
+    "limit": "地方志中赫连勃勃与五代并列的传述有年代问题，不作初建依据。后出文史材料可能沿用府志。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "清张金城修、杨浣两纂《宁夏府志》卷六 · 识典古籍文本",
+        "url": "https://www.shidianguji.com/book/LGS10115355/chapter/1m2ad2qlvu3hu",
+        "checked": "2026-12-15",
+        "key": "hj0",
+        "locator": "卷六海宝塔在振武门外条"
+      },
+      {
+        "title": "华兴时报《宁夏文史》2024年2月19日第7版",
+        "url": "https://www.hxsbs.com/szb/att/202402/19/46125e5b-447d-4a54-9647-614a4d7ca280.pdf",
+        "checked": "2026-12-15",
+        "key": "ne3",
+        "locator": "第7版银川震灾后重建海宝塔段"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第76项"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "宁夏回族自治区",
+    "unit_id": "1-0076-3-029",
+    "national": {
+      "id": "T0036",
+      "unit": "1-0076-3-029",
+      "parent": "1-0076-3-029",
+      "province": "宁夏回族自治区",
+      "project": "海宝塔",
+      "relation": "单项列名",
+      "parent_batch": 1,
+      "batch": 1,
+      "merge_item": null,
+      "note": "公告列宁夏银川海宝塔，按清代重建后的名称对应。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第76项海宝塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "海宝塔",
+    "original_era": "清",
+    "parent_id": "1-0076-3-029"
+  },
+  {
+    "id": "T0037",
+    "unit": "1-0066-3-019",
+    "name": "太极元年塔（田义起造像塔）",
+    "site": "北京房山云居寺北塔院东南角",
+    "era": "唐太极元年（712）",
+    "method": "角位、铭刻与调查编号",
+    "scope": "有明确纪年依据",
+    "argument": "李书华1935年重游云居寺，记东南角小石塔西面有太极元年四月的文字，并列出王利贞之名。朱己祥调查目录把房山云居寺田义起造像塔列为BJ3，纪年也是太极元年。四塔图文资料以太极元年标示这座小塔。所记角位、铭面和年号能够对应，故把两名合为一条。",
+    "limit": "王利贞是旧游记中与铭文相关的人名。没有据此把他等同于造塔人。调查仅核公开目录，未见铭文全拓，现址是否经过迁置仍待核。",
+    "evidence": [
+      {
+        "title": "李书华《房山游记》，房山区政协《房山文史资料全编·甲集》上，印刷页462",
+        "url": "https://zx.bjfsh.gov.cn/zxsz/fswszlqb/fswszlqbjj/202510/P020251010737993579741.pdf#page=172",
+        "checked": "2026-12-15",
+        "key": "fff1",
+        "locator": "PDF第172页，东南角小石塔西面题字"
+      },
+      {
+        "title": "朱己祥《中原东部唐代佛堂形组合式造像塔调查》甘肃文化出版社，2021年，东方书店所载目录",
+        "url": "https://www.toho-shoten.co.jp/toho-web/search/detail?bookType=ch&id=472424",
+        "checked": "2026-12-15",
+        "key": "yyt0",
+        "locator": "目录北京组BJ3，田义起与公元纪年"
+      },
+      {
+        "title": "《北京地区最大的组合式塔——云居寺北塔》微精选转载，仅作图文对照",
+        "url": "https://fanshouji.com/bei-jing-di-qu-zui-da-de-zu-he-shi-ta-yun-ju-si-bei-ta",
+        "checked": "2026-12-15",
+        "key": "fkb1",
+        "locator": "四隅小塔段及太极元年塔图注"
+      },
+      {
+        "title": "云居百科《云居寺唐塔与辽塔》北京号",
+        "url": "https://xinwen.bjd.com.cn/content/s68649865d5ded84697ed5ff5.html",
+        "checked": "2026-12-15",
+        "key": "yk4",
+        "locator": "北塔四角小唐塔段，仅核建筑组合"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "1-0066-3-019",
+    "national": {
+      "id": "T0037",
+      "unit": "1-0066-3-019",
+      "parent": "1-0066-3-019",
+      "province": "北京市",
+      "project": "房山云居寺塔及石经",
+      "relation": "保护工程点名",
+      "parent_batch": 1,
+      "batch": null,
+      "merge_item": null,
+      "note": "石塔保护项目复函第六点直接要求详勘太极元年塔。该版方案暂未获同意，点名可证项目联系，不证明单列或已施工。",
+      "next": "补核正式文物构成清册，工程文件单列留证。",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第66项房山云居寺塔及石经"
+        },
+        {
+          "title": "北京市文物局关于房山云居寺塔及石经石塔保护项目技术方案核准的复函",
+          "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/11000376/index.html",
+          "checked": "2026-12-15",
+          "key": "oif1",
+          "locator": "暂不同意及第六点，太极元年塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "房山云居寺塔及石经",
+    "original_era": "隋、唐、辽、金",
+    "parent_id": "1-0066-3-019"
+  },
+  {
+    "id": "T0038",
+    "unit": "1-0066-3-019",
+    "name": "开元十年塔（李文安造像塔）",
+    "site": "北京房山云居寺北塔院东北角",
+    "era": "唐开元十年（722）",
+    "method": "铭题与调查编号",
+    "scope": "有明确纪年依据",
+    "argument": "《房山游记》在东北角小石塔东面记录李公石浮图铭和开元十年四月。房山区政府的介绍列出相同铭题，将其与李文安为亡妻建塔联系起来。朱己祥调查目录BJ4也使用李文安之名。三处记载可用铭题与年号互相定位，有助于把此塔与同院另三座小石塔区分开。",
+    "limit": "房山区文章将铭文所述事迹与纪年并列，未核铭文全拓，暂不据介绍推定李文安的具体官职。旧文的朝向有待测绘复核。",
+    "evidence": [
+      {
+        "title": "李书华《房山游记》，房山区政协《房山文史资料全编·甲集》上，印刷页462",
+        "url": "https://zx.bjfsh.gov.cn/zxsz/fswszlqb/fswszlqbjj/202510/P020251010737993579741.pdf#page=172",
+        "checked": "2026-12-15",
+        "key": "fff1",
+        "locator": "PDF第172页，东北角及铭文题名"
+      },
+      {
+        "title": "房山区政府《北京地区保存最完整、最精美的古塔，在房山这里》",
+        "url": "https://www.bjfsh.gov.cn/zhxw/fsdt/202506/t20250609_40089638_fs.shtml",
+        "checked": "2026-12-15",
+        "key": "uuy0",
+        "locator": "开头纪年和李文安为亡妻建塔段"
+      },
+      {
+        "title": "朱己祥《中原东部唐代佛堂形组合式造像塔调查》甘肃文化出版社，2021年，东方书店所载目录",
+        "url": "https://www.toho-shoten.co.jp/toho-web/search/detail?bookType=ch&id=472424",
+        "checked": "2026-12-15",
+        "key": "yyt0",
+        "locator": "目录北京组BJ4，塔名及年号"
+      },
+      {
+        "title": "云居百科《云居寺唐塔与辽塔》北京号",
+        "url": "https://xinwen.bjd.com.cn/content/s68649865d5ded84697ed5ff5.html",
+        "checked": "2026-12-15",
+        "key": "yk4",
+        "locator": "开元十年塔造像段及图注"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "1-0066-3-019",
+    "national": {
+      "id": "T0038",
+      "unit": "1-0066-3-019",
+      "parent": "1-0066-3-019",
+      "province": "北京市",
+      "project": "房山云居寺塔及石经",
+      "relation": "组内单体待核",
+      "parent_batch": 1,
+      "batch": null,
+      "merge_item": null,
+      "note": "房山区政府记述唐辽塔群，旧文与塔群资料可定位开元十年塔。现有复函点名太极元年塔，不能推及其他各角。",
+      "next": "补查石塔保护工程单体表和登记档案，按铭题、方位逐座对应。",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第66项房山云居寺塔及石经"
+        },
+        {
+          "title": "房山区政府《云居寺塔及石经》",
+          "url": "https://www.bjfsh.gov.cn/zjfs/lswh/wwbh/201903/t20190318_39954186.shtml?type=computer",
+          "checked": "2026-12-15",
+          "key": "oij0",
+          "locator": "云居寺塔及石经条，唐辽塔群与首批公布"
+        },
+        {
+          "title": "北京市文物局关于房山云居寺塔及石经石塔保护项目技术方案核准的复函",
+          "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/11000376/index.html",
+          "checked": "2026-12-15",
+          "key": "oif1",
+          "locator": "石塔保护复函第六点，仅明确点到太极元年塔"
+        },
+        {
+          "title": "李书华《房山游记》，房山区政协《房山文史资料全编·甲集》上，印刷页462",
+          "url": "https://zx.bjfsh.gov.cn/zxsz/fswszlqb/fswszlqbjj/202510/P020251010737993579741.pdf#page=172",
+          "checked": "2026-12-15",
+          "key": "fff1",
+          "locator": "印刷页462，角塔铭题，作位置辅助"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "房山云居寺塔及石经",
+    "original_era": "隋、唐、辽、金",
+    "parent_id": "1-0066-3-019"
+  },
+  {
+    "id": "T0039",
+    "unit": "1-0066-3-019",
+    "name": "开元十五年塔（郑玄泰造像塔）",
+    "site": "北京房山云居寺北塔院西南角",
+    "era": "唐开元十五年（727）",
+    "method": "方位异文核对",
+    "scope": "有明确纪年依据",
+    "argument": "李书华记录西南角东面有《大唐云居寺石浮图铭》，署开元十五年。下行再次写成西南角，却另记景云二年。两处不能仅凭角位合并。云居寺图文把景云二年塔定位在西北，朱己祥调查目录也分列BJ2和BJ5。保留开元十五年塔的西南角定位，并把景云二年塔另列。",
+    "limit": "年号对应较清楚。西南角定位是综合推定，旧文重复角位的原因未明。撰铭者和造塔题名不能混用，需按现场平面图复查。",
+    "evidence": [
+      {
+        "title": "李书华《房山游记》，房山区政协《房山文史资料全编·甲集》上，印刷页462",
+        "url": "https://zx.bjfsh.gov.cn/zxsz/fswszlqb/fswszlqbjj/202510/P020251010737993579741.pdf#page=172",
+        "checked": "2026-12-15",
+        "key": "fff1",
+        "locator": "PDF第172页，相邻两行均写西南角，须看原页"
+      },
+      {
+        "title": "朱己祥《中原东部唐代佛堂形组合式造像塔调查》甘肃文化出版社，2021年，东方书店所载目录",
+        "url": "https://www.toho-shoten.co.jp/toho-web/search/detail?bookType=ch&id=472424",
+        "checked": "2026-12-15",
+        "key": "yyt0",
+        "locator": "目录北京组BJ2与BJ5"
+      },
+      {
+        "title": "云居百科《云居寺唐塔与辽塔》北京号",
+        "url": "https://xinwen.bjd.com.cn/content/s68649865d5ded84697ed5ff5.html",
+        "checked": "2026-12-15",
+        "key": "yk4",
+        "locator": "塔身轮廓段，西北角为景云二年塔"
+      },
+      {
+        "title": "《北京地区最大的组合式塔——云居寺北塔》微精选转载，仅作图文对照",
+        "url": "https://fanshouji.com/bei-jing-di-qu-zui-da-de-zu-he-shi-ta-yun-ju-si-bei-ta",
+        "checked": "2026-12-15",
+        "key": "fkb1",
+        "locator": "四隅小塔段及开元十五年塔图注"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "1-0066-3-019",
+    "national": {
+      "id": "T0039",
+      "unit": "1-0066-3-019",
+      "parent": "1-0066-3-019",
+      "province": "北京市",
+      "project": "房山云居寺塔及石经",
+      "relation": "组内单体待核",
+      "parent_batch": 1,
+      "batch": null,
+      "merge_item": null,
+      "note": "房山区政府记述唐辽塔群，旧文与塔群资料可定位开元十五年塔。现有复函点名太极元年塔，不能推及其他各角。",
+      "next": "补查石塔保护工程单体表和登记档案，按铭题、方位逐座对应。",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第66项房山云居寺塔及石经"
+        },
+        {
+          "title": "房山区政府《云居寺塔及石经》",
+          "url": "https://www.bjfsh.gov.cn/zjfs/lswh/wwbh/201903/t20190318_39954186.shtml?type=computer",
+          "checked": "2026-12-15",
+          "key": "oij0",
+          "locator": "云居寺塔及石经条，唐辽塔群与首批公布"
+        },
+        {
+          "title": "北京市文物局关于房山云居寺塔及石经石塔保护项目技术方案核准的复函",
+          "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/11000376/index.html",
+          "checked": "2026-12-15",
+          "key": "oif1",
+          "locator": "石塔保护复函第六点，仅明确点到太极元年塔"
+        },
+        {
+          "title": "李书华《房山游记》，房山区政协《房山文史资料全编·甲集》上，印刷页462",
+          "url": "https://zx.bjfsh.gov.cn/zxsz/fswszlqb/fswszlqbjj/202510/P020251010737993579741.pdf#page=172",
+          "checked": "2026-12-15",
+          "key": "fff1",
+          "locator": "印刷页462，角塔铭题，作位置辅助"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "房山云居寺塔及石经",
+    "original_era": "隋、唐、辽、金",
+    "parent_id": "1-0066-3-019"
+  },
+  {
+    "id": "T0040",
+    "unit": "1-0066-3-019",
+    "name": "金仙公主塔（石经山中台石塔）",
+    "site": "北京房山石经山中台",
+    "era": "唐开元九年（721）",
+    "method": "营造铭与后刻分读",
+    "scope": "有明确纪年依据",
+    "argument": "市文物局介绍西壁开元九年石浮图铭，记法喜、法澄等合家建塔。另一面的施田记则在740年刻成，追述730年金仙公主奏赐经本、施田等事。石经选辑卷二也分别列出两篇文字。1026年巡礼者补修佛像的题记更晚。塔名来自后世对公主的联系，不能据此把她当作721年的建塔人。",
+    "limit": "依据公开释文，未亲核整套拓片。该塔位于石经山，不属于北塔院四角。与房山云居寺塔及石经的法定范围仍须用保护图则核实。",
+    "evidence": [
+      {
+        "title": "北京市文物局《始建于唐开元九年的金仙公主塔》",
+        "url": "https://wwj.beijing.gov.cn/bjww/362760/362770/623012/index.html",
+        "checked": "2026-12-15",
+        "key": "uux0",
+        "locator": "西壁塔铭、后壁施田记、正面辽代题记三段"
+      },
+      {
+        "title": "《房山云居寺石经──经文、题记、碑铭等拓片之选辑》卷二，半山经藏电子文本",
+        "url": "https://book.bshf.org.cn/reader/B0146/2",
+        "checked": "2026-12-15",
+        "key": "ggb1",
+        "locator": "石经刻造沿革，开元九年铭及二十八年后记"
+      },
+      {
+        "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+        "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+        "checked": "2026-12-15",
+        "key": "ba0",
+        "locator": "PDF第10页第66项，仅核母项名称"
+      }
+    ],
+    "date": "2026-12-15",
+    "province": "北京市",
+    "unit_id": "1-0066-3-019",
+    "national": {
+      "id": "T0040",
+      "unit": "1-0066-3-019",
+      "parent": "1-0066-3-019",
+      "province": "北京市",
+      "project": "房山云居寺塔及石经",
+      "relation": "组内单体待核",
+      "parent_batch": 1,
+      "batch": null,
+      "merge_item": null,
+      "note": "公布项目包括塔及石经，市文物局公布的保护范围另述石经山。金仙公主塔在中台，尚缺能明确对应这座塔的保护对象清册。",
+      "next": "查石经山中台的登记表、保护对象清单与范围图。",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报 PDF 第10页，第66项房山云居寺塔及石经"
+        },
+        {
+          "title": "北京市文物局《云居寺塔及石经》保护范围及建设控制地带",
+          "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738088/1742741/548351/index.html",
+          "checked": "2026-12-15",
+          "key": "nfb0",
+          "locator": "保护范围第2段石经山，划界批次并非国保公布批次"
+        },
+        {
+          "title": "北京市文物局《始建于唐开元九年的金仙公主塔》",
+          "url": "https://wwj.beijing.gov.cn/bjww/362760/362770/623012/index.html",
+          "checked": "2026-12-15",
+          "key": "uux0",
+          "locator": "首段，金仙公主塔位置"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "房山云居寺塔及石经",
+    "original_era": "隋、唐、辽、金",
+    "parent_id": "1-0066-3-019"
+  },
+  {
+    "id": "T0041",
+    "unit": "1-0111-3-064",
+    "province": "青海省",
+    "name": "塔尔寺过门塔（四门塔）",
+    "site": "西宁市湟中区鲁沙尔镇塔尔寺北侧旧入口",
+    "era": "清代，1748年说与1711年说并存",
+    "method": "实测图说明与竣工报道对读",
+    "argument": "曹汛从方台内十字甬道、台上覆钵塔和旧入口位置识别此塔，记为第二十六任法台于乾隆十三年（1748）主持建造，并记后来四门改作二门。另一篇未署名文章记康熙五十年（1711），只描述门洞，未交代断年依据。曹文交代主持者并附实测图，暂优先保留其说。1996年竣工报道点名抢修四门塔，可以核实近代工程对象。",
+    "limit": "未核《青海塔尔寺修缮工程报告》原书、题记和法台传记。实测图能证明形制，不能独证建年。两年不能直接拆成初建与改建。与大金瓦殿内聚莲塔、山东四门塔分别编号。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "曹汛《藏传佛教过街塔和门塔》澎湃转载",
+        "url": "https://www.thepaper.cn/newsDetail_forward_16048195",
+        "checked": "2026-12-15",
+        "key": "r4cao",
+        "locator": "第17节及图17、18图说，旧入口、四改二及乾隆说"
+      },
+      {
+        "title": "《从塔尔寺到外八庙》佛教导航，作者未署",
+        "url": "https://www.fjdh.cn/wumin/2010/01/08224296697.html",
+        "checked": "2026-12-15",
+        "key": "r4tq",
+        "locator": "塔尔寺段，康熙五十年说及门洞"
+      },
+      {
+        "title": "卢新宁、马应珊《塔尔寺维修工程竣工》1996年8月23日《人民日报》第5版，电子转载",
+        "url": "https://cn.govopendata.com/renminribao/1996/08/23/5/",
+        "checked": "2026-12-15",
+        "key": "r4tqr",
+        "locator": "第5版竣工消息末段，1992年开工的维修项目含四门塔"
+      },
+      {
+        "title": "湟中区政府《佛教圣地——塔尔寺》",
+        "url": "https://huangzhong.gov.cn/html/yl/5837.html",
+        "checked": "2026-12-15",
+        "key": "r4qta",
+        "locator": "大金瓦殿段，区分殿内聚莲塔传说"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "1-0111-3-064",
+    "national": {
+      "id": "T0041",
+      "unit": "1-0111-3-064",
+      "parent": "1-0111-3-064",
+      "province": "青海省",
+      "project": "塔尔寺",
+      "relation": "保护工程点名",
+      "parent_batch": 1,
+      "batch": null,
+      "merge_item": null,
+      "note": "第一批名单列青海湟中塔尔寺，未列出各塔。1996年《人民日报》竣工报道点名四门塔，曹汛的实测图说明可将该名称定位至过门塔。工程联系有据，单体构成待核。",
+      "next": "查塔尔寺国保档案构成表、四门塔抢修图纸和竣工登记。",
+      "evidence": [
+        {
+          "title": "国务院公报1961年第4号 · 第一批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf",
+          "checked": "2026-12-15",
+          "key": "ba0",
+          "locator": "国务院公报PDF第12页，刊页85，第111项塔尔寺"
+        },
+        {
+          "title": "文化和旅游部《西宁市塔尔寺景区》",
+          "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35112",
+          "checked": "2026-12-15",
+          "key": "r4qt",
+          "locator": "景区简介首段，湟中区及1961年公布"
+        },
+        {
+          "title": "卢新宁、马应珊《塔尔寺维修工程竣工》1996年8月23日《人民日报》第5版，电子转载",
+          "url": "https://cn.govopendata.com/renminribao/1996/08/23/5/",
+          "checked": "2026-12-15",
+          "key": "r4tqr",
+          "locator": "维修工程竣工消息，列四门塔抢修"
+        },
+        {
+          "title": "曹汛《藏传佛教过街塔和门塔》澎湃转载",
+          "url": "https://www.thepaper.cn/newsDetail_forward_16048195",
+          "checked": "2026-12-15",
+          "key": "r4cao",
+          "locator": "第17节，四门塔和过门塔同址同物"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "塔尔寺",
+    "original_era": "明",
+    "parent_id": "1-0111-3-064"
+  },
+  {
+    "id": "T0042",
+    "unit": "2-0013-4-003",
+    "province": "四川省",
+    "name": "灵宝塔（凌云塔）",
+    "site": "乐山市市中区凌云山灵宝峰",
+    "era": "唐至宋，现塔有北宋天圣十年（1032）用砖线索",
+    "method": "公报名录、规划表与维修发现互校",
+    "argument": "第六批合并表把灵宝塔时代标为唐，乐山市规划附表写唐至宋。景区介绍转引《乐山县志》的唐建说，但所引《碧云亭记》仅写山间可见塔，无法证明唐建。该文称1989年在第三层塔檐发现多块天圣十年纪年砖，砖材及粘结材料近似塔身，支持北宋营造或大修。另有砖文纪僧人辞世，其日期也不能直接当作竣工日期。",
+    "limit": "未见铭砖原物、位置图及砌体接缝记录，补砌或旧砖再用尚不能排除。应查罗孟汀、白正清《乐山凌云山灵宝塔修缮工程记》全文。原库时代来自乐山大佛母项。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "文化部 · 第六批全国重点文物保护单位名单及合并项目",
+        "url": "https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694678.htm",
+        "checked": "2026-12-15",
+        "key": "i0",
+        "locator": "合并第41项，单塔列唐"
+      },
+      {
+        "title": "乐山市政府《乐山市城市总体规划（2011—2030）》2017版，附表四",
+        "url": "https://www.leshan.gov.cn/lsswszf/kjgh/711444414980165/2022032811170810976400000/rBoA12nDlf2AMJylADY9xSONwkw802.pdf#page=60",
+        "checked": "2026-12-15",
+        "key": "r4lsp",
+        "locator": "PDF第60页，印本第56页附表四左栏第3项，唐至宋"
+      },
+      {
+        "title": "海外网《乐山大佛景区灵宝塔介绍》2020年9月22日",
+        "url": "https://feature.haiwainet.cn/n/2020/0922/c3544690-31881844.html",
+        "checked": "2026-12-15",
+        "key": "r4lh",
+        "locator": "建造年代与塔的性质两段，转述方志、第三层铭砖及僧浩辞世题记"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "2-0013-4-003",
+    "national": {
+      "id": "T0042",
+      "unit": "2-0013-4-003",
+      "parent": "2-0013-4-003",
+      "province": "四川省",
+      "project": "乐山大佛",
+      "relation": "明确合并",
+      "parent_batch": 2,
+      "batch": 6,
+      "merge_item": 41,
+      "note": "第六批合并第41项在四川乐山点名灵宝塔，指明归入第二批乐山大佛。地方规划表把大佛和塔分行，1982年与2006年对应两个不同公布时间。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "文化部 · 第六批全国重点文物保护单位名单及合并项目",
+          "url": "https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694678.htm",
+          "checked": "2026-12-15",
+          "key": "i0",
+          "locator": "末附合并表第41项，归入第二批乐山大佛"
+        },
+        {
+          "title": "乐山市政府《乐山市城市总体规划（2011—2030）》2017版，附表四",
+          "url": "https://www.leshan.gov.cn/lsswszf/kjgh/711444414980165/2022032811170810976400000/rBoA12nDlf2AMJylADY9xSONwkw802.pdf#page=60",
+          "checked": "2026-12-15",
+          "key": "r4lsp",
+          "locator": "印本第56页附表四左栏第1、3项，均列国家级，公布年份不同"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "乐山大佛",
+    "original_era": "唐",
+    "parent_id": "2-0013-4-003"
+  },
+  {
+    "id": "T0043",
+    "unit": "6-0303-3-006",
+    "province": "北京市",
+    "name": "大觉寺白塔（龙王堂前）",
+    "site": "海淀区大觉寺中轴线后山",
+    "era": "清道光八年（1828）前已有此处佛塔，始建未决",
+    "method": "文札方位、寺院布局与塔主辨析",
+    "argument": "北京市文物局刊文转录道光八年住持报修文札，佛塔与龙潭、龙王堂相邻列举。结合今寺布局，龙王堂前的覆钵式白塔和寺南约一公里处僧塔院须分开。乾隆碑提到为性音建塔，未给出足以锁定这座白塔的位置。另有据形制与人物关系推到明代1435年的意见，文物局考辨文章对此仍有保留。以文札为当时当地已有塔的依据。",
+    "limit": "文札经文章转引，未查原档。不能以塔主卒年断塔身，也不能排除重砌或包砌。市文物局数篇文章可能共享研究资料，不能按网页数量累计为独立见证。",
+    "scope": "时代未决",
+    "evidence": [
+      {
+        "title": "北京市文物局《大觉寺寺庙建筑布局和艺术（下）》",
+        "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1731063/1731066/djs/1731072/1731298/index.html",
+        "checked": "2026-12-15",
+        "key": "r4djr",
+        "locator": "首段引道光八年真觉和尚报修文札，佛塔与龙王堂相邻"
+      },
+      {
+        "title": "北京市文物局《千年古刹大觉寺（续）》",
+        "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1731063/1731066/djs/1731072/1731253/index.html",
+        "checked": "2026-12-15",
+        "key": "r4djg",
+        "locator": "中轴线与南塔院段，区分现存白塔和寺外僧塔"
+      },
+      {
+        "title": "北京市文物局《大觉寺白塔之谜》",
+        "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1731063/1731066/djs/1731072/10951779/index.html",
+        "checked": "2026-12-15",
+        "key": "ms3",
+        "locator": "乾隆碑、民国游记和包世轩推论各段，核塔主与年代分歧"
+      },
+      {
+        "title": "北京市文物局《大觉寺》国保项目说明",
+        "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738088/1742737/523412/index.html",
+        "checked": "2026-12-15",
+        "key": "r4djn",
+        "locator": "说明栏沿用迦陵和尚舍利塔之称，保留异说"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "6-0303-3-006",
+    "national": {
+      "id": "T0043",
+      "unit": "6-0303-3-006",
+      "parent": "6-0303-3-006",
+      "province": "北京市",
+      "project": "大觉寺",
+      "relation": "组内单体待核",
+      "parent_batch": 6,
+      "batch": null,
+      "merge_item": null,
+      "note": "第六批列大觉寺。北京市文物局国保条目沿称迦陵和尚舍利塔，同局另文将迦陵塔指向南塔院并质疑后山白塔的塔主。名称有歧义，尚不能把国保条目所称僧塔直接对应到龙王堂前的白塔。",
+      "next": "查大觉寺国保登记图中龙王堂前白塔编号、南塔院界线和两处测绘记录。",
+      "evidence": [
+        {
+          "title": "文化部 · 第六批全国重点文物保护单位名单及合并项目",
+          "url": "https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694678.htm",
+          "checked": "2026-12-15",
+          "key": "i0",
+          "locator": "古建筑第303项，北京海淀大觉寺"
+        },
+        {
+          "title": "北京市文物局《大觉寺》国保项目说明",
+          "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738088/1742737/523412/index.html",
+          "checked": "2026-12-15",
+          "key": "r4djn",
+          "locator": "第六批说明栏，僧塔旧称"
+        },
+        {
+          "title": "北京市文物局《大觉寺白塔之谜》",
+          "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1731063/1731066/djs/1731072/10951779/index.html",
+          "checked": "2026-12-15",
+          "key": "ms3",
+          "locator": "南塔院考辨及白塔断年疑问"
+        },
+        {
+          "title": "北京市文物局《千年古刹大觉寺（续）》",
+          "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1731063/1731066/djs/1731072/1731253/index.html",
+          "checked": "2026-12-15",
+          "key": "r4djg",
+          "locator": "龙王堂前与寺南约一公里塔院分别叙述"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "大觉寺",
+    "original_era": "明至清",
+    "parent_id": "6-0303-3-006"
+  },
+  {
+    "id": "T0044",
+    "unit": "7-1004-3-302",
+    "province": "浙江省",
+    "name": "临海千佛塔（多宝塔）",
+    "site": "台州市临海市巾山西麓龙兴寺后院",
+    "era": "元大德三年（1299）重建，顶部后修",
+    "method": "测绘所见铭文砖与地方志维修记录",
+    "argument": "台州文旅把唐天宝三载（744）系于前身龙兴寺塔，将现存塔身系于元代。2016年测绘报道记文保人员在塔身第四、五层内外发现五种铭文砖，所报大德三年与现塔重建说一致。台州史志网以多宝塔旧名记载巾山西麓元塔在1976年11月至次年1月修复塔刹，塔顶修理须与元代砌体分开。",
+    "limit": "本轮所见为测绘报道转载，未核砖文全拓与修缮档案。报道和地方介绍对佛像数量有1003与1036之差，未用其计数断代。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "《临海千佛塔发现铭文砖 古塔年代终于破解》佛宝网转载，2016年4月19日",
+        "url": "https://www.fobao.cn/news/show-11680.html",
+        "checked": "2026-12-15",
+        "key": "r4jft2",
+        "locator": "测绘报道第4、5层铭砖、顶部维修及1003躯说"
+      },
+      {
+        "title": "台州史志网《第六节 文物》",
+        "url": "https://tzsz.zjtz.gov.cn/art/2019/2/15/art_1229206667_54280379.html",
+        "checked": "2026-12-15",
+        "key": "r4jzt",
+        "locator": "多宝塔行，元代及修复塔刹时间"
+      },
+      {
+        "title": "台州文旅《跟着文物去旅行丨唐诗之路沿线文物寻踪》浙江在线台州频道",
+        "url": "https://tz.zjol.com.cn/tzxw/202410/t20241007_30565683.shtml",
+        "checked": "2026-12-15",
+        "key": "r4jns",
+        "locator": "巾山塔群千佛塔段，龙兴寺旧名与元代重建"
+      },
+      {
+        "title": "临海新闻网《临海巾山：古韵盎然的府城胜地》浙江在线",
+        "url": "https://cs.zjol.com.cn/tszc/202203/t20220315_23944267.shtml",
+        "checked": "2026-12-15",
+        "key": "r4j1",
+        "locator": "一山四塔与1036尊说"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "7-1004-3-302",
+    "national": {
+      "id": "T0044",
+      "unit": "7-1004-3-302",
+      "parent": "7-1004-3-302",
+      "province": "浙江省",
+      "project": "巾山塔群（原千佛塔）",
+      "relation": "单项列名",
+      "parent_batch": 7,
+      "batch": 7,
+      "merge_item": null,
+      "note": "第七批以千佛塔列名，地点为浙江省台州市临海市。第八批并入另外两座后改称巾山塔群，千佛塔沿用原纳入批次。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "中国政府网 · 第七批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/guoqing/2014-07/21/dqpqgzdwwbhdwmd.pdf",
+          "checked": "2026-12-15",
+          "key": "h2",
+          "locator": "第七批PDF第58页，刊页60，第1004项，浙江临海千佛塔"
+        },
+        {
+          "title": "国家林草局所载国务院第八批名单及合并项目",
+          "url": "https://www.forestry.gov.cn/main/4815/20191016/173000319923859.html",
+          "checked": "2026-12-15",
+          "key": "bh1",
+          "locator": "合并第17项，8-0000-3-002，新增两塔并更名巾山塔群"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "千佛塔",
+    "original_era": "元",
+    "parent_id": "7-1004-3-302"
+  },
+  {
+    "id": "T0045",
+    "unit": "8-0000-3-002",
+    "province": "浙江省",
+    "name": "巾山东大塔（大文峰塔）",
+    "site": "台州市临海市巾山东峰山顶",
+    "era": "宋代塔基、清同治四年（1865）重建塔身",
+    "method": "分辨基座、重建塔身和近年修缮",
+    "argument": "临海地方报道将大文峰塔对应到巾山东大塔，区分山顶文峰双塔和西麓其他塔。2021年维修报道把石砌塔基判为宋代遗构，将塔身重建系于同治四年秋，记当次工程在补修开裂墙体和题额。台州文旅的东峰位置、五级六面形制与重建年相符。第八批合并表中的明清是两塔合列的时代，无法据此把石基也改断为清。",
+    "limit": "塔基宋代说暂取自维修报道，待比测绘分层图和题额原拓。地方报道可能共用文保所资料。旧志记1989年大修的是西塔，不能移记为东塔工程。",
+    "scope": "分期采用",
+    "evidence": [
+      {
+        "title": "浙江在线《临海以文物保护传承千年台州文脉》",
+        "url": "https://zjnews.zjol.com.cn/zjnews/tznews/202108/t20210816_22957959.shtml",
+        "checked": "2026-12-15",
+        "key": "r4j0",
+        "locator": "开篇题额及墙体修补段，区分宋基、清身及2021年工程"
+      },
+      {
+        "title": "台州文旅《跟着文物去旅行丨唐诗之路沿线文物寻踪》浙江在线台州频道",
+        "url": "https://tz.zjol.com.cn/tzxw/202410/t20241007_30565683.shtml",
+        "checked": "2026-12-15",
+        "key": "r4jns",
+        "locator": "东大塔段，东峰位置、结构及同治四年"
+      },
+      {
+        "title": "临海新闻网《临海巾山：古韵盎然的府城胜地》浙江在线",
+        "url": "https://cs.zjol.com.cn/tszc/202203/t20220315_23944267.shtml",
+        "checked": "2026-12-15",
+        "key": "r4j1",
+        "locator": "文峰双塔与大文峰塔别名"
+      },
+      {
+        "title": "台州史志网《第六节 文物》",
+        "url": "https://tzsz.zjtz.gov.cn/art/2019/2/15/art_1229206667_54280379.html",
+        "checked": "2026-12-15",
+        "key": "r4jzt",
+        "locator": "巾山塔群行，1989年大修西塔"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "8-0000-3-002",
+    "national": {
+      "id": "T0045",
+      "unit": "8-0000-3-002",
+      "parent": "7-1004-3-302",
+      "province": "浙江省",
+      "project": "巾山塔群（原千佛塔）",
+      "relation": "明确合并",
+      "parent_batch": 7,
+      "batch": 8,
+      "merge_item": 17,
+      "note": "第八批合并第17项点名巾山东大塔，与同项另一塔一起并入第七批千佛塔，改称巾山塔群。两座共用合并编号，各记一座。旧表中的西塔未据此纳入。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "中国政府网 · 第七批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/guoqing/2014-07/21/dqpqgzdwwbhdwmd.pdf",
+          "checked": "2026-12-15",
+          "key": "h2",
+          "locator": "第七批PDF第58页，刊页60，第1004项，浙江临海千佛塔"
+        },
+        {
+          "title": "国家林草局所载国务院第八批名单及合并项目",
+          "url": "https://www.forestry.gov.cn/main/4815/20191016/173000319923859.html",
+          "checked": "2026-12-15",
+          "key": "bh1",
+          "locator": "合并第17项，8-0000-3-002，新增两塔并更名巾山塔群"
+        },
+        {
+          "title": "台州史志网《第六节 文物》",
+          "url": "https://tzsz.zjtz.gov.cn/art/2019/2/15/art_1229206667_54280379.html",
+          "checked": "2026-12-15",
+          "key": "r4jzt",
+          "locator": "巾山塔群旧表，核较早的同名异组情况"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "巾山东大塔、南山殿塔",
+    "original_era": "明清",
+    "parent_id": "7-1004-3-302"
+  },
+  {
+    "id": "T0046",
+    "unit": "8-0000-3-002",
+    "province": "浙江省",
+    "name": "南山殿塔（南塔）",
+    "site": "台州市临海市巾山西南坡南山殿前",
+    "era": "明代，万历四十六年（1618）说",
+    "method": "旧志名称与现行合并项目对照",
+    "argument": "台州史志网旧表将东西塔及南山殿塔合列，另列多宝塔。临海地方报道说一山四塔，台州文旅据西南坡殿前位置及五级六面形制认定南山殿塔，并记建于万历四十六年。第八批把南山殿塔与东大塔一并归入原千佛塔项目。三塔项目和旧表所称塔群成员不同，不能把两份清单逐行等同。",
+    "limit": "1618年目前取自地方文旅介绍，尚缺题砖原图或碑记释文。合并表的明清只说明两塔合列时代，不能单独核定本塔年份。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "台州文旅《跟着文物去旅行丨唐诗之路沿线文物寻踪》浙江在线台州频道",
+        "url": "https://tz.zjol.com.cn/tzxw/202410/t20241007_30565683.shtml",
+        "checked": "2026-12-15",
+        "key": "r4jns",
+        "locator": "南山殿塔段，位置、别名与万历纪年"
+      },
+      {
+        "title": "台州史志网《第六节 文物》",
+        "url": "https://tzsz.zjtz.gov.cn/art/2019/2/15/art_1229206667_54280379.html",
+        "checked": "2026-12-15",
+        "key": "r4jzt",
+        "locator": "多宝塔及巾山塔群两行，旧表分组"
+      },
+      {
+        "title": "临海新闻网《临海巾山：古韵盎然的府城胜地》浙江在线",
+        "url": "https://cs.zjol.com.cn/tszc/202203/t20220315_23944267.shtml",
+        "checked": "2026-12-15",
+        "key": "r4j1",
+        "locator": "山顶与西麓四塔分布，列出三座组成"
+      },
+      {
+        "title": "国家林草局所载国务院第八批名单及合并项目",
+        "url": "https://www.forestry.gov.cn/main/4815/20191016/173000319923859.html",
+        "checked": "2026-12-15",
+        "key": "bh1",
+        "locator": "合并第17项，时代明清"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "8-0000-3-002",
+    "national": {
+      "id": "T0046",
+      "unit": "8-0000-3-002",
+      "parent": "7-1004-3-302",
+      "province": "浙江省",
+      "project": "巾山塔群（原千佛塔）",
+      "relation": "明确合并",
+      "parent_batch": 7,
+      "batch": 8,
+      "merge_item": 17,
+      "note": "第八批合并第17项点名南山殿塔，与同项另一塔一起并入第七批千佛塔，改称巾山塔群。两座共用合并编号，各记一座。旧表中的西塔未据此纳入。",
+      "next": "",
+      "evidence": [
+        {
+          "title": "中国政府网 · 第七批全国重点文物保护单位名单",
+          "url": "https://www.gov.cn/guoqing/2014-07/21/dqpqgzdwwbhdwmd.pdf",
+          "checked": "2026-12-15",
+          "key": "h2",
+          "locator": "第七批PDF第58页，刊页60，第1004项，浙江临海千佛塔"
+        },
+        {
+          "title": "国家林草局所载国务院第八批名单及合并项目",
+          "url": "https://www.forestry.gov.cn/main/4815/20191016/173000319923859.html",
+          "checked": "2026-12-15",
+          "key": "bh1",
+          "locator": "合并第17项，8-0000-3-002，新增两塔并更名巾山塔群"
+        },
+        {
+          "title": "台州史志网《第六节 文物》",
+          "url": "https://tzsz.zjtz.gov.cn/art/2019/2/15/art_1229206667_54280379.html",
+          "checked": "2026-12-15",
+          "key": "r4jzt",
+          "locator": "巾山塔群旧表，核较早的同名异组情况"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": true
+    },
+    "unit_name": "巾山东大塔、南山殿塔",
+    "original_era": "明清",
+    "parent_id": "7-1004-3-302"
+  },
+  {
+    "id": "T0047",
+    "unit": "2-0020-3-005",
+    "province": "福建省",
+    "name": "拜庭宝箧印经塔（东）",
+    "site": "泉州市鲤城区开元寺拜庭东侧",
+    "era": "南宋绍兴十五年（1145）捐造",
+    "method": "塔座题记与出土观音像背铭对读",
+    "argument": "泉州网称大雄宝殿前这对石塔为阿育王东西二塔，方身、四角翘起，区别于东西塔院的楼阁式大塔。泉州市政府《佛教》转录塔座题记，柳三娘舍钱造两座，题于绍兴乙丑七月。风灾后清理出的观音像背铭另记绍兴十五年六月舍塔一座。两铭可互证捐造年代，所记座数和月份不同，不能把其中任一天当作两塔完工日。",
+    "limit": "题记所在一塔原文只称左边，观察方向待核。东侧按成对记载编号，未把题记或出土物强行归给东塔。未见原拓，重修文字须另断。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "泉州市政府《佛教》宗教文化栏目，2016年9月",
+        "url": "https://www.quanzhou.gov.cn/lyb/lswh/zjwh/201609/t20160913_372277.htm",
+        "checked": "2026-12-15",
+        "key": "r4qp2",
+        "locator": "拜庭两座石塔段及1982年清理段，塔座题记和背铭释文"
+      },
+      {
+        "title": "泉州网《一眼望千年 泉州古塔知多少》",
+        "url": "https://www.qzwb.com/gb/content/2022-09/23/content_7162940.htm",
+        "checked": "2026-12-15",
+        "key": "r4qp3",
+        "locator": "宝箧印经塔段，东西二塔别称与施主"
+      },
+      {
+        "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+        "checked": "2026-12-15",
+        "key": "r4qz0",
+        "locator": "宝箧印经塔段，形制与建造年代"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "2-0020-3-005",
+    "national": {
+      "id": "T0047",
+      "unit": "2-0020-3-005",
+      "parent": "2-0020-3-005",
+      "province": "福建省",
+      "project": "开元寺",
+      "relation": "保护范围涵盖",
+      "parent_batch": 2,
+      "batch": null,
+      "merge_item": null,
+      "note": "泉州市政府将宝箧印经塔列于开元寺拜庭，东侧单体按成对资料识别。定线清单涵盖寺内建筑。勾缝工程指镇国、仁寿两座大塔，不能移用来证明本塔国保身份。",
+      "next": "查拜庭石塔构成清册、原位总图与文物本体编号，区分经幢和塔。",
+      "evidence": [
+        {
+          "title": "泉州市政府《泉州市全国重点文物保护单位清单》",
+          "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/wwbhdwml/202311/U020231201333516976132.pdf",
+          "checked": "2026-12-15",
+          "key": "nfc1",
+          "locator": "第1页第3项，第二批泉州开元寺"
+        },
+        {
+          "title": "鲤城区政府《鲤城区文物保护单位定线清单》2025年4月",
+          "url": "https://www.qzlc.gov.cn/zwgk/qzbm/wtly/ggl/202504/t20250429_3164783.htm",
+          "checked": "2026-12-15",
+          "key": "nfc0",
+          "locator": "国保栏第2项，开元寺定线范围"
+        },
+        {
+          "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+          "checked": "2026-12-15",
+          "key": "r4qz0",
+          "locator": "拜庭及宝箧印经塔段，位置和塔型"
+        },
+        {
+          "title": "泉州市政府《开元寺文保工作获国家文物局肯定 东西塔勾缝修缮月底实施》",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201610/t20161013_382613.htm",
+          "checked": "2026-12-15",
+          "key": "r4qzfix",
+          "locator": "勾缝工程名称，排除同寺其他塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "开元寺",
+    "original_era": "宋至清",
+    "parent_id": "2-0020-3-005"
+  },
+  {
+    "id": "T0048",
+    "unit": "2-0020-3-005",
+    "province": "福建省",
+    "name": "拜庭宝箧印经塔（西）",
+    "site": "泉州市鲤城区开元寺拜庭西侧",
+    "era": "南宋绍兴十五年（1145）成对捐造",
+    "method": "区分塔身、塔内早期遗物与重修题记",
+    "argument": "拜庭西侧方形石塔与东侧同式，泉州市政府遗产介绍将两座都系于1145年。当地公布的塔座释文明记同时捐建两塔，故取为这对石塔的营造依据。文献另记1982年维修时发现南唐保大四年（946）经幢。经幢可早于装藏它的塔，不能由此把西塔建造时间上推至五代，亦不能另增一座塔。",
+    "limit": "未核风灾倒塔方位、旧件重装记录及原题记。以双塔共同题记断捐造事件，西塔各部现存构件的年代仍需调查。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "泉州网《一眼望千年 泉州古塔知多少》",
+        "url": "https://www.qzwb.com/gb/content/2022-09/23/content_7162940.htm",
+        "checked": "2026-12-15",
+        "key": "r4qp3",
+        "locator": "阿育王东西二塔及1145年捐建段"
+      },
+      {
+        "title": "泉州市政府《佛教》宗教文化栏目，2016年9月",
+        "url": "https://www.quanzhou.gov.cn/lyb/lswh/zjwh/201609/t20160913_372277.htm",
+        "checked": "2026-12-15",
+        "key": "r4qp2",
+        "locator": "柳三娘造二座题记、后修文字与风灾记录"
+      },
+      {
+        "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+        "checked": "2026-12-15",
+        "key": "r4qz0",
+        "locator": "宝箧印经塔段，1145年双塔与946年经幢"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "2-0020-3-005",
+    "national": {
+      "id": "T0048",
+      "unit": "2-0020-3-005",
+      "parent": "2-0020-3-005",
+      "province": "福建省",
+      "project": "开元寺",
+      "relation": "保护范围涵盖",
+      "parent_batch": 2,
+      "batch": null,
+      "merge_item": null,
+      "note": "泉州市政府将宝箧印经塔列于开元寺拜庭，西侧单体按成对资料识别。定线清单涵盖寺内建筑。勾缝工程指镇国、仁寿两座大塔，不能移用来证明本塔国保身份。",
+      "next": "查拜庭石塔构成清册、原位总图与文物本体编号，区分经幢和塔。",
+      "evidence": [
+        {
+          "title": "泉州市政府《泉州市全国重点文物保护单位清单》",
+          "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/wwbhdwml/202311/U020231201333516976132.pdf",
+          "checked": "2026-12-15",
+          "key": "nfc1",
+          "locator": "第1页第3项，第二批泉州开元寺"
+        },
+        {
+          "title": "鲤城区政府《鲤城区文物保护单位定线清单》2025年4月",
+          "url": "https://www.qzlc.gov.cn/zwgk/qzbm/wtly/ggl/202504/t20250429_3164783.htm",
+          "checked": "2026-12-15",
+          "key": "nfc0",
+          "locator": "国保栏第2项，开元寺定线范围"
+        },
+        {
+          "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+          "checked": "2026-12-15",
+          "key": "r4qz0",
+          "locator": "拜庭及宝箧印经塔段，位置和塔型"
+        },
+        {
+          "title": "泉州市政府《开元寺文保工作获国家文物局肯定 东西塔勾缝修缮月底实施》",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201610/t20161013_382613.htm",
+          "checked": "2026-12-15",
+          "key": "r4qzfix",
+          "locator": "勾缝工程名称，排除同寺其他塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "开元寺",
+    "original_era": "宋至清",
+    "parent_id": "2-0020-3-005"
+  },
+  {
+    "id": "T0049",
+    "unit": "2-0020-3-005",
+    "province": "福建省",
+    "name": "拜庭窣堵波式石塔（东）",
+    "site": "泉州市鲤城区开元寺拜庭东侧",
+    "era": "南宋嘉定辛未（1211）题记",
+    "method": "东塔铭文与区域石塔类型比较",
+    "argument": "泉州市政府《开元寺》在窣堵波式塔一节明确标出铭文在东面塔身，所录刘大亨命工建两塔，末署嘉定辛未正月。中国港口博物馆公布的区域调查介绍也将开元寺拜殿北庭石塔系于1211年，另列镇国塔基座上的同式浮雕。依庭院位置、球形覆钵及铭文对象，将本塔与浮雕和另一对方形塔分开。",
+    "limit": "采用题记年。释文有缺字，未核原石，不能据题记推算竣工日。博物馆介绍未逐塔刊布拓片，两条资料可能共享铭文依据。",
+    "scope": "有明确纪年依据",
+    "evidence": [
+      {
+        "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+        "checked": "2026-12-15",
+        "key": "r4qz0",
+        "locator": "拜庭、窣堵波式塔两段，东面塔身题记及缺字"
+      },
+      {
+        "title": "中国港口博物馆《古塔新考，丝路留痕：刘恒武解读宁波窣堵波石塔新辨识遗存》",
+        "url": "https://portmuseum.cn/doc/sx/gbzx/read/39393.shtml",
+        "checked": "2026-12-15",
+        "key": "r4qm",
+        "locator": "东南沿海石塔分布段，泉州实物举例中的拜殿北庭与浮雕"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "2-0020-3-005",
+    "national": {
+      "id": "T0049",
+      "unit": "2-0020-3-005",
+      "parent": "2-0020-3-005",
+      "province": "福建省",
+      "project": "开元寺",
+      "relation": "保护范围涵盖",
+      "parent_batch": 2,
+      "batch": null,
+      "merge_item": null,
+      "note": "泉州市政府将窣堵波式塔列于开元寺拜庭，东侧单体按成对资料识别。定线清单涵盖寺内建筑。勾缝工程指镇国、仁寿两座大塔，不能移用来证明本塔国保身份。",
+      "next": "查拜庭石塔构成清册、原位总图与文物本体编号，区分经幢和塔。",
+      "evidence": [
+        {
+          "title": "泉州市政府《泉州市全国重点文物保护单位清单》",
+          "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/wwbhdwml/202311/U020231201333516976132.pdf",
+          "checked": "2026-12-15",
+          "key": "nfc1",
+          "locator": "第1页第3项，第二批泉州开元寺"
+        },
+        {
+          "title": "鲤城区政府《鲤城区文物保护单位定线清单》2025年4月",
+          "url": "https://www.qzlc.gov.cn/zwgk/qzbm/wtly/ggl/202504/t20250429_3164783.htm",
+          "checked": "2026-12-15",
+          "key": "nfc0",
+          "locator": "国保栏第2项，开元寺定线范围"
+        },
+        {
+          "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+          "checked": "2026-12-15",
+          "key": "r4qz0",
+          "locator": "拜庭及窣堵波式塔段，位置和塔型"
+        },
+        {
+          "title": "泉州市政府《开元寺文保工作获国家文物局肯定 东西塔勾缝修缮月底实施》",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201610/t20161013_382613.htm",
+          "checked": "2026-12-15",
+          "key": "r4qzfix",
+          "locator": "勾缝工程名称，排除同寺其他塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "开元寺",
+    "original_era": "宋至清",
+    "parent_id": "2-0020-3-005"
+  },
+  {
+    "id": "T0050",
+    "unit": "2-0020-3-005",
+    "province": "福建省",
+    "name": "拜庭窣堵波式石塔（西）",
+    "site": "泉州市鲤城区开元寺拜庭西侧",
+    "era": "南宋，依东塔1211年造两塔题记推定",
+    "method": "成对铭文所指范围与单体限度",
+    "argument": "泉州市政府将两座覆钵式小塔作为一对介绍，记东塔铭文含造塔两座。结合中国港口博物馆所列开元寺北庭实物，可以把西侧配塔归入同一次营造的研究范围。现有材料对西侧单体的直接纪年较弱，故只取南宋这一时代，另列东塔的题年作参照。方身宝箧印经塔的施主和年代另有记载，不能移到这一对塔上。",
+    "limit": "尚未查到西塔独立题记、原位测图或迁修档案。东塔所记二座与今天这对塔的对应关系仍须以构件、旧照复查。",
+    "scope": "仅取时代或区间",
+    "evidence": [
+      {
+        "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+        "checked": "2026-12-15",
+        "key": "r4qz0",
+        "locator": "窣堵波式塔段，成对描述和东塔铭文中的两座"
+      },
+      {
+        "title": "中国港口博物馆《古塔新考，丝路留痕：刘恒武解读宁波窣堵波石塔新辨识遗存》",
+        "url": "https://portmuseum.cn/doc/sx/gbzx/read/39393.shtml",
+        "checked": "2026-12-15",
+        "key": "r4qm",
+        "locator": "泉州地区北庭石塔例，核地点和类型，未单列西塔"
+      }
+    ],
+    "date": "2026-12-15",
+    "unit_id": "2-0020-3-005",
+    "national": {
+      "id": "T0050",
+      "unit": "2-0020-3-005",
+      "parent": "2-0020-3-005",
+      "province": "福建省",
+      "project": "开元寺",
+      "relation": "保护范围涵盖",
+      "parent_batch": 2,
+      "batch": null,
+      "merge_item": null,
+      "note": "泉州市政府将窣堵波式塔列于开元寺拜庭，西侧单体按成对资料识别。定线清单涵盖寺内建筑。勾缝工程指镇国、仁寿两座大塔，不能移用来证明本塔国保身份。",
+      "next": "查拜庭石塔构成清册、原位总图与文物本体编号，区分经幢和塔。",
+      "evidence": [
+        {
+          "title": "泉州市政府《泉州市全国重点文物保护单位清单》",
+          "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/wwbhdwml/202311/U020231201333516976132.pdf",
+          "checked": "2026-12-15",
+          "key": "nfc1",
+          "locator": "第1页第3项，第二批泉州开元寺"
+        },
+        {
+          "title": "鲤城区政府《鲤城区文物保护单位定线清单》2025年4月",
+          "url": "https://www.qzlc.gov.cn/zwgk/qzbm/wtly/ggl/202504/t20250429_3164783.htm",
+          "checked": "2026-12-15",
+          "key": "nfc0",
+          "locator": "国保栏第2项，开元寺定线范围"
+        },
+        {
+          "title": "泉州市政府《开元寺》文化设施和遗产名录，2023年5月",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880608.htm",
+          "checked": "2026-12-15",
+          "key": "r4qz0",
+          "locator": "拜庭及窣堵波式塔段，位置和塔型"
+        },
+        {
+          "title": "泉州市政府《开元寺文保工作获国家文物局肯定 东西塔勾缝修缮月底实施》",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201610/t20161013_382613.htm",
+          "checked": "2026-12-15",
+          "key": "r4qzfix",
+          "locator": "勾缝工程名称，排除同寺其他塔"
+        }
+      ],
+      "checked": "2026-12-15",
+      "included": false
+    },
+    "unit_name": "开元寺",
+    "original_era": "宋至清",
+    "parent_id": "2-0020-3-005"
+  }
+]
