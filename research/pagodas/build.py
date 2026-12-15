@@ -9,6 +9,43 @@ def load(name):
     return json.loads((data/(name+'.json')).read_text(encoding='utf-8'))
 def check(ok, message):
     if not ok: raise ValueError(message)
+strict={'单项列名','组项组成','明确合并'}
+pending_types={'另见市级记录','保护范围涵盖','保护工程点名','组内单体待核','证据不足'}
+# 已核读的批次名录或主管部门国保条目。来源键按批次登记，避免把历史材料当作公布证据。
+register={1:{'ba0'},2:{'nfc1','l2'},3:{'zz0','ja0','nff0'},5:{'be1'},6:{'i0'},7:{'h2'},8:{'bh1'}}
+# 以塔 ID 区分同一母项下分批纳入的不同单体。
+mergers={'T0016':(6,36,'i0'),'T0027':(8,16,'bh1')}
+def batch_label(b):
+    return '第'+'一二三四五六七八九'[b-1]+'批' if b else '待核'
+def validate_national(rows,records,us,ids,src,verified):
+    lookup={n['id']:n for n in rows}
+    check(len(lookup)==len(rows) and set(lookup)=={r['id'] for r in records},'国保核验与考证须逐塔一一对应')
+    check(set(verified)=={n['id'] for n in rows if n['relation'] in strict},'严格统计须与逐塔复核登记一致')
+    for r in records:
+        q=r['id']; i=r['unit_id']; n=lookup[q]
+        p=ids[parents[i][0]] if i in parents else i
+        rel=n['relation']; ev=n['evidence']; b=n['batch']; pb=n['parent_batch']
+        check(n['unit']==i and n['parent']==p and pb==int(p.split('-')[0]),'原库编号或母项不符 '+q)
+        check(n['province'] and n['province']==us[i]['province']==r.get('province'),'单塔所在地不符 '+q)
+        check(n['project'].strip() and n['note'].strip() and n['checked'],'国保说明缺失 '+q)
+        check(rel in strict|pending_types and bool(n['next'].strip())==(rel in pending_types),'关系或补证方向错误 '+q)
+        check(isinstance(ev,dict) and all(k in src and len(v.strip())>=3 for k,v in ev.items()),'国保出处定位错误 '+q)
+        official={k for k in ev if (urlsplit(src[k]['url']).hostname or '').endswith('.gov.cn')}
+        check(official & register.get(pb,set()),'缺母项对应批次的官方名录 '+q)
+        if rel in strict:
+            decision=verified[q]
+            check(decision['relation']==rel and decision['unit']==i and decision['required'] in official,
+                  '纳入依据或登记关系不符 '+q)
+        if rel=='明确合并' or q in mergers:
+            check(rel=='明确合并' and q in mergers,'请登记合并依据 '+q)
+            mb,no,source=mergers[q]
+            check((b,n['merge_item'])==(mb,no) and source in official,'合并批次、序号或出处不符 '+q)
+        else:
+            check(b==(pb if rel in strict else None) and n['merge_item'] is None,'单体批次或合并序号有误 '+q)
+        if rel in {'组项组成','另见市级记录','保护范围涵盖','保护工程点名'}:
+            check(official-register[pb],'缺单体对应的政府资料 '+q)
+        r['national']=n
+
 def read():
     check(hashlib.sha256((data/'原始索引.json').read_bytes()).hexdigest()=='facebf9816d970d9078526aeb093836a019c24c1b0575d4ea525adc3062831c4','原始快照变更，需重新审计')
     raw=load('原始索引')
@@ -37,13 +74,17 @@ def read():
         check(len(set(ev)-{'ba0','i0','be1','bh1','h2','l2'})>=2,'至少两条非总表资料 '+r['id'])
         check(all(k in src and len(v.strip())>=3 for k,v in ev.items()),'证据定位错误 '+r['id'])
         check(len({src[k]['url'].split('#')[0] for k in ev})>=2,'网址重复')
+    nat=load('国保核验')
+    check(not set(nat['sources']).intersection(src),'国保来源键冲突')
+    src.update(nat['sources'])
+    validate_national(nat['rows'],records,us,ids,src,nat['verified'])
     for s in src.values():
         u=urlsplit(s['url'])
         check(not any(c in s['url'] for c in ' \n\r<>'),'网址格式异常')
         check(u.scheme=='https' and u.hostname and s['title'].strip() and s['checked'],'来源不完整')
     return raw['commit'],us,ids,src,records
 
-added={'1-0075':'原名省略“塔”，1961年公报括注明五塔寺塔','1-0092':'白马寺内齐云塔，待核法定范围图','2-0020':'泉州开元寺含东西两塔','3-0105':'第六批合并第36项，加须弥塔后称开元寺','2-0013':'第六批合并第41项，灵宝塔归入乐山大佛','6-0303':'北京市文物局考辨寺内白塔，塔主存疑'}
+added={'1-0075':'原名省略“塔”，1961年公报括注明五塔寺塔','1-0092':'白马寺齐云塔另见市级记录，待核构成清册及并入公告','2-0020':'泉州开元寺含东西两塔','3-0105':'第六批合并第36项，加须弥塔后称开元寺','2-0013':'第六批合并第41项，灵宝塔归入乐山大佛','6-0303':'北京市文物局考辨寺内白塔，塔主存疑'}
 parents={'8-0000-3-001':('6-0810','第八批合并第16项，归大运河（原库京杭大运河）'),
          '8-0000-3-002':('7-1004','第八批合并第17项，归千佛塔，改称巾山塔群'),
          '8-0000-3-003':('5-0406','第八批合并第18项，归筇竹寺')}
@@ -80,16 +121,40 @@ def build(write=True,number=5):
         s=src[k];return '['+s['title']+']('+s['url']+')'
     index=defaultdict(list)
     docs=[]; flat=[]; proof=[]; detail=[]
+    national=[]; nproof=[]; pending=[]; by_province=defaultdict(Counter)
     for r in records:
         i=r['unit_id']; u=us[i]; q=r['id']; ev=r['evidence']
+        n=r['national']; ne=n['evidence']; prov=n['province']; rel=n['relation']
+        included=rel in strict
         index[i].append(q)
-        docs+=['## '+q+'　'+r['name'],'',f"{r['site']}　·　{u['name']}（{i}）　·　原列{u['era']}",'','**'+r['era']+'**　'+r['method']+'　·　'+r['scope'],'',r['argument'],'','**证据限度**　'+r['limit'],'']
+        prefix=[q,r['name'],prov]
+        scope=[n['project'],batch_label(n['parent_batch']),rel,batch_label(n['batch']),n['merge_item'] or '',
+               '是' if included else '否',n['note'],n['next'],' '.join(ne),n['checked']]
+        status=prefix+[i,parent(i)]+scope
+        national.append(status)
+        if not included:pending.append(status)
+        by_province[prov].update({'档案数':1,'纳入严格统计':int(included),'国保待核':int(not included),
+                                  '断代未决':int(r['scope']=='时代未决'),'历史引用':len(ev),'国保引用':len(ne)})
+        docs+=['## '+q+'　'+prov+' · '+r['name'],'',f"{r['site']}　·　原库 {u['name']}（{i}）　·　原列{u['era']}",'',
+               f"**国保关系　{rel}**　{n['project']}（母项{scope[1]}，{parent(i)}）　·　单体纳入{scope[3]}"+
+               (f"合并第{scope[4]}项" if scope[4] else '')+'　·　'+('纳入严格统计' if included else '暂不计入'),'',
+               n['note'],'']
+        if n['next']:docs+=['**待补材料**　'+n['next'],'']
+        for k,v in ne.items():
+            docs+=['- '+link(k)+'　'+v]
+            nproof.append(prefix+[k,src[k]['title'],v,src[k]['url'],src[k]['checked']])
+        docs+=['','**历史考证　'+r['era']+'**　'+r['method']+'　·　'+r['scope'],'',r['argument'],'','**证据限度**　'+r['limit'],'']
         for k,v in ev.items():
             docs+=['- '+link(k)+'　'+v]
-            proof.append([q,r['name'],k,src[k]['title'],v,src[k]['url'],src[k]['checked']])
+            proof.append(prefix+[k,src[k]['title'],v,src[k]['url'],src[k]['checked']])
         docs+=['','---','']
-        flat.append([q,r['name'],u['province'],r['site'],i,parent(i),u['name'],u['era'],r['era'],r['scope'],r['method'],r['argument'],r['limit'],' '.join(ev),r['date']])
-        detail.append(dict(r,unit_name=u['name'],original_era=u['era'],parent_id=parent(i),province=u['province'],evidence=[dict(src[k],key=k,locator=v) for k,v in ev.items()]))
+        flat.append(prefix+[r['site'],i,parent(i),u['name'],u['era'],r['era'],r['scope'],r['method'],r['argument'],r['limit'],' '.join(ev),r['date']]+scope)
+        detail.append(dict(r,unit_name=u['name'],original_era=u['era'],parent_id=parent(i),province=prov,
+                           national=dict(n,included=included,evidence=[dict(src[k],key=k,locator=v) for k,v in ne.items()]),
+                           evidence=[dict(src[k],key=k,locator=v) for k,v in ev.items()]))
+    total=len(records)-len(pending)
+    relations=Counter(r['national']['relation'] for r in records)
+    print('省级地区',len(by_province),'国保引用',len(nproof),'纳入严格统计',total,'待核',len(pending),dict(relations))
     load_partial=load('未拆完')
     main=[];more=[];todo=[]; counts=Counter()
     for i,x in sorted(us.items()):
@@ -101,7 +166,7 @@ def build(write=True,number=5):
         if i[:6] in ('3-0105','2-0013'):hits['i0']=note
         if i[:6]=='6-0303':hits['ms3']=note
         if i[:6]=='2-0020':hits['l2']='清单开元寺行'
-        if i[:6]=='1-0092':hits['db2']='白马寺建筑段'
+        if i[:6]=='1-0092':hits.update(db2='白马寺建筑段',oiv0='白马寺镇清单第2页')
         row=[i,x['name'],x['province'],x['city'],x['district'],x['era'],x['batch'],cat,parent(i),note,' '.join(index.get(i,[])), ' | '.join(k+' '+v for k,v in hits.items()),' | '.join(src[k]['url'] for k in hits),base+x['file'],x['row']]
         (more if cat in ('余项','扩检','暂排','边界') else main).append(row)
         if active and (not index.get(i) or i in load_partial):
@@ -117,14 +182,23 @@ def build(write=True,number=5):
     csvout(root/'全国项目线索.csv',header,main)
     csvout(root/'扩检与边界.csv',header,more)
     csvout(root/'下一批.csv',['优先级','原库ID','名称','省区','原市县','待查内容','已有考证ID'],todo)
-    csvout(root/'古塔考证.csv',['塔ID','塔名','省区','地点','对应原库ID','归并原库ID','原条目','原时代','断代意见','采用范围','考证方法','历史与判断依据','异说与证据限度','来源键','复核日'],flat)
-    csvout(root/'逐塔出处.csv',['塔ID','塔名','来源键','文献或页面','定位及用途','网址','查阅日'],proof)
+    common=['塔ID','塔名','省份']
+    fields=['国保项目','母项批次','国保关系','纳入批次','合并序号','纳入严格统计','国保核验说明','待补材料','国保来源键','国保核验日']
+    nh=common+['对应原库ID','归并原库ID']+fields
+    csvout(root/'国保身份.csv',nh,national)
+    csvout(root/'国保待核.csv',nh,pending)
+    metrics=['档案数','纳入严格统计','国保待核','断代未决','历史引用','国保引用']
+    csvout(root/'分省统计.csv',['省份']+metrics,[[p]+[c[m] for m in metrics] for p,c in sorted(by_province.items())])
+    csvout(root/'古塔考证.csv',common+['地点','对应原库ID','归并原库ID','原条目','原时代','断代意见','采用范围','考证方法','历史与判断依据','异说与证据限度','来源键','复核日']+fields,flat)
+    ph=common+['来源键','文献或页面','定位及用途','网址','查阅日']
+    csvout(root/'逐塔出处.csv',ph,proof)
+    csvout(root/'国保出处.csv',ph,nproof)
     (root/'古塔考证.json').write_text(json.dumps(detail,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    intro=['# 国保古塔逐塔考证','',f'本版收入 {len(records)} 座，涉及 {len({parent(i) for i in index})} 个归并后的国保条目，列有 {len(proof)} 条资料引用关系。每篇结论限定在所列证据能够支持的精度。','',
+    intro=['# 国保古塔逐塔考证','',f'本版记录 {len(by_province)} 个省级地区的 {len(records)} 座塔。按[国保证据标准](使用说明.md)纳入 {total} 座，[待核](国保待核.csv) {len(pending)} 座。历史引用 {len(proof)} 条，国保引用 {len(nproof)} 条。两类可共用来源。详见[分省统计](分省统计.csv)。','',
     '“原列”是仓库对国保项目的时代标注。正文区分建寺、前塔、重建及现存构件。所据为公开文献、报道与图像记录，未实地检测，未经过同行评议。PDF 页码按文件顺序，刊页按印刷页码。','',
     '可先看四门塔的造像和构件断代，再看定州料敌塔的两种竣工说，或按塔名查找。','']
     (root/'逐塔考证.md').write_text('\n'.join(intro+docs),encoding='utf-8')
-    (root/'资料'/'批次统计.json').write_text(json.dumps(dict(原始记录=len(us),原名含塔=sum('塔'in x['name'] for x in us.values()),原名含塔且有名单比对=rawhits,分类=counts,主线索=len(main),现有归并数=len(set(x[8] for x in main)),有考证塔数=len(records),断代范围=Counter(r['scope'] for r in records),涉及归并条目=len({parent(i) for i in index}),引用关系=len(proof),尚需整项或部分研究=len(todo)),ensure_ascii=False,indent=2),encoding='utf-8')
+    (root/'资料'/'批次统计.json').write_text(json.dumps(dict(原始记录=len(us),原名含塔=sum('塔'in x['name'] for x in us.values()),原名含塔且有名单比对=rawhits,分类=counts,主线索=len(main),现有归并数=len(set(x[8] for x in main)),有考证塔数=len(records),断代范围=Counter(r['scope'] for r in records),涉及归并条目=len({parent(i) for i in index}),引用关系=len(proof),国保引用=len(nproof),国保关系=relations,纳入严格统计=total,国保待核=len(pending),分省统计=by_province,尚需整项或部分研究=len(todo)),ensure_ascii=False,indent=2),encoding='utf-8')
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--check',action='store_true',help='只检查，不重新生成文件')

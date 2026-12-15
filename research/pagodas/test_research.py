@@ -25,9 +25,81 @@ class ResearchTest(unittest.TestCase):
             (dst/'资料').mkdir()
             with patch.object(build,'root',dst):
                 build.build(number=0)
+            for name in ['国保身份.csv','国保待核.csv','国保出处.csv','逐塔考证.md','古塔考证.csv','古塔考证.json']:
+                self.assertTrue((dst/name).is_file())
             for file in dst.rglob('*'):
                 if file.is_file():
                     self.assertEqual(file.read_bytes(),(build.root/file.relative_to(dst)).read_bytes(),file.name)
+
+    def test_national_scope(self):
+        rows=table('古塔考证')
+        self.assertIn('国保关系',rows[0])
+        official=table('国保身份')
+        keyed={r['塔ID']:r for r in official}
+        self.assertEqual(len(official),len(keyed))
+        self.assertEqual(set(keyed),{r['塔ID'] for r in rows})
+        detail=json.loads((build.root/'古塔考证.json').read_text(encoding='utf-8'))
+        md=(build.root/'逐塔考证.md').read_text(encoding='utf-8')
+        for row in rows:
+            tower=keyed[row['塔ID']]
+            self.assertEqual((tower['省份'],tower['国保关系']),(row['省份'],row['国保关系']))
+            self.assertIn('## '+row['塔ID']+'　'+row['省份']+' · '+row['塔名'],md)
+        for r in detail:
+            self.assertEqual(r['province'],keyed[r['id']]['省份'])
+            self.assertEqual(r['national']['relation'],keyed[r['id']]['国保关系'])
+            self.assertTrue(r['national']['evidence'])
+        for t in ('逐塔出处','国保出处'):
+            proof=table(t)
+            self.assertEqual({e['塔ID'] for e in proof},set(keyed))
+            self.assertTrue(all(keyed[e['塔ID']]['省份']==e['省份'] for e in proof))
+        self.assertEqual(keyed['T0012']['国保关系'],'单项列名')
+        self.assertEqual(keyed['T0013']['国保关系'],'另见市级记录')
+        self.assertEqual(keyed['T0014']['国保关系'],'保护范围涵盖')
+        self.assertEqual(keyed['T0016']['纳入批次'],'第六批')
+        self.assertEqual(keyed['T0027']['纳入批次'],'第八批')
+        self.assertEqual(keyed['T0027']['省份'],'北京市')
+        self.assertEqual(keyed['T0035']['国保关系'],'组项组成')
+        self.assertNotEqual(keyed['T0032']['国保关系'],keyed['T0040']['国保关系'])
+        pending={t['塔ID'] for t in table('国保待核')}
+        self.assertEqual(pending,{i for i,r in keyed.items() if r['纳入严格统计']=='否'})
+        self.assertTrue({'T0013','T0014','T0040'}<=pending)
+
+    def test_province_summary(self):
+        totals=table('分省统计')
+        rows=table('古塔考证')
+        self.assertEqual(len(totals),len({r['省份'] for r in rows}))
+        for p in totals:
+            group=[r for r in rows if r['省份']==p['省份']]
+            self.assertTrue(group)
+            self.assertEqual(int(p['档案数']),len(group))
+            self.assertEqual(int(p['纳入严格统计']),sum(r['纳入严格统计']=='是' for r in group))
+            self.assertEqual(int(p['国保待核']),sum(r['纳入严格统计']=='否' for r in group))
+            self.assertEqual(int(p['断代未决']),sum(r['采用范围']=='时代未决' for r in group))
+            for field,file in [('历史引用','逐塔出处'),('国保引用','国保出处')]:
+                self.assertEqual(int(p[field]),sum(e['省份']==p['省份'] for e in table(file)))
+
+    def test_national_rejections(self):
+        original=build.load
+        for mode in ('missing','upgrade','indirect','duplicate','unit','parent','component','merge','history','batch','evidence','province'):
+            def altered(name):
+                o=original(name)
+                if name=='考证' and mode=='history':o[0].pop('province')
+                if name=='国保核验':
+                    rows=o['rows']
+                    if mode=='upgrade':next(x for x in rows if x['id']=='T0013').update(relation='单项列名',batch=1,next='')
+                    if mode=='indirect':next(x for x in rows if x['id']=='T0032').update(relation='组项组成',batch=1,next='')
+                    if mode=='missing':rows.pop()
+                    if mode=='duplicate':rows.append(rows[0])
+                    if mode=='component':next(x for x in rows if x['id']=='T0035')['evidence']={'ba0':'仅有母项'}
+                    if mode=='merge':next(x for x in rows if x['id']=='T0027')['merge_item']=36
+                    if mode=='parent':rows[0]['parent']='1-0061-3-014'
+                    if mode=='unit':rows[0]['unit']='1-0061-3-014'
+                    if mode=='batch':next(x for x in rows if x['id']=='T0016')['batch']=3
+                    if mode=='evidence':rows[0]['evidence']={'sg1':'仅二手材料'}
+                    if mode=='province':rows[0]['province']='陕西省'
+                return o
+            with self.subTest(mode=mode),patch.object(build,'load',altered),self.assertRaises(ValueError):
+                build.read()
 
     def test_record_links(self):
         towers={r['塔ID']:r for r in table('古塔考证')}
@@ -37,6 +109,9 @@ class ResearchTest(unittest.TestCase):
         self.assertEqual(towers['T0027']['归并原库ID'],'6-0810-3-513')
         todo={r['原库ID'] for r in table('下一批')}
         self.assertTrue(set(build.load('未拆完')).issubset(todo))
+        prompt=study.prepare('1-0092-3-045')[1]
+        self.assertIn('T0013',prompt)
+        self.assertIn('洛阳市公布齐云塔',prompt)
         self.assertIn('灵宝塔',study.prepare('2-0013-4-003')[1])
 
     def test_invalid_records(self):
@@ -48,6 +123,12 @@ class ResearchTest(unittest.TestCase):
                 return obj
             with patch.object(build,'load',changed),self.assertRaises(ValueError):
                 build.read()
+
+    def test_status(self):
+        result=subprocess.run([sys.executable,str(build.root/'study.py'),'--status'],text=True,
+                              stdout=subprocess.PIPE,check=True)
+        for r in table('国保待核'):
+            self.assertIn(r['塔ID']+' '+r['省份']+' '+r['塔名'],result.stdout)
 
     def test_resume(self):
         with tempfile.TemporaryDirectory() as tmp,patch.object(study,'root',Path(tmp)),patch('shutil.which',return_value='codex'):
