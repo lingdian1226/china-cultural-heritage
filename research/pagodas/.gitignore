@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+草稿/
+.DS_Store
