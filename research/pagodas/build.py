@@ -12,7 +12,7 @@ def check(ok, message):
 strict={'单项列名','组项组成','明确合并'}
 pending_types={'另见市级记录','保护范围涵盖','保护工程点名','组内单体待核','证据不足'}
 # 已核读的批次名录或主管部门国保条目。来源键按批次登记，避免把历史材料当作公布证据。
-register={1:{'ba0'},2:{'nfc1','l2','r4lsp','vgb2'},3:{'zz0','ja0','nff0','vgb3'},5:{'be1'},6:{'i0'},7:{'h2'},8:{'bh1'}}
+register={1:{'ba0'},2:{'nfc1','l2','r4lsp','vgb2'},3:{'zz0','ja0','nff0','vgb3','vgb3p5','vgb3p7'},4:{'vgb4'},5:{'be1'},6:{'i0'},7:{'h2'},8:{'bh1'}}
 # 以塔 ID 区分同一母项下分批纳入的不同单体。
 mergers={'T0016':(6,36,'i0'),'T0027':(8,16,'bh1'),
          'T0042':(6,41,'i0'),'T0045':(8,17,'bh1'),'T0046':(8,17,'bh1')}
@@ -72,7 +72,7 @@ def read():
         check(len(r['argument'])>=45 and len(r['limit'])>=10,'论证或保留意见过短 '+r['id'])
         check(r.get('scope') in ('时代未决','分期采用','仅取时代或区间','有明确纪年依据'),'请复核断代采用范围')
         ev=r['evidence']
-        check(len(set(ev)-{'ba0','i0','be1','bh1','h2','l2','vgb2','vgb3','vyu','vkmo'})>=2,'至少两条非总表资料 '+r['id'])
+        check(len(set(ev)-{'ba0','i0','be1','bh1','h2','l2','vgb2','vgb3','vgb3p5','vgb3p7','vgb4','vyu','vkmo'})>=2,'至少两条非总表资料 '+r['id'])
         check(all(k in src and len(v.strip())>=3 for k,v in ev.items()),'证据定位错误 '+r['id'])
         check(len({src[k]['url'].split('#')[0] for k in ev})>=2,'网址重复')
     nat=load('国保核验')
@@ -166,6 +166,17 @@ def build(write=True,number=5):
         hits=dict(x['hits'])
         if i[:6] in ('2-0013','2-0016','2-0017','2-0018','2-0020'):
             hits['vgb2']='国务院公报刊页'+('278' if i.startswith('2-0013') else '279')+'第'+str(int(i[2:6]))+'项'
+        if i=='3-0151-3-099':hits['vgb3p7']='浙江政报PDF第7页第151项，古建筑分类号99'
+        if i=='3-0152-3-100':hits['vgb3p7']='浙江政报PDF第7页第152项，古建筑分类号100'
+        if i=='3-0153-3-101':hits['vgb3p7']='浙江政报PDF第7页第153项，古建筑分类号101'
+        if i=='3-0154-3-102':hits['vgb3p7']='浙江政报PDF第7页第154项，古建筑分类号102'
+        if i=='3-0155-3-103':hits['vgb3p7']='浙江政报PDF第7页第155项，古建筑分类号103'
+        if i=='3-0156-3-104':hits['vgb3p7']='浙江政报PDF第7页第156项，古建筑分类号104'
+        if i=='3-0157-3-105':hits['vgb3p7']='浙江政报PDF第7页第157项，古建筑分类号105'
+        if i=='3-0158-3-106':hits['vgb3p7']='浙江政报PDF第7页第158项，古建筑分类号106'
+        if i.startswith('4-') and int(i[2:6]) in (80,81,82,83,84,85,86,87,89):
+            hits['vgb4']='国务院公报刊页1462第'+str(int(i[2:6]))+'项，古建筑分类号'+str(int(i[-3:]))
+        if i=='3-0108-3-056':hits['vgb3p5']='浙江政报刊页15，古建筑第56项风穴寺及塔林'
         if i.startswith('3-') and 137<=int(i[2:6])<=149:
             hits['vgb3']='浙江政报刊页16第'+str(int(i[2:6]))+'项'
         if i=='1-0111-3-064':hits['ba0']='PDF第12页第111项'
