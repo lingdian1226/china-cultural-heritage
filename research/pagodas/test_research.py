@@ -1069,6 +1069,100 @@ class ResearchTest(unittest.TestCase):
                          ('T0439','万历二十三年重修'),('T0440','康熙四十四年')]:
             self.assertIn(term,t[key]['历史与判断依据'])
 
+    def test_batch053_shanxi(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(441,449)]
+        self.assertTrue(all(r['省份']=='山西省' and 'bh1' in r['国保来源键'].split() for r in rows))
+        self.assertEqual([r['纳入严格统计'] for r in rows],['否']*3+['是']*5)
+        self.assertEqual([r['对应原库ID'] for r in rows[:3]],['8-0207-3-010']*3)
+        for r,term in zip(rows[:3],['天宝十三载','同光三年','隋仁寿二年']):
+            self.assertIn(term,r['历史与判断依据'])
+            self.assertTrue(r['待补材料'])
+        self.assertIn('1564',t['T0446']['断代意见'])
+        self.assertIn('1563',t['T0446']['异说与证据限度'])
+        self.assertEqual(t['T0448']['国保关系'],'组项组成')
+
+    def test_documented_totals_match_exports(self):
+        history=len(table('逐塔出处'))
+        status=len(table('国保出处'))
+        total=len(table('古塔考证'))
+        passed=len(table('国保核验通过'))
+        pending=len(table('国保待核'))
+        todo=len(table('下一批'))
+        readme=(build.root/'README.md').read_text(encoding='utf-8')
+        guide=(build.root/'使用说明.md').read_text(encoding='utf-8')
+        for doc,terms in [(readme,[f'**{total} 份逐塔档案**',f'**{passed} 座**',
+                                  f'历史考证有 {history} 条引用',f'国保核验有 {status} 条引用',
+                                  f'**{pending} 座待核**',f'| {todo} 条仍需调查']),
+                          (guide,[f'共 {total} 份档案',f'共 {passed} 座',f'、{history} 条塔与资料',
+                                  f'本版有 {status} 条国保引用',f'[{pending} 座待核]',
+                                  f'列出 {todo} 条主线待办'])]:
+            for term in terms:
+                self.assertTrue(term in doc,term)
+
+    def test_batch054_groups(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(449,473)]
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),20)
+        self.assertTrue(all(r['省份'] and 'bh1' in r['国保来源键'].split() for r in rows))
+        self.assertEqual([r['纳入严格统计'] for r in rows],['是']*23+['否'])
+        for unit,count in [('8-0275-3-078',4),('8-0279-3-082',2)]:
+            parts=[r for r in rows if r['对应原库ID']==unit]
+            self.assertEqual(len({r['塔名'] for r in parts}),count)
+            self.assertTrue(all(r['国保关系']=='组项组成' for r in parts))
+        self.assertEqual(t['T0470']['塔名'],'郓城观音寺塔')
+        self.assertIn('筠溪和公',t['T0472']['待补材料'])
+
+    def test_batch054_distinguish_dates(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        for key,term in [('T0452','首次修塔'),('T0457','绍定戊子'),('T0458','巽峰才开基'),
+                         ('T0459','戊申五月告成'),('T0461','董役'),('T0466','金盒')]:
+            self.assertIn(term,t[key]['历史与判断依据'])
+        self.assertIn('未验收',t['T0458']['历史与判断依据'])
+        self.assertIn('2002年重造',t['T0466']['断代意见'])
+        self.assertNotIn('1031',t['T0467']['断代意见'])
+
+    def test_batch055_last_unstudied_projects(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(473,487)]
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),14)
+        self.assertEqual([r['省份'] for r in rows],['河南省']*2+['湖北省']*2+['广东省']*2+
+                         ['广西壮族自治区']*2+['云南省']+['陕西省']*4+['甘肃省'])
+        self.assertTrue(all(r['纳入严格统计']=='是' and 'bh1' in r['国保来源键'].split() for r in rows))
+        self.assertEqual(t['T0481']['国保关系'],'组项组成')
+        self.assertEqual(t['T0484']['采用范围'],'时代未决')
+        self.assertIn('1609',t['T0485']['断代意见'])
+        self.assertIn('咸丰',t['T0475']['异说与证据限度'])
+        self.assertIn('1793',t['T0476']['断代意见'])
+        self.assertIn('2006年11月竣工',t['T0482']['断代意见'])
+        self.assertIn('圣佛寺塔',t['T0483']['异说与证据限度'])
+        self.assertIn('33米',t['T0486']['异说与证据限度'])
+
+    def test_archived_source_urls(self):
+        for path in (build.root/'资料'/'已复核').glob('*.json'):
+            for key,src in json.loads(path.read_text(encoding='utf-8'))['sources'].items():
+                self.assertNotRegex(src['url'],r'\s|rewritten summary of|[?&](?:token|accessCode)=',key)
+
+    def test_batch056_first_group(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(487,491)]
+        self.assertEqual([r['省份'] for r in rows],['北京市','北京市','青海省','河南省'])
+        self.assertEqual([r['国保关系'] for r in rows],['组内单体待核']*3+['组项组成'])
+        self.assertTrue(all(r['待补材料'] and 'ba0' in r['国保来源键'].split() for r in rows[:3]))
+        self.assertIn('fxrz',rows[-1]['国保来源键'].split())
+        self.assertIn('乾宁五年四月',rows[1]['历史与判断依据'])
+        self.assertIn('1948',rows[2]['断代意见'])
+        self.assertIn('明清',rows[-1]['断代意见'])
+
+    def test_shuimu_pagoda_distinct_from_north_ridge(self):
+        t={r['塔ID']:r for r in table('古塔考证')}['T0201']
+        self.assertNotIn('渊公塔',t['地点'])
+        self.assertIn('大理国',t['断代意见'])
+        self.assertNotIn('1220',t['断代意见'])
+        self.assertIn('北岗',t['历史与判断依据'])
+        self.assertIn('s56stele',t['来源键'].split())
+        self.assertEqual(t['纳入严格统计'],'是')
+
     def test_status(self):
         result=subprocess.run([sys.executable,str(build.root/'study.py'),'--status'],text=True,
                               stdout=subprocess.PIPE,check=True)
