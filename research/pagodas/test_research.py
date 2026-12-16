@@ -656,6 +656,86 @@ class ResearchTest(unittest.TestCase):
         self.assertIn('1019',towers['T0139']['断代意见'])
         self.assertEqual(towers['T0139']['采用范围'],'分期采用')
 
+    def test_batch041(self):
+        batch=[r for r in table('古塔考证') if 'T0137'<=r['塔ID']<='T0157']
+        self.assertEqual(len(batch),21)
+        self.assertEqual(len({r['对应原库ID'] for r in batch}),20)
+        self.assertEqual({r['省份'] for r in batch},{'河北省','山西省','辽宁省','上海市','江苏省'})
+        for r in batch:
+            self.assertEqual(r['母项批次'],'第六批')
+            self.assertIn('i0',r['国保来源键'].split())
+        self.assertEqual({r['塔名'] for r in batch if r['纳入严格统计']=='否'},
+                         {'泽公和尚灵塔','妙道寺东塔','妙道寺西塔'})
+        self.assertIn('6-0317-3-020',build.load('未拆完'))
+        self.assertEqual([r['已有考证ID'] for r in table('下一批')
+                          if r['原库ID']=='6-0317-3-020'],['T0141'])
+
+    def test_batch041_evidence_limits(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        self.assertEqual(t['T0144']['原时代'],'辽')
+        self.assertIn('金',t['T0144']['断代意见'])
+        self.assertNotIn('1069',t['T0147']['断代意见'])
+        self.assertIn('1069',t['T0148']['断代意见'])
+        for year in ('1916','1976'):
+            self.assertIn(year,t['T0153']['历史与判断依据'])
+        for year in ('1023','1026','1031','1032'):
+            self.assertIn(year,t['T0155']['历史与判断依据'])
+        self.assertEqual(t['T0156']['原时代'],'宋至清')
+        self.assertIn('1292',t['T0156']['历史与判断依据'])
+        self.assertIn('推断',t['T0157']['断代意见'])
+
+    def test_batch042_identity(self):
+        batch=[r for r in table('古塔考证') if 'T0158'<=r['塔ID']<='T0181']
+        self.assertEqual(len(batch),24)
+        self.assertEqual(len({r['对应原库ID'] for r in batch}),20)
+        self.assertEqual({r['省份'] for r in batch},
+                         {'江苏省','浙江省','安徽省','福建省','江西省','山东省','河南省'})
+        for r in batch:
+            self.assertEqual(r['母项批次'],'第六批')
+            self.assertIn('i0',r['国保来源键'].split())
+        self.assertEqual([r['塔名'] for r in batch if r['纳入严格统计']=='否'],
+                         ['真如寺道膺禅师塔'])
+        group=[r for r in batch if r['对应原库ID']=='6-0603-3-306']
+        self.assertEqual({r['塔名'] for r in group},
+                         {'慈云塔','嘉祐寺塔','大圣寺塔','无为寺塔','宝福院塔'})
+        for r in group:
+            self.assertEqual(r['国保关系'],'组项组成')
+            self.assertIn('b42jp',r['国保来源键'].split())
+        for unit in ('6-0582-3-285','6-0601-3-304'):
+            self.assertIn(unit,build.load('未拆完'))
+
+    def test_batch042_inscriptions_and_repairs(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        self.assertIn('重修',t['T0158']['断代意见'])
+        self.assertIn('砖铭',t['T0159']['断代意见'])
+        self.assertIn('推考',t['T0162']['断代意见'])
+        self.assertEqual(t['T0165']['采用范围'],'时代未决')
+        for year in ('1097','1134'):
+            self.assertIn(year,t['T0170']['断代意见'])
+        self.assertIn('四年',t['T0171']['历史与判断依据'])
+        self.assertIn('上三层',t['T0177']['断代意见'])
+        for event in ('三月二十一日毕功','六月廿七日','2025年验收合格'):
+            self.assertIn(event,t['T0179']['历史与判断依据'])
+        self.assertIn('铸铁塔刹',t['T0180']['历史与判断依据'])
+
+    def test_batch043_first_nine(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t[f'T{i:04d}'] for i in range(182,191)]
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),9)
+        self.assertEqual([r['省份'] for r in rows],['河南省']*5+['湖北省']*3+['广东省'])
+        for r in rows:
+            self.assertEqual(r['国保关系'],'单项列名')
+            self.assertEqual(r['母项批次'],'第六批')
+            self.assertIn('i0',r['国保来源键'].split())
+        self.assertEqual(t['T0183']['原时代'],'金')
+        self.assertIn('692',t['T0183']['断代意见'])
+        self.assertIn('1615',t['T0184']['断代意见'])
+        self.assertIn('1567',t['T0185']['断代意见'])
+        self.assertEqual(t['T0186']['原时代'],'明')
+        self.assertIn('1032',t['T0186']['断代意见'])
+        self.assertIn('复建',t['T0187']['断代意见'])
+        self.assertEqual(t['T0190']['原时代'],'宋')
+
     def test_status(self):
         result=subprocess.run([sys.executable,str(build.root/'study.py'),'--status'],text=True,
                               stdout=subprocess.PIPE,check=True)
