@@ -736,6 +736,70 @@ class ResearchTest(unittest.TestCase):
         self.assertIn('复建',t['T0187']['断代意见'])
         self.assertEqual(t['T0190']['原时代'],'宋')
 
+    def test_batch043_temple_groups_and_dates(self):
+        batch=[r for r in table('古塔考证') if 'T0182'<=r['塔ID']<='T0204']
+        self.assertEqual(len(batch),23)
+        self.assertEqual(len({r['对应原库ID'] for r in batch}),20)
+        for unit,names,key in [
+            ('6-0698-3-401',{'云居院塔','镇国寺塔','正觉寺塔'},'c43sa'),
+            ('6-0739-3-442',{'惠光寺塔','常乐寺塔'},'d43kp1')]:
+            group=[r for r in batch if r['对应原库ID']==unit]
+            self.assertEqual({r['塔名'] for r in group},names)
+            for r in group:
+                self.assertEqual(r['国保关系'],'组项组成')
+                self.assertIn(key,r['国保来源键'].split())
+        self.assertIn('6-0738-3-441',build.load('未拆完'))
+        t={r['塔ID']:r for r in batch}
+        self.assertIn('敖平镇',t['T0196']['地点'])
+        for year in ('1202','1204'):
+            self.assertIn(year,t['T0198']['断代意见'])
+        self.assertIn('西寺塔',t['T0202']['地点'])
+        self.assertIn('东寺塔',t['T0203']['地点'])
+        self.assertIn('1883',t['T0203']['断代意见'])
+
+    def test_batch044_identity_and_reuse(self):
+        allrows=table('古塔考证')
+        batch=[r for r in allrows if 'T0205'<=r['塔ID']<='T0234']
+        self.assertEqual(len(batch),30)
+        self.assertEqual(len({r['对应原库ID'] for r in batch}),20)
+        self.assertEqual({r['塔ID'] for r in batch if r['纳入严格统计']=='否'},
+                         {'T0206','T0207','T0213','T0215','T0230','T0231'})
+        fawang=[r['塔ID'] for r in allrows if r['对应原库ID']=='5-0356-3-162']
+        self.assertEqual(fawang,['T0025','T0205','T0206','T0207','T0208','T0209'])
+        self.assertIn('6-0805-3-508',build.load('未拆完'))
+        for r in batch:
+            key={'第五批':'be1','第六批':'i0','第七批':'h2'}[r['母项批次']]
+            self.assertIn(key,r['国保来源键'].split())
+            self.assertTrue(r['省份'])
+
+    def test_batch044_multiple_dates(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        self.assertEqual(t['T0208']['原时代'],'唐')
+        self.assertIn('1316',t['T0208']['断代意见'])
+        self.assertIn('重建',t['T0219']['断代意见'])
+        self.assertIn('1107',t['T0225']['断代意见'])
+        self.assertIn('1558',t['T0227']['断代意见'])
+        self.assertEqual(t['T0230']['采用范围'],'时代未决')
+        self.assertEqual(t['T0231']['采用范围'],'时代未决')
+        self.assertEqual(t['T0232']['原时代'],'清')
+        self.assertIn('1820',t['T0232']['断代意见'])
+        for key in ('T0233','T0234'):
+            self.assertEqual(t[key]['母项批次'],'第七批')
+            self.assertEqual(t[key]['省份'],'北京市')
+
+    def test_batch045_first_six(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        for i,province in enumerate(['北京市']*2+['天津市']+['河北省']*3,235):
+            r=t['T%04d'%i]
+            self.assertEqual(r['省份'],province)
+            self.assertEqual(r['母项批次'],'第七批')
+            self.assertEqual(r['国保关系'],'单项列名')
+            self.assertIn('h2',r['国保来源键'].split())
+        self.assertIn('石函纪年',t['T0237']['断代意见'])
+        self.assertIn('待核',t['T0238']['断代意见'])
+        self.assertIn('西南',t['T0240']['历史与判断依据'])
+        self.assertIn('西北',t['T0240']['历史与判断依据'])
+
     def test_status(self):
         result=subprocess.run([sys.executable,str(build.root/'study.py'),'--status'],text=True,
                               stdout=subprocess.PIPE,check=True)
