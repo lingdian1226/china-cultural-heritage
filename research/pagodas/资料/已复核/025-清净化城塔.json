@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "qjreg": {
+      "title": "北京市文物局 · 清净化城塔，国保登记",
+      "url": "https://wwj.beijing.gov.cn/bjww/362771/362779/dwpqgzdwwbhdw/523370/index.html",
+      "checked": "2026-12-15"
+    },
+    "qjzone": {
+      "title": "北京市文物局 · 西黄寺，保护范围及建设控制地带",
+      "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738088/1742741/548102/index.html",
+      "checked": "2026-12-15"
+    },
+    "qjadr": {
+      "title": "北京市文物局 · 西黄寺博物馆",
+      "url": "https://wwj.beijing.gov.cn/bjww/362771/362772/662468/index.html",
+      "checked": "2026-12-15"
+    },
+    "qjins": {
+      "title": "《蒙藏佛教史》第一册第四篇 · 清淨化城塔記，影印本",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/NTL-9900014213F02_%E8%92%99%E8%97%8F%E4%BD%9B%E6%95%99%E5%8F%B2_v.1.pdf#page=125",
+      "checked": "2026-12-15"
+    },
+    "qjex": {
+      "title": "西黄寺博物馆 · 清净化城塔专题展",
+      "url": "https://www.zyxgjfxy.cn/cn/zt/temple/exhibition/permanent/202005/t20200514_6778860.html",
+      "checked": "2026-12-15"
+    },
+    "qjct": {
+      "title": "张云主编 · 《西藏历史55讲》第32讲，六世班禅东行朝觐，中国藏学研究中心",
+      "url": "https://www.tibetology.ac.cn/2023-12/16/content_42638733.htm",
+      "checked": "2026-12-15"
+    },
+    "qjnpm": {
+      "title": "张文玲 · 西黄寺「班禅塔」形制探源，《故宫文物月刊》452期，2020年11月",
+      "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4210#page=1",
+      "checked": "2026-12-15"
+    },
+    "qjcopy": {
+      "title": "西黄寺博物馆之清净化城塔专题展，参观者图文记录",
+      "url": "https://www.meipian.cn/51oalxly",
+      "checked": "2026-12-15"
+    },
+    "qjtz": {
+      "title": "《皇朝通志》第75册 · 御製清淨化城塔記碑文条，影印本",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC892-411999017207-69630_%E7%9A%87%E6%9C%9D%E9%80%9A%E5%BF%97_%E7%AC%AC75%E5%86%8A.pdf#page=47",
+      "checked": "2026-12-15"
+    },
+    "qjcrit": {
+      "title": "苏发祥、马妍 · 论西藏铸牢中华民族共同体意识的历史基础，《中国藏学》2021年第1期，第35—48页",
+      "url": "https://ctrc.cbpt.cnki.net/portal/journal/portal/client/paper/9e9d8366211623599a970ba553ebe19c",
+      "checked": "2026-12-15"
+    },
+    "qjchron": {
+      "title": "西黄寺博物馆 · 本馆大事记",
+      "url": "https://www.zyxgjfxy.cn/cn/zt/temple/survey/memorabilia/201805/t20180514_5847884.html",
+      "checked": "2026-12-15"
+    },
+    "qjwork": {
+      "title": "中国藏语系高级佛学院——西黄寺，《佛教与唐卡》",
+      "url": "https://www.thangka.com.cn/?p=16130",
+      "checked": "2026-12-15"
+    },
+    "qjphoto": {
+      "title": "布里斯托大学历史照片档案 · 西黄寺塔基细部，Bk04-32",
+      "url": "https://hpcbristol.net/visual/bk04-32",
+      "checked": "2026-12-15"
+    }
+  },
+  "records": [
+    {
+      "id": "T0097",
+      "unit": "5-0206-3-012",
+      "province": "北京市",
+      "name": "清净化城塔",
+      "site": "朝阳区黄寺大街11号西黄寺内，原寺西侧塔院，俗称班禅塔",
+      "era": "清乾隆四十六年（1781）始建，四十七年（1782）十一月建成。现存清代主体，近现代修葺塔院及塔台",
+      "method": "核对御制塔记录文、清代碑目、博物馆展览与建筑调查，区分塔院竣工、御笔题署及经幢书经时间",
+      "argument": "六世班禅于乾隆四十五年（1780）在西黄寺圆寂，次年灵柩启程返藏。御制塔记说明在寺西建塔院，内藏经咒及衣履，末署乾隆四十七年壬寅。博物馆记1781年始建衣冠塔，藏学研究中心将落成时间系于1782年十一月，与御笔署年相合。中央覆钵塔和四角刻经小塔共立于汉白玉金刚宝座。早期照片留有塔基雕刻影像。1980年修葺塔院，2006至2008年工程涉及塔台及东西碑亭，慧香阁为复建。",
+      "limit": "《皇朝通志》碑目著录乾隆四十八年（1783），所指是否勒石、立碑待核。牙含章主张1784年建成，苏发祥、马妍据御笔题年改定。展览转录所记1784年属经幢书经线索，未逐件核原拓。现存石构、塔刹换件及历次验收清册待查。",
+      "scope": "有明确纪年依据",
+      "evidence": {
+        "qjins": "原书第167—169页（PDF第125—127页），寺西建塔院、所藏经咒衣履及篇末御笔年款",
+        "qjex": "首段班禅塔别名、1781年始建与1782年落成",
+        "qjct": "六世班禅圆寂、灵柩启程回藏段及末段乾隆四十七年十一月塔与塔院建成",
+        "qjtz": "扫描第47页左半叶，御製清淨化城塔記碑文条，乾隆四十八年",
+        "qjcrit": "引牙含章《班禅额尔德尼传》第138页的注（3），并引张羽新所录塔记辨年",
+        "qjnpm": "西黄寺的历史背景与变革、五塔共座段和图5，2018年清净化城塔照片",
+        "qjcopy": "经幢拓片说明中彭元瑞及曹文埴书经两段，转录待核",
+        "qjphoto": "馆藏Bk04-32，估年1915—1920，原载The Pageant of Peking图版32",
+        "qjchron": "1781年建衣冠塔、1980年全面修葺塔院及2006年工程条",
+        "qjwork": "检索2006年9月22日至2008年8月31日，复建与修缮项目分列"
+      },
+      "date": "2026-12-15"
+    }
+  ]
+}

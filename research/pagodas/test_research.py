@@ -25,7 +25,7 @@ class ResearchTest(unittest.TestCase):
             (dst/'资料').mkdir()
             with patch.object(build,'root',dst):
                 build.build(number=0)
-            for name in ['国保身份.csv','国保待核.csv','国保出处.csv','逐塔考证.md','古塔考证.csv','古塔考证.json']:
+            for name in ['国保身份.csv','国保核验通过.csv','国保待核.csv','国保出处.csv','逐塔考证.md','古塔考证.csv','古塔考证.json']:
                 self.assertTrue((dst/name).is_file())
             for file in dst.rglob('*'):
                 if file.is_file():
@@ -325,6 +325,336 @@ class ResearchTest(unittest.TestCase):
             self.assertTrue({'vgb4','lhcity',source}<=set(row['国保来源键'].split()))
         self.assertNotIn('lhx',group['T0089']['来源键'].split())
         self.assertNotIn('lhscan',group['T0090']['来源键'].split())
+
+    def test_meilang_pair(self):
+        group={r['塔ID']:r for r in table('古塔考证') if r['对应原库ID']=='4-0086-3-008'}
+        self.assertEqual(set(group),{'T0091','T0092'})
+        for key,part in [('T0091','南塔（姐塔）'),('T0092','北塔（妹塔）')]:
+            row=group[key]
+            self.assertEqual((row['塔名'],row['省份']),('美榔双塔'+part,'海南省'))
+            self.assertEqual((row['国保关系'],row['纳入批次']),('组项组成','第四批'))
+            self.assertIn('倾向南宋',row['断代意见'])
+            self.assertIn('公布为元',row['断代意见'])
+            self.assertTrue({'vgb4','mlgov','mlgz','mlwy','i0'}<=set(row['国保来源键'].split()))
+        self.assertIn('五层',group['T0091']['异说与证据限度'])
+        self.assertIn('皇宋通宝出自灵照墓',group['T0092']['历史与判断依据'])
+
+    def test_miaozhan_vajra_pagoda(self):
+        rows=[r for r in table('古塔考证') if r['对应原库ID']=='4-0087-3-009']
+        self.assertEqual(len(rows),1)
+        r=rows[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0093','云南省','妙湛寺金刚塔'))
+        self.assertEqual((r['国保关系'],r['纳入批次']),('单项列名','第四批'))
+        self.assertIn('四隅小塔',r['国保核验说明'])
+        self.assertIn('东西砖塔',r['国保核验说明'])
+        self.assertIn('1457）始建',r['断代意见'])
+        self.assertIn('1458）落成',r['断代意见'])
+        self.assertIn('原址抬升2.6米',r['历史与判断依据'])
+        self.assertNotIn('4.6米',r['历史与判断依据'])
+        self.assertTrue({'mzcx','mzquake','mzlift'}<=set(r['来源键'].split()))
+        self.assertTrue({'vgb4','mzgd','mzdong'}<=set(r['国保来源键'].split()))
+
+    def test_shaolin_fawan(self):
+        r=next(r for r in table('古塔考证') if r['塔ID']=='T0094')
+        self.assertEqual((r['对应原库ID'],r['省份'],r['塔名']),('4-0089-3-011','河南省','法玩禅师塔'))
+        self.assertEqual((r['国保关系'],r['纳入批次']),('组项组成','第四批'))
+        self.assertIn('154号',r['地点'])
+        self.assertIn('791',r['断代意见'])
+        self.assertNotIn('790',r['断代意见'])
+        self.assertIn('790',r['历史与判断依据'])
+        self.assertIn('塔林外',r['国保核验说明'])
+        self.assertTrue({'fwink','fwlu','fwplan'}<=set(r['来源键'].split()))
+        self.assertTrue({'vgb4','fwlist','fwplan'}<=set(r['国保来源键'].split()))
+
+    def test_wanfotang_pair(self):
+        group={r['塔ID']:r for r in table('古塔考证') if r['对应原库ID']=='5-0200-3-006'}
+        self.assertEqual(set(group),{'T0095','T0096'})
+        for key,name in [('T0095','万佛堂花塔'),('T0096','龄公和尚舍利塔')]:
+            row=group[key]
+            self.assertEqual((row['省份'],row['塔名']),('北京市',name))
+            self.assertEqual((row['国保关系'],row['纳入批次']),('组项组成','第五批'))
+            self.assertEqual(row['采用范围'],'仅取时代或区间')
+            self.assertTrue({'be1','wfreg','wfdist'}<=set(row['国保来源键'].split()))
+            self.assertNotIn('770',row['断代意见'])
+        self.assertIn('不晚于1070年',group['T0095']['历史与判断依据'])
+        self.assertIn('金末至蒙元早期',group['T0096']['断代意见'])
+        self.assertIn('wfletter',group['T0095']['国保来源键'].split())
+        self.assertNotIn('wfletter',group['T0096']['国保来源键'].split())
+
+    def test_qingjing_huacheng(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0206-3-012']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0097','北京市','清净化城塔'))
+        self.assertEqual((r['国保关系'],r['纳入批次']),('单项列名','第五批'))
+        self.assertIn('共座',r['国保核验说明'])
+        self.assertIn('1781',r['断代意见'])
+        self.assertIn('1782',r['断代意见'])
+        for year in ('1783','1784'):
+            self.assertIn(year,r['异说与证据限度'])
+            self.assertNotIn(year,r['断代意见'])
+        self.assertTrue({'qjins','qjtz','qjnpm','qjwork'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','qjreg','qjex'}<=set(r['国保来源键'].split()))
+
+    def test_youju_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0212-3-018']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0098','河北省','幽居寺塔'))
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('唐','单项列名','第五批'))
+        self.assertIn('寨头乡砂子洞村',r['地点'])
+        self.assertIn('557',r['断代意见'])
+        self.assertIn('唐代重修',r['断代意见'])
+        self.assertNotIn('556',r['断代意见'])
+        self.assertIn('556',r['历史与判断依据'])
+        self.assertIn('仍在编制方案',r['历史与判断依据'])
+        self.assertTrue({'yjlu','yjimage','yjkg','yjsjz'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','zz0','yjstele'}<=set(r['国保来源键'].split()))
+
+    def test_yuanying_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0215-3-021']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0099','河北省','源影寺塔'))
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('金','单项列名','第五批'))
+        self.assertIn('始建年代未确',r['断代意见'])
+        self.assertIn('新制铁塔刹',r['断代意见'])
+        self.assertIn('1541—1550',r['历史与判断依据'])
+        self.assertIn('1620',r['历史与判断依据'])
+        self.assertIn('七枚宋钱',r['异说与证据限度'])
+        self.assertTrue({'yyzhi','yymus','yyseis','yyfix'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','zz0'}<=set(r['国保来源键'].split()))
+
+    def test_puli_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0217-3-023']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0100','河北省','普利寺塔'))
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('北宋','单项列名','第五批'))
+        self.assertEqual(r['采用范围'],'仅取时代或区间')
+        for year in ('1051','1052'):
+            self.assertIn(year,r['断代意见'])
+        self.assertNotIn('1538',r['断代意见'])
+        self.assertIn('1538',r['历史与判断依据'])
+        self.assertTrue({'plzhi','plxu','plgate','plplan'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','zz0','plhb'}<=set(r['国保来源键'].split()))
+
+    def test_zhuozhou_pair(self):
+        group={r['塔ID']:r for r in table('古塔考证') if r['对应原库ID']=='5-0218-3-024'}
+        self.assertEqual(set(group),{'T0101','T0102'})
+        for key,name,side in [('T0101','智度寺塔','南塔'),('T0102','云居寺塔','北塔')]:
+            row=group[key]
+            self.assertEqual((row['省份'],row['塔名']),('河北省',name))
+            self.assertIn(side,row['地点'])
+            self.assertEqual((row['国保关系'],row['纳入批次']),('组项组成','第五批'))
+            self.assertTrue({'be1','zz0','ztlist','zpold'}<=set(row['国保来源键'].split()))
+        self.assertIn('1031',group['T0101']['断代意见'])
+        self.assertIn('2001年起',group['T0101']['历史与判断依据'])
+        for year in ('1037','1038','1092'):
+            self.assertIn(year,group['T0102']['断代意见'])
+        self.assertNotIn('1110',group['T0102']['断代意见'])
+        self.assertIn('2007年起',group['T0102']['历史与判断依据'])
+        self.assertNotIn('ztmeng',group['T0102']['来源键'].split())
+        self.assertNotIn('ztliao',group['T0101']['来源键'].split())
+
+    def test_nanan_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0219-3-025']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0103','河北省','南安寺塔'))
+        self.assertEqual((r['国保关系'],r['纳入批次']),('单项列名','第五批'))
+        self.assertEqual(r['采用范围'],'仅取时代或区间')
+        self.assertIn('辽代',r['断代意见'])
+        for date in ('北魏','1111','1706','1926','1986'):
+            self.assertNotIn(date,r['断代意见'])
+            self.assertIn(date,r['历史与判断依据'])
+        self.assertTrue({'nazhi','nabu','ztscan','naliu','nawk'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','zz0','ztlist'}<=set(r['国保来源键'].split()))
+
+    def test_qinghua_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0223-3-029']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0104','河北省','庆化寺花塔'))
+        self.assertIn('庆化寺华塔',r['地点'])
+        self.assertEqual((r['国保关系'],r['纳入批次']),('单项列名','第五批'))
+        self.assertEqual(r['采用范围'],'仅取时代或区间')
+        self.assertIn('辽代',r['断代意见'])
+        self.assertIn('单层',r['断代意见'])
+        for date in ('1047','1264','1560','2014'):
+            self.assertNotIn(date,r['断代意见'])
+            self.assertIn(date,r['历史与判断依据'])
+        self.assertTrue({'qhbei','qhru','qhls','ztscan','bzg','qhnews'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','zz0','ztlist','zpold','qhgov'}<=set(r['国保来源键'].split()))
+
+    def test_daixian_ayuwang_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0234-3-040']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0105','山西省','阿育王塔'))
+        self.assertIn('圆果寺',r['地点'])
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('元','单项列名','第五批'))
+        self.assertEqual(r['采用范围'],'仅取时代或区间')
+        for label in ('前身','覆钵式砖塔','1274','1275'):
+            self.assertIn(label,r['断代意见'])
+        self.assertNotIn('1276',r['断代意见'])
+        for date in ('1683','1693','1694','2005','2006','2008'):
+            self.assertIn(date,r['历史与判断依据'])
+        self.assertTrue({'aydz','aydh','ayxs','ayeq','ayxz'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','ayart','ayloc'}<=set(r['国保来源键'].split()))
+
+    def test_minghui_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0237-3-043']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0106','山西省','明惠大师塔'))
+        self.assertIn('虹霓村',r['地点'])
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('五代','单项列名','第五批'))
+        self.assertEqual(r['采用范围'],'仅取时代或区间')
+        for label in ('877','932','刊刻'):
+            self.assertIn(label,r['断代意见'])
+        for event in ('2007年右像失窃','2008年左像坠落破损'):
+            self.assertIn(event,r['历史与判断依据'])
+        self.assertTrue({'mhyang','mhcz','mhhong','mhtz','mhnews'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','mhhong','mhvisit'}<=set(r['国保来源键'].split()))
+
+    def test_fifth_batch_printed_entries(self):
+        entries={r['原库ID']:r for r in table('全国项目线索')}
+        for serial in (250,281,295,303,314,324,330,338,341,342,352,353,355,356,359):
+            row=entries[f'5-{serial:04d}-3-{serial-194:03d}']
+            page=16 if serial in (250,281) else 17
+            ref=f"刊页{page}第{serial}项，古建筑分类号{serial-194}，{row['国保条目名']}"
+            self.assertIn(ref,row['名单核对或补查依据'])
+            self.assertIn('file.henan.gov.cn',row['依据网址'])
+
+    def test_jueshan_pagoda(self):
+        unit='5-0245-3-051'
+        group=[r for r in table('古塔考证') if r['对应原库ID']==unit]
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0107','山西省','觉山寺塔'))
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('辽','单项列名','第五批'))
+        self.assertEqual(r['采用范围'],'仅取时代或区间')
+        self.assertIn('1089—1090',r['断代意见'])
+        self.assertNotIn('483',r['断代意见'])
+        for detail in ('重熙七年','晚清补绘','2014年','2015年'):
+            self.assertIn(detail,r['历史与判断依据'])
+        self.assertTrue({'jsjin','jsmg','jszhi','jsgc'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','jsdt','jslq','jsmg'}<=set(r['国保来源键'].split()))
+        self.assertIn('凤凰台',build.load('未拆完')[unit])
+
+    def test_fanzhou_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0250-3-056']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0108','山西省','泛舟禅师塔'))
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('唐','单项列名','第五批'))
+        self.assertIn('寺北村',r['地点'])
+        self.assertIn('贞元九年（793）',r['断代意见'])
+        self.assertIn('长庆二年（822）为塔铭镌刻年',r['断代意见'])
+        for label in ('789','壬申','792','癸酉','2014','验收'):
+            self.assertIn(label,r['历史与判断依据'])
+        self.assertTrue({'fz35sy','fz35jg','gdw','fz35xh'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','fz35qn','fz35xh'}<=set(r['国保来源键'].split()))
+
+    def test_kailu_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0281-3-087']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0109','内蒙古自治区','开鲁县佛塔'))
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('元','单项列名','第五批'))
+        self.assertIn('开鲁白塔',r['地点'])
+        self.assertEqual(r['采用范围'],'仅取时代或区间')
+        for year in ('1287','1297','1301','1306'):
+            self.assertNotIn(year,r['断代意见'])
+            self.assertIn(year,r['历史与判断依据'])
+        for year in ('1962','1993'):
+            self.assertIn(year,r['断代意见'])
+        self.assertTrue({'klwy','klwl','kldb','klnews'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','klwl','klx'}<=set(r['国保来源键'].split()))
+
+    def test_huzhen_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0295-3-101']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0110','浙江省','湖镇舍利塔'))
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('宋','单项列名','第五批'))
+        self.assertIn('始建年代未详',r['断代意见'])
+        self.assertIn('1058',r['断代意见'])
+        self.assertIn('重建',r['断代意见'])
+        for label in ('934','1044','1057','1680','1992'):
+            self.assertNotIn(label,r['断代意见'])
+            self.assertIn(label,r['历史与判断依据'])
+        self.assertTrue({'lhpm','hz37q','hz37z','hz37f'}<=set(r['来源键'].split()))
+        self.assertTrue({'be1','hz37jc','hz37ly'}<=set(r['国保来源键'].split()))
+
+    def test_gongchen_pagoda(self):
+        group=[r for r in table('古塔考证') if r['对应原库ID']=='5-0303-3-109']
+        self.assertEqual(len(group),1)
+        r=group[0]
+        self.assertEqual((r['塔ID'],r['省份'],r['塔名']),('T0111','浙江省','功臣塔'))
+        self.assertEqual((r['原时代'],r['国保关系'],r['纳入批次']),('五代','单项列名','第五批'))
+        self.assertEqual(r['国保项目'],'功臣塔及功臣寺遗址')
+        self.assertEqual(r['合并序号'],'')
+        self.assertEqual(r['采用范围'],'仅取时代或区间')
+        self.assertIn('功臣山之奇峰',r['历史与判断依据'])
+        self.assertTrue({'be1','h2','gc38yr'}<=set(r['国保来源键'].split()))
+
+    def test_shuixi_inscriptions(self):
+        group={r['塔名']:r for r in table('古塔考证') if r['对应原库ID']=='5-0314-3-120'}
+        self.assertEqual(set(group),{'大观塔','小方塔'})
+        for name,year in [('大观塔','1108'),('小方塔','1161')]:
+            r=group[name]
+            self.assertEqual((r['省份'],r['国保关系'],r['纳入批次']),('安徽省','组项组成','第五批'))
+            self.assertIn(year,r['断代意见'])
+            self.assertIn('sx39s2',r['国保来源键'].split())
+
+    def test_batch040(self):
+        members=[r for r in table('古塔考证') if 'T0114'<=r['塔ID']<='T0136']
+        self.assertEqual(len(members),23)
+        self.assertEqual(len({r['对应原库ID'] for r in members}),20)
+        self.assertEqual(len({r['省份'] for r in members}),8)
+        units={r['原库ID']:r for r in table('全国项目线索')}
+        for r in members:
+            i=r['对应原库ID']
+            n=int(i[2:6])
+            page=17 if n<=359 else 18 if n<=437 else 19
+            self.assertIn(f'刊页{page}第{n}项',units[i]['名单核对或补查依据'])
+            self.assertIn('be1',r['国保来源键'].split())
+            self.assertEqual(r['省份'],units[i]['省区'])
+        ids={r['塔ID']:r for r in members}
+        self.assertIn('954',ids['T0117']['断代意见'])
+        self.assertEqual(ids['T0118']['国保关系'],'组项组成')
+        self.assertIn('1041',ids['T0129']['历史与判断依据'])
+        self.assertEqual(ids['T0129']['原时代'],'唐')
+        self.assertIn('758',ids['T0134']['断代意见'])
+        self.assertNotIn('758',ids['T0135']['断代意见'])
+
+    def test_batch040_pending(self):
+        pending={r['塔ID'] for r in table('国保待核') if 'T0114'<=r['塔ID']<='T0136'}
+        self.assertEqual(pending,{'T0121','T0122','T0123','T0134','T0135'})
+        for r in table('古塔考证'):
+            if r['塔ID'] in pending:
+                self.assertEqual((r['母项批次'],r['纳入批次']),('第五批','待核'))
+                self.assertTrue(r['待补材料'])
+
+    def test_verified_export(self):
+        verified=table('国保核验通过')
+        self.assertEqual(verified,[r for r in table('国保身份') if r['纳入严格统计']=='是'])
+        self.assertFalse({r['塔ID'] for r in verified} & {r['塔ID'] for r in table('国保待核')})
+        self.assertEqual(len(verified)+len(table('国保待核')),len(table('古塔考证')))
+
+    def test_hebei_four_pagodas(self):
+        towers={r['塔ID']:r for r in table('古塔考证')}
+        for n,unit,name in [(137,'6-0316-3-019','解村兴国寺塔'),(138,'6-0318-3-021','宝云塔'),
+                            (139,'6-0319-3-022','修德寺塔'),(140,'6-0320-3-023','庆林寺塔')]:
+            r=towers[f'T{n:04d}']
+            self.assertEqual((r['对应原库ID'],r['塔名'],r['省份']),(unit,name,'河北省'))
+            self.assertEqual((r['国保关系'],r['纳入批次']),('单项列名','第六批'))
+            self.assertTrue({'i0','zz0','ztlist'}<=set(r['国保来源键'].split()))
+        self.assertIn('710',towers['T0137']['断代意见'])
+        self.assertIn('1019',towers['T0139']['断代意见'])
+        self.assertEqual(towers['T0139']['采用范围'],'分期采用')
 
     def test_status(self):
         result=subprocess.run([sys.executable,str(build.root/'study.py'),'--status'],text=True,
