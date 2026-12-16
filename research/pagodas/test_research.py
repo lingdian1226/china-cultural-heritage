@@ -994,6 +994,81 @@ class ResearchTest(unittest.TestCase):
         self.assertIn('1941',t['T0389']['历史与判断依据'])
         self.assertIn('F4',t['T0390']['历史与判断依据'])
 
+    def test_batch051_sichuan_yunnan_shaanxi(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(391,406)]
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),14)
+        self.assertEqual([r['省份'] for r in rows],['四川省']*9+['云南省']*3+['陕西省']*3)
+        self.assertTrue(all(r['纳入严格统计']=='是' and 'h2' in r['国保来源键'].split() for r in rows))
+        self.assertEqual({r['塔ID'] for r in rows if r['采用范围']=='时代未决'},
+                         {'T0395','T0403','T0405'})
+        for key,place in [('T0401','章驮乡'),('T0402','忙畔街道')]:
+            self.assertIn(place,t[key]['历史与判断依据'])
+            self.assertEqual(t[key]['对应原库ID'],'7-1377-3-675')
+            self.assertEqual(t[key]['国保关系'],'组项组成')
+            self.assertIn('d51f',t[key]['国保来源键'].split())
+        self.assertIn('眉县',t['T0405']['地点'])
+        self.assertNotIn('扶风',t['T0405']['地点'])
+        self.assertIn('第5项亦列眉县国保',t['T0405']['国保核验说明'])
+
+    def test_batch051_later_repairs(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        for key,term in [('T0391','委托'),('T0393','1228'),('T0394','雁塔题名'),
+                         ('T0397','1934'),('T0398','1798'),('T0398','1801'),
+                         ('T0399','1832'),('T0399','1833'),('T0405','0.62米')]:
+            self.assertIn(term,t[key]['历史与判断依据'])
+        self.assertIn('依据不足',t['T0394']['断代意见'])
+
+    def test_batch052_shaanxi_table_rows(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(406,426)]
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),20)
+        self.assertEqual([r['省份'] for r in rows],['陕西省']*16+['甘肃省']*4)
+        self.assertTrue(all(r['国保关系']=='单项列名' and r['纳入严格统计']=='是'
+                            and 'h2' in r['国保来源键'].split() for r in rows))
+        refs={r['塔ID']:r['定位及用途'] for r in table('国保出处') if r['来源键']=='d51sx'}
+        for key,place in [('T0405','宝鸡市眉县'),('T0409','咸阳市武功县'),
+                          ('T0412','印台区'),('T0415','西安市鄠邑区')]:
+            self.assertIn(place,refs[key])
+            self.assertNotIn('省保',refs[key])
+        self.assertIn('序3神德寺塔属耀州区',refs['T0412'])
+
+    def test_batch052_tower_specific_evidence(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        self.assertEqual(t['T0408']['采用范围'],'时代未决')
+        for key,term in [('T0407','1986'),('T0411','1984至1986'),('T0417','八边九层'),
+                         ('T0417','六角九层'),('T0418','铁狮'),('T0423','1832'),
+                         ('T0423','1879'),('T0425','1008')]:
+            self.assertIn(term,t[key]['历史与判断依据'])
+        self.assertNotIn('1986',t['T0413']['断代意见'])
+        self.assertIn('神德寺塔',t['T0412']['异说与证据限度'])
+        for kind in ['国保出处','逐塔出处']:
+            for r in table(kind):
+                self.assertNotIn('accesscode=',r['网址'].lower())
+                self.assertNotIn('rewritten summary',r['网址'])
+
+    def test_batch053_registration_and_scope(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(426,441)]
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),14)
+        self.assertEqual([r['省份'] for r in rows],['甘肃省']*5+['宁夏回族自治区']*4+
+                         ['山东省','河南省','陕西省','河北省','河北省','山西省'])
+        self.assertEqual([r['塔ID'] for r in rows if r['纳入严格统计']=='否'],['T0429','T0430'])
+        for i,r in enumerate(rows):
+            self.assertIn('h2' if i<12 else 'bh1',r['国保来源键'].split())
+        for key,direction in [('T0429','现西侧一号'),('T0430','现东侧二号')]:
+            self.assertEqual(t[key]['国保关系'],'组内单体待核')
+            self.assertIn(direction,t[key]['待补材料'])
+        self.assertEqual(t['T0435']['采用范围'],'时代未决')
+        self.assertEqual(t['T0435']['国保关系'],'组项组成')
+
+    def test_batch053_chronology(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        for key,term in [('T0427','施砖'),('T0431','政和通宝'),('T0433','十四级'),
+                         ('T0436','勍公'),('T0437','崇祯二年'),('T0438','元祐六年'),
+                         ('T0439','万历二十三年重修'),('T0440','康熙四十四年')]:
+            self.assertIn(term,t[key]['历史与判断依据'])
+
     def test_status(self):
         result=subprocess.run([sys.executable,str(build.root/'study.py'),'--status'],text=True,
                               stdout=subprocess.PIPE,check=True)
