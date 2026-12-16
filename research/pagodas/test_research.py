@@ -861,6 +861,73 @@ class ResearchTest(unittest.TestCase):
         for year in ('1637','1640','1641'):
             self.assertIn(year,t['T0290']['历史与判断依据'])
 
+    def test_batch047_full(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(282,304)]
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),20)
+        self.assertEqual([r['省份'] for r in rows],['辽宁省']*13+['吉林省']+['江苏省']*8)
+        self.assertEqual([r['塔ID'] for r in rows if r['国保关系']=='组项组成'],
+                         ['T0287','T0288','T0291','T0292'])
+        self.assertIn('天祚',t['T0291']['断代意见'])
+        self.assertNotIn('天祚',t['T0292']['断代意见'])
+        self.assertIn('1206',t['T0294']['断代意见'])
+        self.assertIn('1993',t['T0298']['断代意见'])
+        self.assertIn('1078',t['T0302']['断代意见'])
+        self.assertIn('1306',t['T0303']['断代意见'])
+
+    def test_batch048_membership(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(304,336)]
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),20)
+        self.assertEqual([r['省份'] for r in rows],['江苏省']*2+['浙江省']*26+['安徽省']*4)
+        self.assertTrue(all('h2' in r['国保来源键'].split() for r in rows))
+        pending={'T0313'} | {'T%04d'%i for i in range(319,330)}
+        self.assertEqual({r['塔ID'] for r in rows if r['纳入严格统计']=='否'},pending)
+        for key in pending:
+            self.assertEqual(t[key]['国保关系'],'组内单体待核')
+            self.assertEqual(t[key]['采用范围'],'时代未决')
+            self.assertTrue(t[key]['待补材料'])
+        for unit,count in [('7-0989-3-287',2),('7-0994-3-292',2),
+                           ('7-1000-3-298',4),('7-1002-3-300',7)]:
+            self.assertEqual(len({r['塔名'] for r in rows if r['对应原库ID']==unit}),count)
+
+    def test_batch048_chronology(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        self.assertIn('第一层',t['T0311']['断代意见'])
+        self.assertIn('壬申',t['T0314']['历史与判断依据'])
+        self.assertNotIn('元祐五年',t['T0314']['断代意见']+t['T0314']['历史与判断依据'])
+        for n in [323,324,328]:
+            self.assertIn('1999',t['T%04d'%n]['断代意见'])
+        for n in [325,326,327,329]:
+            self.assertIn('推',t['T%04d'%n]['断代意见'])
+        self.assertIn('癸亥',t['T0330']['历史与判断依据'])
+        self.assertIn('1159',t['T0333']['断代意见'])
+
+    def test_batch049_same_name_different_pages(self):
+        lines=(build.root/'第049批分工.md').read_text(encoding='utf-8').splitlines()
+        rows=[[col.strip() for col in line.split('|')[1:-1]]
+              for line in lines if line.startswith('| 049')]
+        self.assertEqual(len(rows),20)
+        self.assertEqual(len({row[1] for row in rows}),20)
+        self.assertEqual({row[1]:(row[2],row[4]) for row in rows if row[3]=='兴国寺塔'},
+                         {'7-1138-3-436':('山东省聊城市高唐县','64'),
+                          '7-1163-3-461':('河南省许昌市鄢陵县','65')})
+
+    def test_batch049_anhui_fujian(self):
+        t={r['塔ID']:r for r in table('古塔考证')}
+        rows=[t['T%04d'%i] for i in range(336,341)]
+        self.assertEqual([r['省份'] for r in rows],['安徽省']*2+['福建省']*3)
+        self.assertEqual([r['塔名'] for r in rows],
+                         ['仙人塔','法云寺塔','龙华双塔东塔','龙华双塔西塔','罗星塔'])
+        self.assertTrue(all(r['纳入严格统计']=='是' and
+                            'h2' in r['国保来源键'].split() for r in rows))
+        self.assertEqual(len({r['对应原库ID'] for r in rows}),4)
+        for r,term in zip(rows,['绍兴十三年','明代','24.56米','25.66米','1761']):
+            self.assertIn(term,r['历史与判断依据'])
+        for r in rows[2:4]:
+            self.assertEqual(r['国保关系'],'组项组成')
+            self.assertEqual(r['对应原库ID'],'7-1074-3-372')
+
     def test_status(self):
         result=subprocess.run([sys.executable,str(build.root/'study.py'),'--status'],text=True,
                               stdout=subprocess.PIPE,check=True)
